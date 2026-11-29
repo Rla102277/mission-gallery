@@ -436,6 +436,7 @@ function storyNotFoundShell(): string {
   <meta name="robots" content="noindex">
   <link rel="stylesheet" href="/assets/css/tia.css">
   <link rel="stylesheet" href="/assets/css/blocks.css">
+  <link rel="stylesheet" href="/assets/css/almanac.css">
 </head>
 <body>
 <div class="page-content">
@@ -570,6 +571,7 @@ function storyPageShell(imageId: string, meta: any): string {
   <meta property="og:image" content="${escHtml(imgHero || imgFull)}">
   <link rel="stylesheet" href="/assets/css/tia.css">
   <link rel="stylesheet" href="/assets/css/blocks.css">
+  <link rel="stylesheet" href="/assets/css/almanac.css">
   <script type="application/ld+json">${jsStr(jsonLd)}</script>
 </head>
 <body>
@@ -617,6 +619,7 @@ function dynamicPageShell(slug: string): string {
   <meta property="og:image" content="">
   <link rel="stylesheet" href="/assets/css/tia.css">
   <link rel="stylesheet" href="/assets/css/blocks.css">
+  <link rel="stylesheet" href="/assets/css/almanac.css">
 </head>
 <body>
 <div class="page-content" id="pageBlocks" data-testid="page-content-${slug}"></div>

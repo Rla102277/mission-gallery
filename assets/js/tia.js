@@ -24,11 +24,12 @@
       hamburger.setAttribute('aria-label', isOpen ? 'Close navigation' : 'Open navigation');
       document.body.style.overflow = isOpen ? 'hidden' : '';
       // Animate hamburger to X
+      // Two-line icon turns to an X, as on The Next Path
       const spans = hamburger.querySelectorAll('span');
+      const first = spans[0], lastSpan = spans[spans.length - 1];
       if (isOpen) {
-        spans[0].style.transform = 'translateY(6px) rotate(45deg)';
-        spans[1].style.opacity = '0';
-        spans[2].style.transform = 'translateY(-6px) rotate(-45deg)';
+        if (first) first.style.transform = 'translateY(3.75px) rotate(45deg)';
+        if (lastSpan) lastSpan.style.transform = 'translateY(-3.75px) rotate(-45deg)';
       } else {
         spans.forEach(s => { s.style.transform = ''; s.style.opacity = ''; });
       }
@@ -44,7 +45,7 @@
         else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); hamburger.focus(); }
       }
     });
-    window.matchMedia('(min-width: 901px)').addEventListener('change', (e) => { if (e.matches) setMenu(false); });
+    window.matchMedia('(min-width: 1081px)').addEventListener('change', (e) => { if (e.matches) setMenu(false); });
     // Close on link click
     mobileMenu.querySelectorAll('a').forEach(a => {
       a.addEventListener('click', () => {

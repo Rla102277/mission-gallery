@@ -1,3 +1,10 @@
+/*
+ * Shared masthead and footer, Almanac edition (same look as findthenextpath.com).
+ * Masthead: cream, sticky, a 1px ink rule under it, the arch mark, Fell links, the last link in ember,
+ * a 44px menu button under 1080px. Footer (the back page): the diamond rule, the line, the colophon,
+ * the quote between two rules, the links, the credit.
+ * Class hooks used by tia.js (.tia-nav, .nav-links, .nav-hamburger, .nav-mobile) are kept.
+ */
 (function() {
 
   var state = null;
@@ -8,58 +15,53 @@
 
   var nav = state && state.navigation ? state.navigation.filter(function(n){ return n.visible !== false; }) : null;
   var ss = state && state.siteSettings ? state.siteSettings : null;
-
-  var navLinks = '';
-  var mobileLinks = '';
-  if (nav && nav.length) {
-    nav.forEach(function(item) {
-      navLinks += '<li><a href="' + (item.href || '/') + '">' + (item.label || '') + '</a></li>';
-      mobileLinks += '<a href="' + (item.href || '/') + '">' + (item.label || '') + '</a>';
-    });
-  } else {
-    navLinks = '<li><a href="/">Home</a></li><li><a href="/pages/portfolio.html">Portfolio</a></li><li><a href="/pages/galleries.html">Galleries</a></li><li><a href="/pages/about.html">About</a></li><li><a href="/pages/prints.html">Prints</a></li><li><a href="/pages/hope-hike.html">Hope Hike</a></li><li><a href="/pages/contact.html">Contact</a></li>';
-    mobileLinks = '<a href="/">Home</a><a href="/pages/portfolio.html">Portfolio</a><a href="/pages/galleries.html">Galleries</a><a href="/pages/about.html">About</a><a href="/pages/prints.html">Prints</a><a href="/pages/hope-hike.html">Hope Hike</a><a href="/pages/contact.html">Contact</a>';
+  if (!nav || !nav.length) {
+    nav = [
+      { label: 'Home', href: '/' }, { label: 'Portfolio', href: '/pages/portfolio.html' },
+      { label: 'Galleries', href: '/pages/galleries.html' }, { label: 'About', href: '/pages/about.html' },
+      { label: 'Prints', href: '/pages/prints.html' }, { label: 'Hope Hike', href: '/pages/hope-hike.html' },
+      { label: 'Contact', href: '/pages/contact.html' }
+    ];
   }
 
-  var navHTML = '<a class="skip-link" href="#main-content">Skip to content</a><nav class="tia-nav" aria-label="Main navigation">' +
-    '<a href="/" class="nav-logo" aria-label="The Infinite Arch: Home">' +
-      '<span class="nav-symbol" aria-hidden="true"></span>' +
-      '<span class="nav-brand">The <em>Infinite</em> Arch<small>Fine Art Landscape Photography</small></span>' +
-    '</a>' +
-    '<ul class="nav-links">' + navLinks + '</ul>' +
-    '<button type="button" class="nav-hamburger" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-navigation"><span></span><span></span><span></span></button>' +
-  '</nav>' +
-  '<div class="nav-mobile" id="mobile-navigation" aria-label="Mobile navigation" inert>' + mobileLinks + '</div>';
+  /* The arch mark: a solid forest arch with the path carrying on through it as a dashed orange line. */
+  var MARK = '<svg class="al-mark" aria-hidden="true" focusable="false" viewBox="0 0 30 36" fill="none">' +
+    '<path d="M3 34.5 V15 C3 8 8.5 3 15 3 C21.5 3 27 8 27 15 V34.5" stroke="#15201A" stroke-width="3" stroke-linecap="round"/>' +
+    '<path d="M15 34.5 V15" stroke="#E8833A" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 4"/></svg>';
+  var RULE = '<div class="al-rule" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 16" focusable="false"><g fill="currentColor"><rect x="0" y="7" width="96" height="2"/><rect x="144" y="7" width="96" height="2"/><path d="M120 1 L127 8 L120 15 L113 8 Z"/><circle cx="104" cy="8" r="2.5"/><circle cx="136" cy="8" r="2.5"/></g></svg></div>';
 
-  var footerQuote = ss && ss.footerQuote ? ss.footerQuote : 'Beautiful things don\u2019t ask for attention.';
-  var footerAttr = ss && ss.footerAttr ? ss.footerAttr : 'Sean O\u2019Connell';
+  var last = nav.length - 1;
+  var items = nav.map(function(item, i) {
+    return '<li' + (i === last ? ' class="al-join"' : '') + '><a href="' + (item.href || '/') + '">' + (item.label || '') + '</a></li>';
+  }).join('');
 
-  var footerRight = '';
-  if (nav && nav.length) {
-    nav.forEach(function(item) {
-      if (item.href !== '/') footerRight += '<div><a href="' + (item.href || '/') + '">' + (item.label || '') + '</a></div>';
-    });
-  } else {
-    footerRight = '<div><a href="/pages/portfolio.html">Portfolio</a></div><div><a href="/pages/galleries.html">Galleries</a></div><div><a href="/pages/about.html">About</a></div><div><a href="/pages/prints.html">Prints</a></div><div><a href="/pages/hope-hike.html">Hope Hike</a></div><div><a href="/pages/contact.html">Contact</a></div>';
-  }
+  var navHTML = '<a class="skip-link" href="#main-content">Skip to content</a>' +
+    '<header class="tia-nav al-top">' +
+      '<a href="/" class="al-brand" aria-label="The Infinite Arch: Home">' + MARK + '<span>The Infinite Arch</span></a>' +
+      '<p class="al-tagline">Fine art landscape photography</p>' +
+      '<nav class="al-nav" aria-label="Main navigation"><ul class="nav-links">' + items + '</ul></nav>' +
+      '<button type="button" class="nav-hamburger al-menu" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-navigation"><span></span><span></span></button>' +
+      '<nav class="nav-mobile al-mnav" id="mobile-navigation" aria-label="Mobile navigation" inert><ul>' + items + '</ul></nav>' +
+    '</header>';
 
-  var footerHTML = '<footer class="tia-footer">' +
-    '<div class="footer-left">' +
-      '<a href="/" class="footer-wordmark">The <em>Infinite</em> Arch</a>' +
-      '<div>Fine Art Landscape Photography</div>' +
-      '<div>North Texas &nbsp;&middot;&nbsp; The World</div>' +
-      '<div class="footer-copyright">&copy; ' + new Date().getFullYear() + ' The Infinite Arch</div>' +
+  var footerQuote = ss && ss.footerQuote ? ss.footerQuote : 'Beautiful things don’t ask for attention.';
+  var footerAttr = ss && ss.footerAttr ? ss.footerAttr : 'Sean O’Connell';
+  var footLinks = nav.filter(function(n) { return n.href !== '/'; }).map(function(item) {
+    return '<li><a href="' + (item.href || '/') + '">' + (item.label || '') + '</a></li>';
+  }).join('');
+
+  var footerHTML = '<footer class="tia-footer al-foot"><div class="al-foot-in">' + RULE +
+    '<p class="al-foot-brand">' + MARK + 'The Infinite Arch</p>' +
+    '<p class="al-foot-line">Every arch opens onto another path.</p>' +
+    '<p class="al-colophon">Fine Art Landscape Photography &middot; North Texas &middot; The World</p>' +
+    '<div class="al-scope" role="note">' +
+      '<p class="al-foot-quote">&ldquo;' + footerQuote + '&rdquo;</p>' +
+      '<p class="al-colophon">' + footerAttr + '</p>' +
     '</div>' +
-    '<div class="footer-center">' +
-      '<p class="footer-quote">&ldquo;' + footerQuote + '&rdquo;</p>' +
-      '<span class="footer-attr">' + footerAttr + '</span>' +
-      '<div class="footer-sister">' +
-        '<p class="footer-path-quote">Every arch opens onto another path.</p>' +
-        '<a class="footer-sister-link" href="https://intelligent-crushing-unit.replit.app" target="_blank" rel="noopener noreferrer">The Next Path, a sister project for men whose path changed</a>' +
-      '</div>' +
-    '</div>' +
-    '<div class="footer-right">' + footerRight + '</div>' +
-  '</footer>';
+    '<nav aria-label="Footer" class="al-links"><ul>' + footLinks + '</ul></nav>' +
+    '<p class="al-credit"><a href="https://findthenextpath.com" target="_blank" rel="noopener noreferrer">The Next Path, a sister project for men whose path changed</a></p>' +
+    '<p class="al-colophon">&copy; ' + new Date().getFullYear() + ' The Infinite Arch</p>' +
+  '</div></footer>';
 
   document.body.insertAdjacentHTML('afterbegin', navHTML);
   document.body.insertAdjacentHTML('beforeend', footerHTML);
@@ -70,5 +72,12 @@
     main.setAttribute('tabindex', '-1');
     document.querySelector('.skip-link').href = '#' + main.id;
   }
+
+  /* Close the menu on a tap outside it. */
+  var btn = document.querySelector('.al-menu');
+  document.addEventListener('pointerdown', function(e) {
+    var top = document.querySelector('.al-top');
+    if (top && !top.contains(e.target) && btn && btn.getAttribute('aria-expanded') === 'true') btn.click();
+  });
 
 })();

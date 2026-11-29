@@ -1,0 +1,340 @@
+/*
+ * The Infinite Arch, Almanac edition. Same look and feel as findthenextpath.com (The Next Path's Almanac,
+ * round 2 winner impeccable v5): a letterpress almanac kept on the workbench. One reading column on cream
+ * paper, a 1px keyline frame round every picture, a diamond rule between sections, italic over-lines,
+ * IM Fell English SC for display (never forced to capitals), Libre Caslon Text for reading, one dark band.
+ * Ember (#A04A10) marks display accents on paper; trail orange only on the forest band and the arch mark.
+ * The one difference: where The Next Path prints a woodcut, this prints Randy's real photograph, in true color,
+ * at its own shape (never cropped; panoramics stay 65:24). Gallery thumbnails keep their old crop.
+ * Loaded last on every public page, so it wins over tia.css, blocks.css and the gallery pages' inline styles.
+ */
+@font-face { font-family: "IM Fell English SC"; src: url("/assets/fonts/im-fell-english-sc-latin-400-normal.woff2") format("woff2"); font-display: block; }
+@font-face { font-family: "Libre Caslon Text"; src: url("/assets/fonts/libre-caslon-text-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Libre Caslon Text"; font-style: italic; src: url("/assets/fonts/libre-caslon-text-latin-400-italic.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Libre Caslon Text"; src: url("/assets/fonts/libre-caslon-text-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+
+/* Tokens. The older sheets used --cream for the ground and --ink/--paper for text on forest; flipping them
+   turns every older rule (galleries, lightbox chrome, story pages) into ink on paper. */
+:root, html:root {
+  --al-ink: #15201A; --al-panel: #1C2A23; --al-paper: #F2EDE3; --al-sage: #C7C4BA; --al-label: #4E564B;
+  --al-ember: #A04A10; --al-mark: #E8833A; --al-mark-hover: #EF9758;
+  --al-disp: "IM Fell English SC", Georgia, serif; --al-text: "Libre Caslon Text", Georgia, serif;
+  --al-gut: clamp(20px, 5vw, 64px); --al-col: 40rem; --al-ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --al-hair: 1px solid rgba(21, 32, 26, 0.35);
+
+  --ink: #15201A; --cream: #F2EDE3; --warm: #F2EDE3; --forest: #F2EDE3; --paper: #15201A;
+  --body-copy: #15201A; --muted: #4E564B; --gold: #A04A10; --gold-paper: #A04A10;
+  --rule: rgba(21, 32, 26, .35); --rule-dark: rgba(21, 32, 26, .35); --rule-light: rgba(21, 32, 26, .35);
+  --sage-light: #F2EDE3; --sage-bg: #15201A;
+  --font-display: "IM Fell English SC", Georgia, serif; --font-body: "Libre Caslon Text", Georgia, serif;
+  --nav-h: 56px;
+}
+
+/* ---------- base ---------- */
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 4.5rem; color-scheme: light; }
+html body { margin: 0; background: var(--al-paper); color: var(--al-ink); font: 400 1.125rem/1.7 var(--al-text); font-variant-numeric: oldstyle-nums; -webkit-font-smoothing: auto; caret-color: var(--al-ember); }
+html body::before { display: none; }
+::selection { background: var(--al-ink); color: var(--al-paper); }
+html body img { display: block; max-width: 100%; height: auto; }
+html body :focus-visible { outline: 3px solid var(--al-mark); outline-offset: 3px; }
+html body .page-content { padding-top: 0; min-height: 0; padding-bottom: 1rem; }
+.al-ch h1, .al-ch h2, .al-ch h3, .al-night h2, .al-night h3 { margin: 0; font-weight: 400; text-wrap: balance; }
+.al-ch p, .al-night p, .al-foot p { margin: 0 0 1rem; }
+.al-center { text-align: center; }
+
+/* shared parts */
+.al-btn, html body a.al-btn, html body button.al-btn {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: .45rem 1.4rem;
+  background: var(--al-ink); color: var(--al-paper); border: 0; border-radius: 0;
+  font: 400 1.25rem/1.15 var(--al-disp); text-transform: none; letter-spacing: 0; text-decoration: none; text-align: center; cursor: pointer;
+  outline: 1px solid var(--al-paper); outline-offset: -4px; transition: background-color .15s ease-out;
+}
+.al-btn:hover { background: var(--al-panel); }
+.al-btn:focus-visible { outline: 3px solid var(--al-mark) !important; outline-offset: 3px !important; }
+.al-night .al-btn { background: var(--al-mark); color: var(--al-ink); outline-color: var(--al-ink); }
+.al-night .al-btn:hover { background: var(--al-mark-hover); }
+.al-aside, html body a.al-aside { display: inline-flex; align-items: center; min-height: 44px; font-style: italic; color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+.al-rule { display: block; color: var(--al-ink); width: 15rem; max-width: 70%; margin: 2.5rem auto; }
+.al-rule svg { display: block; width: 100%; height: auto; }
+.al-for { font: italic 1rem/1.3 var(--al-text); color: var(--al-label); text-align: center; margin-bottom: .5rem !important; }
+.al-cs { font-style: italic; color: var(--al-label); }
+.al-lead { font: italic 1.5rem/1.4 var(--al-text); }
+.al-closing { font-weight: 700; }
+.al-cap { font: italic .9375rem/1.4 var(--al-text); color: var(--al-label); text-align: center; margin-bottom: 1.5rem !important; }
+
+/* ---------- masthead (same as findthenextpath.com) ---------- */
+html body .skip-link { position: absolute; left: 1rem; top: -4rem; z-index: 2000; transform: none; background: var(--al-ink); color: var(--al-paper); padding: .5rem 1rem; }
+html body .skip-link:focus { top: 1rem; }
+html body .tia-nav.al-top, html body .tia-nav.al-top.scrolled {
+  position: sticky; top: 0; left: auto; right: auto; height: auto; z-index: 500;
+  display: flex; align-items: center; justify-content: flex-start; gap: 1rem;
+  padding: .25rem var(--al-gut); background: var(--al-paper); color: var(--al-ink);
+  border: 0; border-bottom: 1px solid var(--al-ink); backdrop-filter: none; transition: none;
+}
+.al-brand { display: flex; align-items: center; gap: .5rem; min-height: 48px; color: var(--al-ink); text-decoration: none; font: 400 1.375rem/1 var(--al-disp); }
+.al-mark { width: 20px; height: 24px; flex: none; }
+.al-tagline { margin: 0; font: italic 1rem/1 var(--al-text); color: var(--al-label); }
+html body .al-top .al-nav { position: static; inset: auto; margin-left: auto; padding: 0; background: none; border: 0; backdrop-filter: none; display: block; }
+html body .al-top ul { list-style: none; margin: 0; padding: 0; }
+html body .al-top .nav-links { display: flex; gap: 1rem; align-items: center; }
+html body .al-top .nav-links a, html body .al-top .al-mnav a {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0; border: 0; opacity: 1; background: none;
+  color: var(--al-ink); font: 400 1.0625rem/1 var(--al-disp); text-transform: none; letter-spacing: 0; text-decoration: none;
+}
+html body .al-top .nav-links a:hover, html body .al-top .nav-links a.active, html body .al-top .al-mnav a:hover, html body .al-top .al-mnav a.active {
+  color: var(--al-ink); border: 0; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .25em;
+}
+html body .al-top .al-join a, html body .al-top .nav-links li:last-child a { color: var(--al-ember); padding: 0; border: 0; background: none; }
+html body .al-top .al-menu, html body .al-top .al-mnav { display: none; }
+@media (max-width: 1080px) {
+  html body .al-tagline, html body .al-top .al-nav { display: none; }
+  html body .al-top .al-menu {
+    display: inline-grid; place-content: center; gap: 6px; width: 44px; height: 44px; min-width: 44px; min-height: 44px; margin-left: auto; padding: 0;
+    background: none; border: 0; cursor: pointer; color: var(--al-ink);
+  }
+  html body .al-top .al-menu span { display: block; width: 22px; height: 1.5px; background: var(--al-ink); opacity: 1; transition: transform .25s var(--al-ease), opacity .2s; }
+  html body .al-top .al-mnav.open {
+    display: block; position: absolute; inset: 100% 0 auto; max-height: calc(100dvh - 100%); overflow-y: auto; overscroll-behavior: contain;
+    background: var(--al-paper); border-bottom: 1px solid var(--al-ink); padding: 0 var(--al-gut) 1rem; z-index: 501;
+  }
+  html body .al-top .al-mnav li { border-top: 1px solid rgba(21, 32, 26, .2); }
+  html body .al-top .al-mnav a { width: 100%; min-height: 52px; font-size: 1.25rem; }
+}
+
+/* ---------- footer: the back page ---------- */
+html body .tia-footer.al-foot { display: block; margin: 0; padding: 0 var(--al-gut) 2.5rem; background: var(--al-paper); color: var(--al-ink); text-align: center; border: 0; grid-template-columns: none; }
+.al-foot-in { max-width: 44rem; margin: 0 auto; padding-top: .5rem; }
+.al-foot-brand { display: flex; justify-content: center; align-items: center; gap: .5rem; font: 400 1.25rem/1 var(--al-disp); }
+.al-foot-line { font: 400 clamp(2.5rem, 8vw, 3.75rem)/1 var(--al-disp); margin: 1rem 0 1.5rem !important; text-wrap: balance; }
+.al-colophon { font-style: italic; color: var(--al-label); }
+.al-scope { font-size: .9375rem; padding: 1rem 0; margin: 0 0 1rem; border-top: 1px solid var(--al-ink); border-bottom: 1px solid var(--al-ink); }
+.al-scope p:last-child { margin: 0; }
+.al-foot-quote { font: italic 1.25rem/1.4 var(--al-text); }
+.al-links ul { list-style: none; margin: 0 0 .5rem; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 0 1.75rem; }
+.al-links a, .al-credit a { display: inline-flex; align-items: center; min-height: 44px; color: var(--al-ink); }
+.al-credit { font-size: .9375rem; }
+
+/* ---------- the reading column ---------- */
+.al-ch { box-sizing: content-box; max-width: var(--al-col); margin: 0 auto; padding: .5rem var(--al-gut); }
+.al-ch--wide { max-width: 60rem; }
+.al-h2 { font: 400 clamp(2.25rem, 5.5vw, 3.25rem)/1.02 var(--al-disp); text-align: center; margin-bottom: 1.5rem !important; }
+.al-h2 span { display: block; }
+.al-h2 span + span { color: var(--al-ember); }
+
+/* the title page */
+.al-title { padding-top: 2.5rem; padding-bottom: 1.5rem; text-align: center; display: flex; flex-direction: column; }
+.al-h1 { font: 400 clamp(3rem, 8vw, 4.75rem)/.98 var(--al-disp); margin-bottom: 1.5rem !important; }
+.al-h1 span { display: block; }
+.al-h1 span + span { color: var(--al-ember); }
+.al-woodcut { margin: 0 calc(-1 * min(6vw, 4rem)) 1.5rem; border: 1px solid var(--al-ink); padding: 6px; background: var(--al-paper); }
+.al-woodcut img { width: 100%; height: auto; }
+@media (prefers-reduced-motion: no-preference) {
+  .al-woodcut img { animation: al-impress 1.6s var(--al-ease) both; }
+}
+@keyframes al-impress { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0 0 0 0); } }
+.al-t-body { text-align: left; }
+.al-title .al-t-body.al-article { margin-top: 1rem; }
+.al-ended { font: 400 2rem/1.1 var(--al-disp); margin: .5rem 0 1rem !important; }
+.al-t-line { font-style: italic; font-size: 1.25rem; }
+.al-acts { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; justify-content: center; align-items: center; margin-top: .5rem; }
+
+/* reading */
+.al-dropcap::first-letter, .al-article > p:first-child:not(.al-lead)::first-letter { float: left; font: 400 4.25rem/.8 var(--al-disp); padding: .35rem .5rem 0 0; color: var(--al-ember); }
+.al-bq { margin: 0; }
+.al-maxim { font: 400 1.75rem/1.2 var(--al-disp); text-align: center; margin: 1.5rem 0 !important; }
+
+/* pictures: a keyline frame, true color, an italic caption */
+.al-plate { margin: 0 auto .5rem; border: 1px solid var(--al-ink); padding: 6px; background: var(--al-paper); }
+.al-plate img { width: 100%; height: auto; }
+.al-plate--wide { margin-left: calc(-1 * min(6vw, 4rem)); margin-right: calc(-1 * min(6vw, 4rem)); margin-bottom: 1rem; }
+.al-empty { display: none !important; }
+.al-plate-link { display: block; color: inherit; }
+.al-plates { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.5rem; align-items: start; }
+.al-plates--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.al-plates--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.al-plates .al-span { grid-column: 1 / -1; }
+.al-plates .al-plate { margin: 0 0 .25rem; }
+
+/* chapters: collections, the approach, signature projects */
+.al-chapters { list-style: none; margin: 2.5rem 0 0; padding: 0; }
+.al-chapters > li { text-align: center; padding: 1.5rem 0; border-top: var(--al-hair); }
+.al-chapters > li > p:not(.al-cs) { text-align: left; }
+.al-cn { display: block; font: 400 1rem/1 var(--al-disp); color: var(--al-ember); margin-bottom: .25rem; }
+.al-chapters h3 { font: 400 2rem/1.05 var(--al-disp); margin-bottom: .25rem !important; }
+.al-chapters h3 a { color: inherit; text-decoration: none; }
+.al-chapters h3 a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .15em; }
+.al-chapters .al-plate--wide { margin-top: .5rem; }
+
+/* callout and inquiry: a double-ruled box */
+.al-trailhead { text-align: center; padding: 1.5rem; border: 1px solid var(--al-ink); outline: 1px solid var(--al-ink); outline-offset: 4px; margin: 1.5rem 4px 0; }
+.al-trailhead h3 { font: 400 2rem/1 var(--al-disp); margin-bottom: .5rem !important; }
+.al-trailhead p:last-child { margin: 0 !important; }
+
+/* services: calendar entries with a sign */
+.al-calendar { list-style: none; margin: 1.5rem 0 0; padding: 0; }
+.al-entry { display: grid; grid-template-columns: 3rem minmax(0, 1fr); column-gap: 1rem; padding: 1.5rem 0; border-top: var(--al-hair); }
+.al-entry > *:not(.al-sign) { grid-column: 2; }
+.al-sign { grid-row: 1 / span 4; width: 2.5rem; color: var(--al-ink); }
+.al-sign svg { display: block; width: 100%; height: auto; }
+.al-entry--feature .al-sign { color: var(--al-ember); }
+.al-entry h3 { font: 400 1.875rem/1.05 var(--al-disp); margin-bottom: .5rem !important; }
+.al-entry h3 a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .15em; }
+.al-entry--feature h3 { font-size: 2.5rem; }
+.al-price { font: 400 1.25rem/1.2 var(--al-disp); color: var(--al-ember); margin: 0 !important; }
+
+/* the sign-up page */
+.al-signup { padding-bottom: 3rem; }
+.al-vow { text-align: center; margin: 0 0 1.5rem; }
+.al-vow p { font: 400 clamp(2rem, 6vw, 2.75rem)/1.1 var(--al-disp); margin: 0 !important; }
+.al-vow p:last-child { color: var(--al-ember); }
+.al-form, html body .al-form.nl-form { display: grid; gap: .5rem; margin: 1rem 0 0; max-width: none; width: 100%; border: 0; padding: 0; background: none; }
+.al-form label { font: italic 1rem/1.3 var(--al-text); color: var(--al-ink); }
+html body .al-form input.nl-input { display: block; width: 100%; box-sizing: border-box; flex: none; opacity: 1; letter-spacing: 0; text-transform: none; text-align: left; }
+html body .al-form button.nl-btn { width: 100%; box-sizing: border-box; flex: none; }
+.al-form input { font: 400 1.125rem/1.4 var(--al-text); color: var(--al-ink); background: transparent; border: 0; border-bottom: 1px solid var(--al-ink); border-radius: 0; padding: .6rem 0; min-height: 48px; }
+.al-form input::placeholder { color: #6A6F64; font-style: italic; }
+.al-form .al-btn { justify-self: stretch; margin-top: .75rem; }
+
+/* small parts */
+.al-signs { list-style: none; margin: 0 0 1.5rem; padding: 0; columns: 2; column-gap: 2.5rem; text-align: left; }
+.al-signs--one { columns: 1; max-width: 28rem; margin-left: auto; margin-right: auto; }
+.al-signs li { font-style: italic; padding: .25rem 0; border-bottom: 1px dotted rgba(21, 32, 26, .5); break-inside: avoid; }
+.al-stats { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem 3rem; margin: 0; text-align: center; }
+.al-stats dt { font: 400 3rem/1.1 var(--al-disp); color: var(--al-ember); }
+.al-stats dd { margin: 0; font-style: italic; color: var(--al-label); }
+.al-stamp { display: inline-block; padding: .5rem 1.25rem; border: 1px solid var(--al-ink); outline: 1px solid var(--al-ink); outline-offset: 3px; font: 400 1.5rem/1.1 var(--al-disp); color: var(--al-ember); }
+.al-email { font: 400 clamp(1.75rem, 5vw, 2.75rem)/1.1 var(--al-disp); color: var(--al-ink); text-decoration-thickness: 1px; text-underline-offset: .15em; overflow-wrap: anywhere; }
+.al-back { padding-top: 1rem; padding-bottom: 1rem; }
+.al-specs { margin: 1.5rem 0; border-top: 1px solid var(--al-ink); }
+.al-specs > div { display: grid; grid-template-columns: 8rem minmax(0, 1fr); gap: 1rem; padding: .5rem 0; border-bottom: var(--al-hair); }
+.al-specs dt { font-style: italic; color: var(--al-label); }
+.al-specs dd { margin: 0; }
+.al-work .al-h2 { margin-bottom: .25rem !important; }
+
+/* the dark band: the Almanac's one dark page */
+.al-night { background: var(--al-ink); color: var(--al-paper); padding: 4rem var(--al-gut); margin: 2.5rem 0; text-align: center; }
+.al-night--short { padding-block: 2.5rem; }
+.al-night-in { max-width: var(--al-col); margin: 0 auto; font: 400 1.125rem/1.7 var(--al-text); }
+.al-night .al-for, .al-night .al-cs { color: var(--al-sage); }
+.al-night .al-h2 { color: var(--al-paper); }
+.al-moon { display: block; width: 3rem; margin: 0 auto 1rem; color: var(--al-mark); }
+.al-moon svg { display: block; width: 100%; height: auto; }
+.al-chapters--night > li { border-top-color: rgba(242, 237, 227, .35); }
+.al-night .al-cn { color: var(--al-mark); }
+.al-night .al-signs { columns: 2; margin: 0 auto; max-width: 32rem; }
+.al-night .al-signs li { border-bottom-color: rgba(242, 237, 227, .45); }
+.al-night a { color: var(--al-paper); }
+
+/* ---------- galleries and the single-gallery page: same paper, real photos in keyline frames ---------- */
+html body .hero, html body .page-header { min-height: 0; height: auto; padding: 2.5rem var(--al-gut) 1.5rem; background: var(--al-paper); color: var(--al-ink); border: 0; text-align: center; align-items: center; justify-content: center; }
+html body .hero-title, html body .ph-title, html body .work-hero-title, html body .gal-hero-title {
+  font: 400 clamp(3rem, 8vw, 4.75rem)/.98 var(--al-disp); text-transform: none; letter-spacing: 0; color: var(--al-ink); font-style: normal;
+}
+html body .hero-eyebrow, html body .ph-eyebrow, html body .work-hero-type, html body .gal-hero-series, html body .wib-label, html body .gib-label, html body .wg-eyebrow,
+html body .tile-tag, html body .tile-number, html body .gal-card-num, html body .section-label-vert, html body .ph-meta, html body .gal-card-count, html body .gal-card-type {
+  font: italic 1rem/1.3 var(--al-text); text-transform: none; letter-spacing: 0; color: var(--al-label); opacity: 1; writing-mode: horizontal-tb; transform: none;
+}
+html body .hero-subtitle, html body .ph-desc, html body .work-hero-subtitle, html body .gal-hero-sub { font: 400 1.75rem/1.15 var(--al-disp); color: var(--al-ink); font-style: normal; opacity: 1; letter-spacing: 0; }
+html body .work-hero-desc, html body .gal-hero-desc, html body .section-body, html body .wib-val, html body .gib-val, html body .tile-subtitle, html body .gal-card-sub, html body .tile-description { font: 400 1.0625rem/1.65 var(--al-text); color: var(--al-ink); opacity: 1; letter-spacing: 0; }
+html body .section-headline, html body .work-gal-header h2, html body .tile-title, html body .gal-card-title, html body .coll-title { font: 400 clamp(1.75rem, 3.5vw, 2.5rem)/1.05 var(--al-disp); text-transform: none; color: var(--al-ink); font-style: normal; letter-spacing: 0; }
+html body .hero-scroll { display: none; }
+html body .ph-rule, html body .tile-rule, html body .tile-cta-line, html body .rule-gold { background: none; border-top: 1px solid var(--al-ink); height: 0; width: 4rem; margin-inline: auto; }
+
+/* a collection set or gallery opens like a title page: the words, then the cover in its frame */
+html body .work-hero, html body .gal-hero {
+  position: relative; display: flex; flex-direction: column; align-items: center; text-align: center;
+  min-height: 0; height: auto; padding: 2.5rem var(--al-gut) 1.5rem; background: var(--al-paper); color: var(--al-ink); border: 0; overflow: visible;
+}
+html body .work-hero-bg, html body .gal-hero-bg {
+  position: relative; inset: auto; order: 2; width: min(100%, calc(var(--al-col) + 8rem)); aspect-ratio: 3 / 2; margin-top: 1.5rem;
+  background-color: var(--al-paper); background-size: contain !important; background-position: center; background-repeat: no-repeat; background-origin: content-box; background-clip: content-box;
+  padding: 6px; border: 1px solid var(--al-ink); filter: none; opacity: 1; transform: none; /* contain: the cover is never cropped */
+}
+html body .work-hero-overlay, html body .gal-hero-overlay { display: none; }
+html body .work-hero-content, html body .gal-hero-content { position: relative; order: 1; max-width: var(--al-col); }
+html body .work-hero-badge { display: inline-block; margin-top: 1rem; font: italic 1rem/1 var(--al-text); letter-spacing: 0; text-transform: none; color: var(--al-ink); border: 1px solid var(--al-ink); padding: .5rem .8rem; }
+html body .port-back { position: static; display: inline-flex; align-items: center; min-height: 44px; margin: 1rem var(--al-gut) 0; color: var(--al-ink); font: italic 1rem/1.2 var(--al-text); text-transform: none; letter-spacing: 0; text-decoration: underline; text-decoration-thickness: 1px; }
+html body .work-info-bar, html body .gal-info-bar { max-width: var(--al-col); margin: 0 auto; background: none; color: var(--al-ink); border: 0; border-top: 1px solid var(--al-ink); border-bottom: 1px solid var(--al-ink); padding: 1rem 0; }
+html body .work-gal-section, html body .gal-photo-section, html body .collections-section { max-width: 64rem; margin: 0 auto; background: none; padding: 2.5rem var(--al-gut); }
+html body .section-intro { max-width: var(--al-col); margin: 0 auto; padding: 2.5rem var(--al-gut) 1rem; text-align: center; flex-direction: column; }
+html body .work-gal-header { text-align: center; }
+
+/* cards and tiles: the photo in a keyline frame, the words under it in ink, no overlay */
+html body .gal-card, html body .tile, html body .coll-card { display: flex; flex-direction: column; height: auto !important; min-height: 0; background: var(--al-paper); color: var(--al-ink); border: 0; overflow: visible; text-align: center; }
+html body .gal-card-photo, html body .tile-bg, html body .coll-card-bg {
+  position: relative !important; inset: auto !important; width: auto; aspect-ratio: 3 / 2; background-origin: content-box; background-clip: content-box;
+  padding: 6px; border: 1px solid var(--al-ink); filter: none !important; opacity: 1 !important; transform: none !important;
+}
+html body .tile-bg::after, html body .gal-card-overlay, html body .tile-vignette, html body .tile-overlay { display: none !important; }
+html body .gal-card-content, html body .tile-content { position: relative !important; inset: auto !important; padding: 1rem .5rem 1.5rem; color: var(--al-ink); background: none; }
+html body .tile-description, html body .tile-cta { opacity: 1; transform: none; color: var(--al-ink); }
+html body .tile-cta, html body .gal-card-arrow { font: italic 1rem/1.2 var(--al-text); text-transform: none; letter-spacing: 0; color: var(--al-ink); text-decoration: underline; text-decoration-thickness: 1px; position: static; }
+html body .gal-card:hover .gal-card-photo, html body .tile:hover .tile-bg { transform: none !important; }
+html body .portfolio-grid, html body .work-gal-grid, html body .collections-grid { gap: 1.5rem 2rem; }
+
+html body .gal-card, html body .tile { aspect-ratio: auto; cursor: pointer; }
+html body .gal-card[class*="gc-"], html body .tile[class*="tile-"] { background: var(--al-paper) !important; }
+html body .gal-card-meta { justify-content: center; gap: .75rem; flex-wrap: wrap; }
+html body .gal-card-type { border: 0; padding: 0; }
+html body .gal-card-arrow, html body .tile-number { display: none; }
+html body .gal-card:hover .gal-card-title, html body .tile:hover .tile-title { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .15em; }
+html body .work-gal-header .wg-eyebrow { font: italic 1rem/1.3 var(--al-text); letter-spacing: 0; text-transform: none; opacity: 1; color: var(--al-label); }
+html body .work-gal-header h2 { font-style: normal; opacity: 1; }
+html body .tile { animation: none; }
+
+html body .tile .tile-bg, html body [class*="tile-"] .tile-bg { padding: 6px; border: 1px solid var(--al-ink); background-origin: content-box; background-clip: content-box; background-color: var(--al-paper); }
+html body .tile-cta-line { display: none; }
+html body .section-label-vert { text-align: center; display: block; }
+html body .gal-photo-grid .gal-photo-cell { padding: 6px; border: 1px solid var(--al-ink); background: var(--al-paper); }
+
+/* photos inside a gallery */
+html body .gal-photo-cell { background: var(--al-paper); border: 1px solid var(--al-ink); padding: 6px; }
+html body .gal-photo-cell img { filter: none !important; }
+html body .gal-photo-title { font: italic .9375rem/1.4 var(--al-text); text-transform: none; letter-spacing: 0; color: var(--al-label); }
+html body .gal-photo-hover, html body .gal-photo-expand { background: none; }
+html body .work-empty, html body .gal-photo-empty { background: none; color: var(--al-label); border: 1px dotted rgba(21, 32, 26, .5); font: italic 1rem/1.6 var(--al-text); text-transform: none; letter-spacing: 0; }
+
+/* the lightbox is the dark page, so the photographs read true */
+html body .lightbox { background: var(--al-ink); color: var(--al-paper); }
+html body .lb-title { font: 400 2rem/1.05 var(--al-disp); text-transform: none; color: var(--al-paper); font-style: normal; }
+html body .lb-counter, html body .lb-details { color: var(--al-sage); font: italic 1rem/1.4 var(--al-text); letter-spacing: 0; text-transform: none; }
+html body .lb-close, html body .lb-prev, html body .lb-next { color: var(--al-paper); min-width: 44px; min-height: 44px; }
+html body .lb-buy, html body .lb-story { display: inline-flex; align-items: center; min-height: 44px; padding: .45rem 1.2rem; background: var(--al-mark); color: var(--al-ink); border: 0; outline: 1px solid var(--al-ink); outline-offset: -4px; font: 400 1.125rem/1.1 var(--al-disp); text-transform: none; letter-spacing: 0; }
+html body .lightbox img { filter: none !important; }
+
+html body .quote-strip { background: none; border: 0; padding: 2.5rem var(--al-gut); text-align: center; }
+html body .quote-text { font: 400 1.75rem/1.2 var(--al-disp); text-transform: none; color: var(--al-ink); font-style: normal; letter-spacing: 0; }
+html body .quote-attr { font: italic 1rem/1.4 var(--al-text); text-transform: none; letter-spacing: 0; color: var(--al-label); }
+
+/* story pages (one photograph) keep their layout and take the type */
+html body .story-title { font: 400 clamp(2.5rem, 6vw, 3.75rem)/1 var(--al-disp); text-transform: none; color: var(--al-ink); font-style: normal; letter-spacing: 0; }
+html body .story-eyebrow, html body .story-edition, html body .story-buy-lbl, html body .story-caption { font: italic 1rem/1.4 var(--al-text); text-transform: none; letter-spacing: 0; color: var(--al-label); }
+html body .story-body { font: 400 1.125rem/1.7 var(--al-text); color: var(--al-ink); }
+html body .story-figure { border: 1px solid var(--al-ink); padding: 6px; background: var(--al-paper); }
+html body .story-img { filter: none !important; }
+html body .story-buy-btn { background: var(--al-ink); color: var(--al-paper); border: 0; border-radius: 0; outline: 1px solid var(--al-paper); outline-offset: -4px; font: 400 1.25rem/1.15 var(--al-disp); text-transform: none; letter-spacing: 0; min-height: 50px; }
+
+/* ---------- small screens ---------- */
+@media (max-width: 760px) {
+  .al-plates--3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .al-title { padding-top: 1rem; }
+  .al-h1 { font-size: 2.875rem; margin-bottom: .75rem !important; }
+  .al-woodcut, .al-plate--wide { margin-left: 0; margin-right: 0; }
+  .al-t-body { font-size: 1rem; line-height: 1.6; }
+  .al-ended { font-size: 1.625rem; }
+  .al-t-line { font-size: 1.0625rem; }
+  .al-signs, .al-night .al-signs { columns: 1; }
+  .al-plates--2, .al-plates--3 { grid-template-columns: 1fr; }
+  .al-specs > div { grid-template-columns: 1fr; gap: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .al-woodcut img { animation: none !important; }
+  html { scroll-behavior: auto !important; }
+}
+
+/* gallery photo cells: the image sits inside the keyline frame */
+html body .gal-photo-grid .gal-photo-img { inset: 6px; width: calc(100% - 12px); height: calc(100% - 12px); filter: none !important; }
+/* titles print in the lightbox, not over the photograph */
+html body .gal-photo-grid .gal-photo-hover { display: none; }

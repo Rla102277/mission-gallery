@@ -56,10 +56,11 @@ Each page has hardcoded default blocks in `BlockRenderer.PAGE_DEFAULTS`:
 
 ## Design System
 
-Public copy, including default content and quote attributions, never uses em dashes. Use a colon, comma, or period as appropriate.
-The public site is a sister to The Next Path: forest #15201A, cream #F2EDE3, Inter body and controls, shared layout, outlined final nav CTA and arch mark. The footer uses #111B16.
+The public site wears the Almanac, the same look as The Next Path (findthenextpath.com): a letterpress almanac kept on the workbench. One reading column on cream paper (#F2EDE3, ink #15201A), a 1px keyline frame round every photograph, a diamond rule between sections, italic over-lines, IM Fell English SC for display (never forced to capitals) and Libre Caslon Text for reading, self-hosted in `assets/fonts/` (SIL OFL). Ember #A04A10 marks display accents on paper; trail orange #E8833A only on the dark band and in the arch mark. The signature projects list is the one dark band; the lightbox is a dark viewing room.
 
-The Infinite Arch has its own mixed-case Cormorant Garamond display type, italic quotes and wordmark emphasis, antique gold #C9A24A on dark and #7A5F18 on cream, and cream reading sections. Photographs, heroes, galleries and the lightbox stay on forest. Preserve focus indicators, skip navigation, reduced motion and responsive spacing. Admin and sign-in are separate.
+The one difference from The Next Path: where it prints woodcuts, this site prints Randy's real photographs, in true color and at their own shape (never filtered, never cropped; panoramics stay 65:24). The title photograph prints in once (clip reveal), off under reduced motion.
+
+Styles: `assets/css/almanac.css`, loaded last on every public page (it overrides tia.css, blocks.css and the gallery pages' inline styles). Markup: `assets/js/block-renderer.js` (every block type and field unchanged) and `assets/js/components.js` (masthead and footer). Public copy never uses em dashes. Preserve focus indicators, skip navigation, 44px tap targets, reduced motion. Admin and sign-in are separate.
 
 ## Key Files
 - `index.html` — Homepage thin shell (block-driven)
@@ -75,7 +76,8 @@ The Infinite Arch has its own mixed-case Cormorant Garamond display type, italic
 - `assets/js/tia-data.js` — TIA data layer v8 (helpers: getPageBlocks, getPageMeta, getAllGalleries, getWorkById, getGalleryPhotos)
 - `assets/js/tia.js` — Frontend site logic (scroll effects, mobile menu, page transitions)
 - `assets/js/components.js` — Injects shared nav and footer across all pages (reads from config for dynamic nav/footer)
-- `assets/css/tia.css` — Global styles: tokens, nav, footer, page-content wrapper, grain overlay
+- `assets/css/tia.css` — Older global styles (tokens are overridden by almanac.css)
+- `assets/css/almanac.css` — The Almanac look, loaded last on every public page
 - `assets/css/blocks.css` — All block type CSS with responsive breakpoints
 - `server/index.ts` — Express server with CF API proxy + config endpoints + static files
 - `script/build.cjs` — Production build script

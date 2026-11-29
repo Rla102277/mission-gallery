@@ -1,7 +1,28 @@
+/*
+ * The Infinite Arch block renderer, Almanac edition.
+ * Same look as The Next Path (findthenextpath.com, the Almanac): a letterpress almanac kept on the workbench.
+ * One reading column on cream paper, pictures in a 1px keyline frame, a diamond rule between sections,
+ * italic over-lines, IM Fell English SC for display and Libre Caslon Text for reading, one dark band.
+ * Where The Next Path prints a woodcut, The Infinite Arch prints Randy's real photograph, in true color.
+ * Every block type and every CMS field from the earlier renderer is kept; only the markup changed.
+ */
 var BlockRenderer = {
+  /* Blocks that run full width (a dark band) take no diamond rule beside them. */
+  FULL_BLEED: { 'featured-list': 1, 'gear-strip': 1 },
+
   render: function(blocks, state) {
     if (!blocks || !blocks.length) return '';
-    return blocks.map(function(b) { return BlockRenderer.renderBlock(b, state); }).join('');
+    var out = [], prev = null;
+    blocks.forEach(function(b) {
+      var html = BlockRenderer.renderBlock(b, state);
+      if (!html) return;
+      if (prev && !BlockRenderer.FULL_BLEED[prev.type] && !BlockRenderer.FULL_BLEED[b.type] && prev.type !== 'hero' && b.type !== 'back-link') {
+        out.push(BlockRenderer.RULE);
+      }
+      out.push(html);
+      prev = b;
+    });
+    return out.join('');
   },
 
   renderBlock: function(block, state) {
@@ -15,142 +36,168 @@ var BlockRenderer = {
     return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
   },
 
-  hideUnavailableHero: function(img) {
-    var hero = img.closest('.blk-hero--wordmark');
-    if (hero) hero.classList.replace('has-hero-photo', 'no-hero-photo');
+  strip: function(s) { return String(s || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(); },
+
+  /* The diamond rule set between sections (same ornament as The Next Path). */
+  RULE: '<div class="al-rule" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 16" focusable="false"><g fill="currentColor"><rect x="0" y="7" width="96" height="2"/><rect x="144" y="7" width="96" height="2"/><path d="M120 1 L127 8 L120 15 L113 8 Z"/><circle cx="104" cy="8" r="2.5"/><circle cx="136" cy="8" r="2.5"/></g></svg></div>',
+
+  /* The almanac's signs for the calendar entries: sun, moon, leaf. */
+  SIGNS: [
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" focusable="false"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="32" cy="32" r="11"/><path d="M49 32 L59 32 M46.7 40.5 L55.4 45.5 M40.5 46.7 L45.5 55.4 M32 49 L32 59 M23.5 46.7 L18.5 55.4 M17.3 40.5 L8.6 45.5 M15 32 L5 32 M17.3 23.5 L8.6 18.5 M23.5 17.3 L18.5 8.6 M32 15 L32 5 M40.5 17.3 L45.5 8.6 M46.7 23.5 L55.4 18.5"/></g></svg>',
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" focusable="false"><path d="M40 10 A22 22 0 1 0 40 54 A17 22 0 1 1 40 10 Z" fill="currentColor"/></svg>',
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" focusable="false"><path d="M10 54 C10 24 30 10 56 8 C54 34 40 54 10 54 Z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M10 54 L44 20 M24 40 L26 28 M32 32 L38 30" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>'
+  ],
+
+  /* A photo id, photo object or full URL to a delivery URL. */
+  url: function(photo, size) {
+    if (!photo) return '';
+    if (typeof photo === 'string' && /^https?:\/\//i.test(photo)) return photo;
+    return TIA.photoUrl(photo, size || 'cover') || '';
   },
 
-  render_hero: function(d, state, id) {
-    var v = d.variant || 'wordmark';
-    if (v === 'wordmark') {
-      var heroPhoto = d.backgroundImage;
-      var url = typeof heroPhoto === 'string' && /^https?:\/\//i.test(heroPhoto)
-        ? heroPhoto : heroPhoto ? TIA.photoUrl(heroPhoto, 'hero') : '';
-      var art = url ? '<div class="hero-art" aria-hidden="true"><img src="' + BlockRenderer.esc(url) +
-        '" alt="" fetchpriority="high" onerror="BlockRenderer.hideUnavailableHero(this)"></div>' : '';
-      var tagline = (d.tagline || 'Beyond the Daydream').trim();
-      var words = tagline.split(/\s+/);
-      var lastWord = words.pop();
-      return '<section class="blk-hero blk-hero--wordmark ' + (url ? 'has-hero-photo' : 'no-hero-photo') + '" data-testid="blk-hero-' + id + '">' +
-        art +
-        '<div class="hero-copy fade-up">' +
-          '<p class="hero-eyebrow">' + (d.eyebrow || 'Fine Art Landscape Photography') + '</p>' +
-          '<h1 class="hero-title">' + BlockRenderer.esc(words.join(' ')) + ' <span class="hero-accent">' + BlockRenderer.esc(lastWord) + '</span></h1>' +
-          '<p class="hero-intro">The Infinite Arch: landscape, light, and the moment before arrival.</p>' +
-          '<div class="hero-actions"><a class="tia-button" href="/pages/galleries.html">Explore the collections <span aria-hidden="true">&#8599;</span></a>' +
-          '<a class="tia-button tia-button--outline" href="/pages/about.html">The artist statement</a></div>' +
-        '</div>' +
-        '<a class="hero-scroll" href="/pages/galleries.html"><div class="scroll-line"></div><span>' + (d.scrollText || 'Enter') + ' the collections &nbsp;&#8594;</span></a>' +
-      '</section>';
-    }
-    if (v === 'standard') {
-      var bgStyle2 = '';
-      if (d.backgroundImage) {
-        var url2 = TIA.photoUrl(d.backgroundImage, 'hero');
-        if (url2) bgStyle2 = ' style="background:linear-gradient(to bottom,rgba(13,13,13,0.6) 0%,rgba(13,13,13,0.35) 40%,rgba(13,13,13,0.7) 100%),url(\'' + url2 + '\') center/cover no-repeat"';
+  /* First usable real photo for a collection set. */
+  workCover: function(w) {
+    if (!w) return '';
+    var id = w.featuredImageId || w.coverAssetId;
+    if (!id && w.galleries) {
+      for (var gi = 0; gi < w.galleries.length && !id; gi++) {
+        var g = w.galleries[gi];
+        id = g.coverAssetId || (g.photos || [])[0];
+        var fs = g.folders || [];
+        for (var fi = 0; fi < fs.length && !id; fi++) id = fs[fi].coverAssetId || (fs[fi].photos || [])[0];
       }
-      return '<section class="blk-hero blk-hero--standard" data-testid="blk-hero-' + id + '"' + bgStyle2 + '>' +
-        (d.eyebrow ? '<p class="hero-eyebrow">' + d.eyebrow + '</p>' : '') +
-        '<h1 class="hero-title">' + (d.title || '') + '</h1>' +
-        (d.subtitle ? '<p class="hero-subtitle">' + d.subtitle + '</p>' : '') +
-        '<div class="hero-scroll"><div class="scroll-line"></div><span>' + (d.scrollText || 'Explore') + '</span></div>' +
+    }
+    return id || '';
+  },
+
+  /* If a photo fails to load, drop its frame instead of showing a broken image. */
+  hidePlate: function(img) {
+    var fig = img.closest('figure');
+    if (fig) fig.classList.add('al-empty');
+  },
+  hideUnavailableHero: function(img) { BlockRenderer.hidePlate(img); },
+
+  img: function(src, alt, eager) {
+    return '<img src="' + BlockRenderer.esc(src) + '" alt="' + BlockRenderer.esc(alt || '') + '"' +
+      (eager ? ' fetchpriority="high"' : ' loading="lazy"') + ' decoding="async" onerror="BlockRenderer.hidePlate(this)">';
+  },
+
+  /* A photograph in the keyline frame, with an optional italic caption under it. */
+  plate: function(src, alt, cls, caption, eager) {
+    if (!src) return '';
+    return '<figure class="al-plate' + (cls ? ' ' + cls : '') + '">' + BlockRenderer.img(src, alt, eager) + '</figure>' +
+      (caption ? '<p class="al-cap">' + caption + '</p>' : '');
+  },
+
+  /* "Four bodies of work.<br>One way of seeing." prints as two lines, the last one in ember. */
+  lines: function(html) {
+    var parts = String(html || '').split(/<br\s*\/?>/i).map(function(s) { return s.trim(); }).filter(Boolean);
+    if (parts.length < 2) return html || '';
+    return parts.map(function(p) { return '<span>' + p + '</span>'; }).join(' ');
+  },
+
+  /* ---------- heroes: the title page ---------- */
+  render_hero: function(d, state, id) {
+    var e = BlockRenderer.esc;
+    var v = d.variant || 'wordmark';
+    if (v === 'wordmark' || v === 'standard') {
+      var photo = d.backgroundImage, alt = '';
+      if (!photo) {
+        var works = (state.portfolioWorks || []);
+        for (var i = 0; i < works.length && !photo; i++) { photo = BlockRenderer.workCover(works[i]); alt = works[i].title || ''; }
+      }
+      var src = BlockRenderer.url(photo, 'hero');
+      var h1;
+      if (v === 'wordmark') {
+        var words = (d.tagline || 'Beyond the Daydream').trim().split(/\s+/);
+        var last = words.pop();
+        h1 = (words.length ? '<span>' + e(words.join(' ')) + '</span> ' : '') + '<span>' + e(last) + '</span>';
+      } else {
+        h1 = BlockRenderer.lines(d.title || '');
+      }
+      return '<section class="al-ch al-title" data-testid="blk-hero-' + id + '">' +
+        '<p class="al-for">' + (d.eyebrow || 'Fine Art Landscape Photography') + '</p>' +
+        '<h1 class="al-h1">' + h1 + '</h1>' +
+        (src ? '<figure class="al-woodcut">' + BlockRenderer.img(src, alt, true) + '</figure>' : '') +
+        (v === 'wordmark'
+          ? '<p class="al-t-body">The Infinite Arch: landscape, light, and the moment before arrival.</p>' +
+            '<div class="al-acts"><a class="al-btn" href="/pages/galleries.html">Explore the collections</a>' +
+            '<a class="al-aside" href="/pages/about.html">The artist statement</a></div>' +
+            '<p class="al-t-line"><a class="al-aside" href="/pages/galleries.html">' + (d.scrollText || 'Enter') + ' the collections</a></p>'
+          : (d.subtitle ? '<p class="al-t-body">' + d.subtitle + '</p>' : '')) +
       '</section>';
     }
     if (v === 'centered') {
-      return '<section class="blk-hero blk-hero--centered" data-testid="blk-hero-' + id + '">' +
-        (d.eyebrow ? '<span class="cs-eyebrow">' + d.eyebrow + '</span>' : '') +
-        '<h1 class="cs-title">' + (d.title || '') + '</h1>' +
-        (d.titleSub ? '<div class="cs-title-sub">' + d.titleSub + '</div>' : '') +
-        '<div class="cs-rule"></div>' +
-        (d.location ? '<p class="cs-location">' + d.location + '</p>' : '') +
-        (d.subtitle ? '<p class="cs-sub">' + d.subtitle + '</p>' : '') +
-        (d.body ? '<p class="cs-body">' + d.body + '</p>' : '') +
+      return '<section class="al-ch al-title" data-testid="blk-hero-' + id + '">' +
+        (d.eyebrow ? '<p class="al-for">' + d.eyebrow + '</p>' : '') +
+        '<h1 class="al-h1"><span>' + (d.title || '') + '</span>' + (d.titleSub ? ' <span>' + d.titleSub + '</span>' : '') + '</h1>' +
+        (d.location ? '<p class="al-cs">' + d.location + '</p>' : '') +
+        (d.subtitle ? '<p class="al-ended">' + d.subtitle + '</p>' : '') +
+        (d.body ? '<p class="al-t-body">' + d.body + '</p>' : '') +
       '</section>';
     }
     if (v === 'masthead') {
-      return '<div class="blk-masthead-page" data-testid="blk-hero-' + id + '">' +
-        '<div class="about-corner tl"></div><div class="about-corner tr"></div>' +
-        '<div class="about-corner bl"></div><div class="about-corner br"></div>' +
-        '<div class="masthead">' +
-          '<div class="mh-rule-heavy"></div><div class="mh-rule-thin"></div>' +
-          '<span class="mh-the">the</span>' +
-          '<span class="mh-infinite">Infinite</span>' +
-          '<span class="mh-arch">Arch</span>' +
-          '<div class="mh-rule-thin-b"></div>' +
-          '<span class="mh-tagline">' + (d.tagline || 'Beyond the Daydream') + '</span>' +
-          '<div class="mh-rule-heavy-b"></div>' +
-        '</div>' +
-        (d.label ? '<p class="mh-section-label">' + d.label + '</p>' : '') +
-      '</div>';
+      return '<section class="al-ch al-title" data-testid="blk-hero-' + id + '">' +
+        (d.label ? '<p class="al-for">' + d.label + '</p>' : '') +
+        '<h1 class="al-h1"><span>The Infinite</span> <span>Arch</span></h1>' +
+        '<p class="al-ended">' + (d.tagline || 'Beyond the Daydream') + '</p>' +
+      '</section>';
     }
     return '';
   },
 
+  /* ---------- reading ---------- */
   render_text: function(d, state, id) {
     var v = d.variant || 'default';
     if (v === 'default') {
-      return '<div class="blk-text" data-reveal="0" data-testid="blk-text-' + id + '">' +
-        (d.eyebrow ? '<span class="eyebrow">' + d.eyebrow + '</span>' : '') +
-        (d.heading ? '<p class="blk-text__heading">' + d.heading + '</p>' : '') +
-        (d.body ? d.body.split('\n\n').map(function(p) { return '<p class="blk-text__body">' + p + '</p>'; }).join('') : '') +
-        (d.ctaText ? '<a href="' + (d.ctaUrl || '#') + '" class="cta-link" data-testid="link-cta-' + id + '"><div class="cta-line"></div>' + d.ctaText + '</a>' : '') +
-      '</div>';
+      var paras = d.body ? d.body.split('\n\n') : [];
+      return '<section class="al-ch" data-testid="blk-text-' + id + '">' +
+        (d.eyebrow ? '<p class="al-for">' + d.eyebrow + '</p>' : '') +
+        (d.heading ? '<h2 class="al-h2">' + d.heading + '</h2>' : '') +
+        paras.map(function(p, i) { return '<p' + (i === 0 ? ' class="al-dropcap"' : '') + '>' + p + '</p>'; }).join('') +
+        (d.ctaText ? '<p class="al-center"><a href="' + (d.ctaUrl || '#') + '" class="al-aside" data-testid="link-cta-' + id + '">' + d.ctaText + '</a></p>' : '') +
+      '</section>';
     }
     if (v === 'pull-quote') {
-      return '<div class="blk-pull-quote" data-reveal="0" data-testid="blk-text-' + id + '">' +
-        (d.line1 ? '<p class="pq-line-1">' + d.line1 + '</p>' : '') +
-        (d.line2 ? '<p class="pq-line-2">' + d.line2 + '</p>' : '') +
-      '</div>';
+      return '<section class="al-ch" data-testid="blk-text-' + id + '">' +
+        (d.line1 ? '<blockquote class="al-bq"><p class="al-maxim">' + d.line1 + '</p></blockquote>' : '') +
+        (d.line2 ? '<p class="al-lead al-center">' + d.line2 + '</p>' : '') +
+      '</section>';
     }
     if (v === 'article') {
-      return '<div class="blk-article" data-reveal="0" data-testid="blk-text-' + id + '">' +
-        '<div class="article-body">' + (d.body || '') + '</div>' +
-        (d.closing ? '<p class="article-closing">' + d.closing + '</p>' : '') +
-      '</div>';
+      return '<section class="al-ch al-article" data-testid="blk-text-' + id + '">' +
+        (d.body || '') +
+        (d.closing ? '<p class="al-closing">' + d.closing + '</p>' : '') +
+      '</section>';
     }
     return '';
   },
 
-  render_divider: function(d, state, id) {
-    return '<div class="blk-divider" data-reveal="0" data-testid="blk-divider-' + id + '">' +
-      '<div class="divider-rule"></div>' +
-      '<span class="divider-mark">&#x2736;</span>' +
-      '<div class="divider-rule"></div>' +
-    '</div>';
-  },
+  /* The diamond rule already sits between every section, so a divider adds nothing of its own. */
+  render_divider: function() { return ''; },
 
+  /* ---------- collections: chapters, each with its photograph ---------- */
   render_collections_grid: function(d, state, id) {
     var works = (state.portfolioWorks || []);
     var tiles = works.length ? works : (typeof TIA !== 'undefined' && TIA.DEFAULT_PORTFOLIO_WORKS ? TIA.DEFAULT_PORTFOLIO_WORKS : []);
-    var tileClasses = ['ct-1','ct-2','ct-3','ct-4'];
-    var tilesHtml = tiles.map(function(w, i) {
-      var cls = tileClasses[i % tileClasses.length];
-      var coverId = w.coverAssetId;
-      if (!coverId && w.galleries) {
-        for (var gi = 0; gi < w.galleries.length; gi++) {
-          var gp = w.galleries[gi].photos || [];
-          if (gp.length) { coverId = gp[0]; break; }
-        }
-      }
-      var coverUrl = coverId ? TIA.photoUrl(coverId, 'hero') : '';
-      var bgStyle = coverUrl ? "background-image:url('" + coverUrl + "');background-size:cover;background-position:center;" : '';
-      return '<a href="/pages/galleries.html' + (w.id ? '?work=' + encodeURIComponent(w.id) : '') + '" class="coll-tile ' + cls + '" data-testid="coll-tile-' + (i+1) + '">' +
-        '<div class="tile-bg" style="' + bgStyle + '"></div><div class="tile-vignette"></div>' +
-        '<div class="tile-content"><span class="tile-tag">' + (w.type || 'Series') + '</span><div class="tile-rule-s"></div>' +
-        '<h3 class="tile-h">' + (w.title || 'Untitled') + '</h3>' +
-        (w.subtitle ? '<p class="tile-sub">' + w.subtitle + '</p>' : '') +
-        '</div></a>';
+    var items = tiles.map(function(w, i) {
+      var href = '/pages/galleries.html' + (w.id ? '?work=' + encodeURIComponent(w.id) : '');
+      var src = BlockRenderer.url(BlockRenderer.workCover(w), 'cover');
+      return '<li data-testid="coll-tile-' + (i+1) + '">' +
+        (src ? '<a class="al-plate-link" href="' + href + '" tabindex="-1" aria-hidden="true">' + BlockRenderer.plate(src, '', 'al-plate--wide') + '</a>' : '') +
+        '<span class="al-cn">No. ' + (i + 1) + ' &middot; ' + (w.type || 'Series') + '</span>' +
+        '<h3><a href="' + href + '">' + (w.title || 'Untitled') + '</a></h3>' +
+        (w.subtitle ? '<p class="al-cs">' + w.subtitle + '</p>' : '') +
+      '</li>';
     }).join('');
-
-    return '<section class="blk-collections" data-reveal="0" data-testid="blk-collections-' + id + '">' +
-      '<div class="collections-header">' +
-        '<h2>' + (d.heading || 'Four bodies of work.<br>One way of seeing.') + '</h2>' +
-        (d.ctaText ? '<a href="' + (d.ctaUrl || '/pages/portfolio.html') + '" data-testid="link-collections-viewall"><div class="cta-line"></div>' + d.ctaText + '</a>' : '') +
-      '</div>' +
-      '<div class="coll-grid" id="collGrid" data-testid="collections-grid">' + tilesHtml + '</div>' +
+    return '<section class="al-ch" data-testid="blk-collections-' + id + '">' +
+      '<h2 class="al-h2">' + BlockRenderer.lines(d.heading || 'Four bodies of work.<br>One way of seeing.') + '</h2>' +
+      (d.ctaText ? '<p class="al-center"><a class="al-aside" href="' + (d.ctaUrl || '/pages/portfolio.html') + '" data-testid="link-collections-viewall">' + d.ctaText + '</a></p>' : '') +
+      '<ol class="al-chapters" id="collGrid" data-testid="collections-grid">' + items + '</ol>' +
     '</section>';
   },
 
+  /* ---------- signature projects: the one dark page ---------- */
   render_featured_list: function(d, state, id) {
     var works = (state.portfolioWorks || []);
     var defaultItems = [
@@ -161,324 +208,226 @@ var BlockRenderer = {
     var items = d.items || (works.length ? works.map(function(w) {
       return { tag: (w.type || 'Series') + (w.location ? ' &middot; ' + w.location : ''), title: w.title || 'Untitled', description: w.description || '' };
     }) : defaultItems);
-
-    var itemsHtml = items.map(function(item, i) {
-      var num = String(i + 1).padStart(2, '0');
-      return '<div class="featured-item" data-testid="featured-item-' + (i+1) + '">' +
-        '<div class="featured-num">' + num + '</div><div>' +
-        '<span class="featured-tag">' + (item.tag || '') + '</span>' +
-        '<h3 class="featured-title">' + (item.title || '') + '</h3>' +
-        (item.description ? '<p class="featured-desc">' + item.description + '</p>' : '') +
-        '</div></div>';
+    var list = items.map(function(item, i) {
+      return '<li data-testid="featured-item-' + (i+1) + '">' +
+        '<span class="al-cn">No. ' + (i + 1) + '</span>' +
+        '<h3>' + (item.title || '') + '</h3>' +
+        (item.tag ? '<p class="al-cs">' + item.tag + '</p>' : '') +
+        (item.description ? '<p>' + item.description + '</p>' : '') +
+      '</li>';
     }).join('');
-
-    return '<section class="blk-featured" data-reveal="0" data-testid="blk-featured-' + id + '">' +
-      '<div class="featured-header">' +
-        (d.eyebrow ? '<span class="eyebrow">' + d.eyebrow + '</span>' : '') +
-        '<h2>' + (d.heading || '') + '</h2>' +
-      '</div>' +
-      '<div class="featured-list" id="featuredList" data-testid="featured-list">' + itemsHtml + '</div>' +
-    '</section>';
+    return '<section class="al-night" data-testid="blk-featured-' + id + '"><div class="al-night-in">' +
+      '<span class="al-moon" aria-hidden="true">' + BlockRenderer.SIGNS[1] + '</span>' +
+      (d.eyebrow ? '<p class="al-for">' + d.eyebrow + '</p>' : '') +
+      '<h2 class="al-h2">' + (d.heading || '') + '</h2>' +
+      '<ol class="al-chapters al-chapters--night" id="featuredList" data-testid="featured-list">' + list + '</ol>' +
+    '</div></section>';
   },
 
+  /* ---------- the approach: numbered like chapters ---------- */
   render_process_grid: function(d, state, id) {
-    var items = d.items || [];
-    var itemsHtml = items.map(function(item, i) {
-      var num = String(i + 1).padStart(2, '0');
-      return '<div class="process-card"><div class="pc-num">' + num + '</div>' +
-        '<h3 class="pc-title">' + (item.title || '') + '</h3>' +
-        '<p class="pc-body">' + (item.body || '') + '</p></div>';
+    var items = (d.items || []).map(function(item, i) {
+      return '<li><span class="al-cn">No. ' + (i + 1) + '</span><h3>' + (item.title || '') + '</h3><p>' + (item.body || '') + '</p></li>';
     }).join('');
-
-    return '<section class="blk-process" data-reveal="0" data-testid="blk-process-' + id + '" style="padding-top:100px;">' +
-      '<div class="process-header">' +
-        (d.eyebrow ? '<span class="eyebrow">' + d.eyebrow + '</span>' : '') +
-        '<h2>' + (d.heading || '') + '</h2>' +
-      '</div>' +
-      '<div class="process-grid">' + itemsHtml + '</div>' +
+    return '<section class="al-ch" data-testid="blk-process-' + id + '">' +
+      (d.eyebrow ? '<p class="al-for">' + d.eyebrow + '</p>' : '') +
+      '<h2 class="al-h2">' + (d.heading || '') + '</h2>' +
+      '<ol class="al-chapters">' + items + '</ol>' +
     '</section>';
   },
 
   render_callout: function(d, state, id) {
-    return '<div class="blk-callout" data-reveal="0" data-testid="blk-callout-' + id + '">' +
-      '<div>' +
-        (d.eyebrow ? '<span class="hhc-eyebrow">' + d.eyebrow + '</span>' : '') +
-        '<h2 class="hhc-title">' + (d.title || '') + '</h2>' +
-        (d.subtitle ? '<p class="hhc-sub">' + d.subtitle + '</p>' : '') +
-        (d.body ? '<p class="hhc-body">' + d.body + '</p>' : '') +
-      '</div>' +
-      (d.ctaText ? '<a href="' + (d.ctaUrl || '#') + '" class="hhc-cta" data-testid="link-callout-' + id + '"><div class="cta-line" style="background:var(--gold);"></div>' + d.ctaText + '</a>' : '') +
-    '</div>';
+    return '<section class="al-ch" data-testid="blk-callout-' + id + '"><div class="al-trailhead">' +
+      (d.eyebrow ? '<p class="al-for">' + d.eyebrow + '</p>' : '') +
+      '<h3>' + (d.title || '') + '</h3>' +
+      (d.subtitle ? '<p class="al-cs">' + d.subtitle + '</p>' : '') +
+      (d.body ? '<p>' + d.body + '</p>' : '') +
+      (d.ctaText ? '<p><a href="' + (d.ctaUrl || '#') + '" class="al-aside" data-testid="link-callout-' + id + '">' + d.ctaText + '</a></p>' : '') +
+    '</div></section>';
   },
 
+  /* ---------- services: calendar entries with a sign ---------- */
   render_services_grid: function(d, state, id) {
-    var items = d.items || [];
-    var itemsHtml = items.map(function(item) {
+    var items = (d.items || []).map(function(item, i) {
       var trail = item.title === 'Trail and Lens';
-      return (trail ? '<a class="service-card" href="https://intelligent-crushing-unit.replit.app/ways-in">' : '<div class="service-card">') +
-        '<h3 class="sc-title">' + (item.title || '') + '</h3>' +
-        '<p class="sc-body">' + (item.body || '') + '</p>' +
-        (item.price ? '<span class="sc-price">' + item.price + '</span>' : '') +
-      (trail ? '</a>' : '</div>');
+      var title = trail ? '<a href="https://findthenextpath.com/ways-in">' + (item.title || '') + '</a>' : (item.title || '');
+      return '<li class="al-entry' + (i === 0 ? ' al-entry--feature' : '') + '">' +
+        '<span class="al-sign" aria-hidden="true">' + BlockRenderer.SIGNS[i % 3] + '</span>' +
+        '<h3>' + title + '</h3>' +
+        '<p>' + (item.body || '') + '</p>' +
+        (item.price ? '<p class="al-price">' + item.price + '</p>' : '') +
+      '</li>';
     }).join('');
-
-    return '<section class="blk-services" data-reveal="0" data-testid="blk-services-' + id + '">' +
-      '<div class="services-header">' +
-        (d.eyebrow ? '<span class="eyebrow">' + d.eyebrow + '</span>' : '') +
-        '<h2>' + (d.heading || '') + '</h2>' +
-      '</div>' +
-      '<div class="services-grid">' + itemsHtml + '</div>' +
+    return '<section class="al-ch" data-testid="blk-services-' + id + '">' +
+      (d.eyebrow ? '<p class="al-for">' + d.eyebrow + '</p>' : '') +
+      '<h2 class="al-h2">' + (d.heading || '') + '</h2>' +
+      '<ol class="al-calendar">' + items + '</ol>' +
     '</section>';
   },
 
+  /* ---------- the sign-up page ---------- */
   render_newsletter: function(d, state, id) {
-    return '<div class="blk-newsletter" data-reveal="0" data-testid="blk-newsletter-' + id + '">' +
-      (d.eyebrow ? '<span class="eyebrow">' + d.eyebrow + '</span>' : '') +
-      '<h2>' + (d.heading || '') + '</h2>' +
+    var fid = 'nl-' + (id || 'x');
+    var vow = String(d.heading || '').split(/<br\s*\/?>/i).filter(function(s) { return s.trim(); })
+      .map(function(s) { return '<p>' + s.trim() + '</p>'; }).join(' ');
+    return '<section class="al-ch al-signup" data-testid="blk-newsletter-' + id + '">' +
+      (d.eyebrow ? '<p class="al-for">' + d.eyebrow + '</p>' : '') +
+      '<div class="al-vow">' + vow + '</div>' +
       (d.body ? '<p>' + d.body + '</p>' : '') +
-      '<div class="nl-form" data-testid="form-newsletter">' +
-        '<input class="nl-input" type="email" placeholder="' + (d.placeholder || 'your@email.com') + '" data-testid="input-newsletter-email" />' +
-        '<button class="nl-btn" data-testid="btn-newsletter-submit">' + (d.buttonText || 'Subscribe') + '</button>' +
-      '</div>' +
-    '</div>';
+      '<form class="nl-form al-form" data-testid="form-newsletter" onsubmit="return false">' +
+        '<label for="' + fid + '">Email</label>' +
+        '<input class="nl-input" id="' + fid + '" type="email" autocomplete="email" placeholder="' + (d.placeholder || 'your@email.com') + '" data-testid="input-newsletter-email" />' +
+        '<button class="nl-btn al-btn" type="submit" data-testid="btn-newsletter-submit">' + (d.buttonText || 'Subscribe') + '</button>' +
+      '</form>' +
+    '</section>';
   },
 
   render_quote: function(d, state, id) {
-    return '<div class="blk-quote" data-reveal="0" data-testid="blk-quote-' + id + '">' +
-      '<div class="qs-rule"></div>' +
-      '<div><p class="qs-text">&ldquo;' + (d.text || '') + '&rdquo;</p>' +
-      (d.attribution ? '<span class="qs-attr">' + d.attribution + '</span>' : '') +
-      '</div>' +
-      '<div class="qs-rule"></div>' +
-    '</div>';
+    return '<section class="al-ch" data-testid="blk-quote-' + id + '">' +
+      '<blockquote class="al-bq"><p class="al-maxim">&ldquo;' + (d.text || '') + '&rdquo;</p></blockquote>' +
+      (d.attribution ? '<p class="al-cs al-center">' + d.attribution + '</p>' : '') +
+    '</section>';
   },
 
   render_stats_bar: function(d, state, id) {
-    var items = d.items || [];
-    var itemsHtml = items.map(function(item, i) {
-      return '<div class="cs-stat">' +
-        '<span class="cs-stat-val" data-testid="text-stat-' + i + '">' + (item.value || '') + '</span>' +
-        '<span class="cs-stat-lbl">' + (item.label || '') + '</span>' +
-      '</div>';
+    var items = (d.items || []).map(function(item, i) {
+      return '<div><dt data-testid="text-stat-' + i + '">' + (item.value || '') + '</dt><dd>' + (item.label || '') + '</dd></div>';
     }).join('');
-    return '<div class="blk-stats" data-testid="blk-stats-' + id + '">' + itemsHtml + '</div>';
+    return '<section class="al-ch" data-testid="blk-stats-' + id + '"><dl class="al-stats">' + items + '</dl></section>';
   },
 
   render_image_text: function(d, state, id) {
-    var imgUrl = d.imageId ? TIA.photoUrl(d.imageId, 'cover') : '';
-    var pos = d.imagePosition || 'left';
-    return '<div class="blk-image-text blk-image-text--' + pos + '" data-reveal="0" data-testid="blk-image-text-' + id + '">' +
-      '<div class="blk-it-image">' +
-        (imgUrl ? '<img src="' + imgUrl + '" alt="" loading="lazy" />' : '<div class="blk-it-placeholder"></div>') +
-      '</div>' +
-      '<div class="blk-it-content">' +
-        (d.heading ? '<h3 class="blk-it-heading">' + d.heading + '</h3>' : '') +
-        (d.body ? '<p class="blk-it-body">' + d.body + '</p>' : '') +
-      '</div>' +
-    '</div>';
+    var src = BlockRenderer.url(d.imageId, 'cover');
+    return '<section class="al-ch" data-testid="blk-image-text-' + id + '">' +
+      BlockRenderer.plate(src, BlockRenderer.strip(d.heading), 'al-plate--wide') +
+      (d.heading ? '<h2 class="al-h2">' + d.heading + '</h2>' : '') +
+      (d.body ? '<p>' + d.body + '</p>' : '') +
+    '</section>';
   },
 
   render_photo_grid: function(d, state, id) {
-    var photos = d.photos || [];
-    var cols = d.columns || 3;
-    var photosHtml = photos.map(function(pid, i) {
-      var url = TIA.photoUrl(pid, 'cover');
-      return url ? '<div class="blk-pg-item"><img src="' + url + '" alt="" loading="lazy" data-testid="photo-' + i + '" /></div>' : '';
+    var cols = Math.min(d.columns || 3, 3);
+    var items = (d.photos || []).map(function(pid, i) {
+      var src = BlockRenderer.url(pid, 'cover');
+      return src ? '<li data-testid="photo-' + i + '">' + BlockRenderer.plate(src, '') + '</li>' : '';
     }).join('');
-    return '<div class="blk-photo-grid blk-pg-cols-' + cols + '" data-reveal="0" data-testid="blk-photo-grid-' + id + '">' + photosHtml + '</div>';
+    return '<section class="al-ch al-ch--wide" data-testid="blk-photo-grid-' + id + '"><ol class="al-plates al-plates--' + cols + '">' + items + '</ol></section>';
   },
 
   render_purpose_quote: function(d, state, id) {
-    return '<div class="blk-purpose-quote" data-testid="blk-purpose-' + id + '">' +
-      (d.text || '') +
-    '</div>';
+    return '<section class="al-ch" data-testid="blk-purpose-' + id + '"><blockquote class="al-bq"><p class="al-maxim">' + (d.text || '') + '</p></blockquote></section>';
   },
 
   render_back_link: function(d, state, id) {
-    return '<a href="' + (d.url || '/') + '" class="blk-back-link" data-testid="link-back-' + id + '">' +
-      '<div class="cs-back-line"></div>' + (d.text || 'Return Home') +
-    '</a>';
+    return '<p class="al-ch al-center al-back"><a href="' + (d.url || '/') + '" class="al-aside" data-testid="link-back-' + id + '">' + (d.text || 'Return Home') + '</a></p>';
   },
 
   render_details_list: function(d, state, id) {
-    var items = d.items || [];
-    var itemsHtml = items.map(function(item, i) {
-      return '<span class="cs-detail" data-testid="text-detail-' + i + '">' + item + '</span>' +
-        (i < items.length - 1 ? '<div class="cs-detail-rule"></div>' : '');
-    }).join('');
-    return '<div class="blk-details-list" data-testid="blk-details-' + id + '">' + itemsHtml + '</div>';
+    var items = (d.items || []).map(function(item, i) { return '<li data-testid="text-detail-' + i + '">' + item + '</li>'; }).join('');
+    return '<section class="al-ch" data-testid="blk-details-' + id + '"><ul class="al-signs al-signs--one">' + items + '</ul></section>';
   },
 
   render_badge: function(d, state, id) {
-    return '<div class="blk-badge" data-testid="blk-badge-' + id + '">' + (d.text || '') + '</div>';
+    return '<p class="al-ch al-center"><span class="al-stamp" data-testid="blk-badge-' + id + '">' + (d.text || '') + '</span></p>';
   },
 
   render_email_link: function(d, state, id) {
-    return '<a href="mailto:' + (d.email || '') + '" class="blk-email-link" data-testid="link-email-' + id + '">' + (d.email || '') + '</a>';
+    return '<p class="al-ch al-center"><a href="mailto:' + (d.email || '') + '" class="al-email" data-testid="link-email-' + id + '">' + (d.email || '') + '</a></p>';
   },
 
+  /* ---------- portfolio ---------- */
   render_portfolio_statement: function(d, state, id) {
-    var e = BlockRenderer.esc;
-    return '<section class="pf-statement" data-reveal data-testid="blk-pf-stmt-' + id + '">' +
-      '<div class="pf-stmt-left">' +
-        '<span class="pf-stmt-eyebrow">' + (d.eyebrow || 'Artist Statement') + '</span>' +
-        '<h1 class="pf-stmt-title">' + (d.title || '') + '</h1>' +
-        '<div class="pf-stmt-rule"></div>' +
-        '<span class="pf-stmt-byline">' + (d.byline || '') + '</span>' +
-      '</div>' +
-      '<div class="pf-stmt-right">' +
-        '<p class="pf-stmt-quote">' + (d.quote || '') + '</p>' +
-        '<div class="pf-stmt-body">' + (d.body || '') + '</div>' +
-        '<span class="pf-stmt-signature">' + (d.signature || '') + '</span>' +
+    return '<section class="al-ch al-title" data-testid="blk-pf-stmt-' + id + '">' +
+      '<p class="al-for">' + (d.eyebrow || 'Artist Statement') + '</p>' +
+      '<h1 class="al-h1">' + (d.title || '') + '</h1>' +
+      (d.byline ? '<p class="al-cs">' + d.byline + '</p>' : '') +
+      '<div class="al-t-body al-article">' +
+        (d.quote ? '<p class="al-lead">' + d.quote + '</p>' : '') +
+        (d.body || '') +
+        (d.signature ? '<p class="al-closing">' + d.signature + '</p>' : '') +
       '</div>' +
     '</section>';
   },
 
   render_gear_strip: function(d, state, id) {
-    var items = d.items || [];
-    var html = '<div class="pf-gear-strip" data-testid="blk-gear-' + id + '">';
-    html += '<span class="pf-gear-label">' + (d.label || 'System') + '</span>';
-    html += '<div class="pf-gear-items">';
-    items.forEach(function(item) {
-      html += '<span class="pf-gear-item">' + (item || '') + '</span>';
-    });
-    html += '</div></div>';
-    return html;
+    var items = (d.items || []).map(function(item) { return '<li>' + (item || '') + '</li>'; }).join('');
+    return '<section class="al-night al-night--short" data-testid="blk-gear-' + id + '"><div class="al-night-in">' +
+      '<p class="al-for">' + (d.label || 'System') + '</p><ul class="al-signs">' + items + '</ul></div></section>';
   },
 
   render_work_block: function(d, state, id) {
     var works = (state && state.portfolioWorks) || [];
     var idx = d.workIndex !== undefined ? d.workIndex : -1;
     var mode = d.mode || 'auto';
-    var html = '';
-
     if (mode === 'auto') {
-      works.forEach(function(w, i) {
-        html += BlockRenderer._renderSingleWork(w, i, id, state);
-      });
-      return '<section class="pf-work-section" data-testid="blk-works-' + id + '">' + html + '</section>';
+      return '<div class="al-works" data-testid="blk-works-' + id + '">' +
+        works.map(function(w, i) { return (i ? BlockRenderer.RULE : '') + BlockRenderer._renderSingleWork(w, i, id, state); }).join('') + '</div>';
     }
-
     var w = works[idx];
     if (!w) return '';
-    return '<section class="pf-work-section" data-testid="blk-work-' + id + '">' +
-      BlockRenderer._renderSingleWork(w, idx, id, state) +
-    '</section>';
+    return '<div class="al-works" data-testid="blk-work-' + id + '">' + BlockRenderer._renderSingleWork(w, idx, id, state) + '</div>';
   },
 
   _renderSingleWork: function(w, i, id, state) {
-    var isReverse = i % 2 === 1;
-    var isDark = i % 2 === 1;
-    var cls = 'pf-work-block' + (isReverse ? ' reverse' : '') + (isDark ? ' dark-text' : '');
-    var imgHtml = '';
-    var coverId = w.featuredImageId || w.coverAssetId;
-    if (coverId) {
-      var url = TIA.photoUrl(coverId, 'hero');
-      if (url) imgHtml = '<img class="pf-wv-img" src="' + url + '" alt="' + BlockRenderer.esc(w.title || '') + '" loading="lazy">';
-    }
-    if (!imgHtml) {
-      imgHtml = '<div class="pf-wv-placeholder"><div class="pf-wv-ph-label">' + BlockRenderer.esc(w.title || 'Work') + '</div></div>';
-    }
+    var e = BlockRenderer.esc;
+    var src = BlockRenderer.url(BlockRenderer.workCover(w), 'hero');
     var galCount = (w.galleries || []).length;
-    var specs = '';
-    if (w.camera || w.location || w.format) {
-      specs += '<div class="pf-wt-specs">';
-      if (w.camera) specs += '<div class="pf-wts-row"><span class="pf-wts-key">Camera</span><span class="pf-wts-val">' + BlockRenderer.esc(w.camera) + '</span></div>';
-      if (w.location) specs += '<div class="pf-wts-row"><span class="pf-wts-key">Location</span><span class="pf-wts-val">' + BlockRenderer.esc(w.location) + '</span></div>';
-      if (w.format) specs += '<div class="pf-wts-row"><span class="pf-wts-key">Format</span><span class="pf-wts-val">' + BlockRenderer.esc(w.format) + '</span></div>';
-      if (galCount) specs += '<div class="pf-wts-row"><span class="pf-wts-key">Series</span><span class="pf-wts-val">' + galCount + ' galler' + (galCount === 1 ? 'y' : 'ies') + '</span></div>';
-      specs += '</div>';
-    }
-    return '<div class="' + cls + '" data-reveal>' +
-      '<div class="pf-work-visual" style="background:linear-gradient(145deg,rgba(10,20,30,0.9),rgba(5,10,15,0.95))">' + imgHtml + '</div>' +
-      '<div class="pf-work-text">' +
-        '<span class="pf-wt-series">' + BlockRenderer.esc(w.type || 'Series') + '</span>' +
-        '<h2 class="pf-wt-title">' + BlockRenderer.esc(w.title || '') + '</h2>' +
-        '<p class="pf-wt-sub">' + BlockRenderer.esc(w.subtitle || '') + '</p>' +
-        '<p class="pf-wt-body">' + BlockRenderer.esc(w.description || '') + '</p>' +
-        '<div class="pf-wt-rule"></div>' +
-        specs +
-        '<a href="/pages/galleries.html?work=' + (w.id || '') + '" class="pf-wt-cta" data-testid="link-work-' + (w.id || i) + '">View Galleries &nbsp;&#8594;</a>' +
-      '</div>' +
-    '</div>';
+    var rows = '';
+    if (w.camera) rows += '<div><dt>Camera</dt><dd>' + e(w.camera) + '</dd></div>';
+    if (w.location) rows += '<div><dt>Location</dt><dd>' + e(w.location) + '</dd></div>';
+    if (w.format) rows += '<div><dt>Format</dt><dd>' + e(w.format) + '</dd></div>';
+    if (rows && galCount) rows += '<div><dt>Series</dt><dd>' + galCount + ' galler' + (galCount === 1 ? 'y' : 'ies') + '</dd></div>';
+    return '<section class="al-ch al-work">' +
+      BlockRenderer.plate(src, w.title, 'al-plate--wide') +
+      '<span class="al-cn al-center">No. ' + (i + 1) + ' &middot; ' + e(w.type || 'Series') + '</span>' +
+      '<h2 class="al-h2">' + e(w.title || '') + '</h2>' +
+      (w.subtitle ? '<p class="al-cs al-center">' + e(w.subtitle) + '</p>' : '') +
+      (w.description ? '<p>' + e(w.description) + '</p>' : '') +
+      (rows ? '<dl class="al-specs">' + rows + '</dl>' : '') +
+      '<p class="al-center"><a href="/pages/galleries.html?work=' + (w.id || '') + '" class="al-btn" data-testid="link-work-' + (w.id || i) + '">View Galleries</a></p>' +
+    '</section>';
   },
 
   render_inquiry: function(d, state, id) {
-    return '<section class="pf-inquiry" data-reveal data-testid="blk-inquiry-' + id + '">' +
-      '<span class="pf-inq-eyebrow">' + (d.eyebrow || '') + '</span>' +
-      '<h2 class="pf-inq-title">' + (d.title || '') + '</h2>' +
-      '<p class="pf-inq-sub">' + (d.subtitle || '') + '</p>' +
-      (d.ctaUrl ? '<a href="' + d.ctaUrl + '" class="pf-inq-cta">' + (d.ctaText || 'Get in Touch') + ' &nbsp;&#8594;</a>' : '') +
-      (d.note ? '<span class="pf-inq-note">' + d.note + '</span>' : '') +
-    '</section>';
+    return '<section class="al-ch" data-testid="blk-inquiry-' + id + '"><div class="al-trailhead">' +
+      (d.eyebrow ? '<p class="al-for">' + d.eyebrow + '</p>' : '') +
+      '<h3>' + (d.title || '') + '</h3>' +
+      (d.subtitle ? '<p>' + d.subtitle + '</p>' : '') +
+      (d.ctaUrl ? '<p><a href="' + d.ctaUrl + '" class="al-btn">' + (d.ctaText || 'Get in Touch') + '</a></p>' : '') +
+      (d.note ? '<p class="al-cs">' + d.note + '</p>' : '') +
+    '</div></section>';
   },
 
   render_curated_grid: function(d, state, id) {
     var photos = d.photos || [];
     if (!photos.length) {
-      return '<section class="pf-curated" data-reveal data-testid="blk-curated-' + id + '">' +
-        '<div class="pf-cur-empty">Curated images will appear here once selected in the admin panel.</div>' +
-      '</section>';
+      return '<section class="al-ch" data-testid="blk-curated-' + id + '"><p class="al-cs al-center">Curated images will appear here once selected in the admin panel.</p></section>';
     }
-    var works = state.portfolioWorks || [];
-    var tilesHtml = photos.map(function(p, i) {
+    var tiles = photos.map(function(p, i) {
       var assetId = typeof p === 'string' ? p : p.assetId;
       var caption = (typeof p === 'object' && p.caption) ? p.caption : '';
-      var galleryLink = '';
+      var link = '';
       if (typeof p === 'object' && p.workId) {
-        galleryLink = '/pages/galleries.html?work=' + encodeURIComponent(p.workId);
-        if (p.galleryId) galleryLink += '&gallery=' + encodeURIComponent(p.galleryId);
+        link = '/pages/galleries.html?work=' + encodeURIComponent(p.workId);
+        if (p.galleryId) link += '&gallery=' + encodeURIComponent(p.galleryId);
       }
-      var url = TIA.photoUrl(assetId, 'cover');
-      var sizeClass = 'cur-std';
-      if (i === 0 || i % 5 === 0) sizeClass = 'cur-wide';
-      if (i % 7 === 3) sizeClass = 'cur-tall';
-      var inner = '<div class="cur-tile ' + sizeClass + '" data-testid="curated-tile-' + i + '">' +
-        (url ? '<img src="' + url + '" alt="' + BlockRenderer.esc(caption) + '" loading="lazy">' : '') +
-        '<div class="cur-tile-overlay"></div>' +
-        (caption ? '<span class="cur-tile-caption">' + BlockRenderer.esc(caption) + '</span>' : '') +
-      '</div>';
-      if (galleryLink) {
-        return '<a href="' + galleryLink + '" class="cur-tile-link">' + inner + '</a>';
-      }
-      return inner;
+      var src = BlockRenderer.url(assetId, 'cover');
+      var inner = BlockRenderer.plate(src, caption, '', caption ? BlockRenderer.esc(caption) : '');
+      return '<li class="' + ((i === 0 || i % 5 === 0) ? 'al-span' : '') + '" data-testid="curated-tile-' + i + '">' +
+        (link ? '<a class="al-plate-link" href="' + link + '">' + inner + '</a>' : inner) + '</li>';
     }).join('');
-
-    return '<section class="pf-curated" data-reveal data-testid="blk-curated-' + id + '">' +
-      (d.eyebrow ? '<span class="pf-cur-eyebrow">' + d.eyebrow + '</span>' : '') +
-      (d.heading ? '<h2 class="pf-cur-heading">' + d.heading + '</h2>' : '') +
-      '<div class="cur-grid">' + tilesHtml + '</div>' +
+    return '<section class="al-ch al-ch--wide" data-testid="blk-curated-' + id + '">' +
+      (d.eyebrow ? '<p class="al-for">' + d.eyebrow + '</p>' : '') +
+      (d.heading ? '<h2 class="al-h2">' + d.heading + '</h2>' : '') +
+      '<ol class="al-plates al-plates--2">' + tiles + '</ol>' +
     '</section>';
   },
 };
 
+/* The Almanac has one motion moment per page (the title photograph prints in), so content does not fade in.
+   Kept so pages that call it still work, and so anything marked data-reveal shows at once. */
 BlockRenderer.initReveals = function() {
-  if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    document.querySelectorAll('[data-reveal]').forEach(function(el) { el.classList.add('revealed'); });
-    return;
-  }
-  var observer = new IntersectionObserver(function(entries) {
-    entries.forEach(function(entry) {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('revealed');
-        observer.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
-  document.querySelectorAll('[data-reveal]').forEach(function(el) {
-    if (el.classList.contains('revealed')) return;
-    el.style.opacity = '0';
-    el.style.transform = 'translateY(20px)';
-    el.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
-    el.style.transitionDelay = (el.dataset.reveal || 0) + 's';
-    observer.observe(el);
-  });
-  if (!document.getElementById('blk-reveal-style')) {
-    var s = document.createElement('style');
-    s.id = 'blk-reveal-style';
-    s.textContent = '[data-reveal].revealed { opacity: 1 !important; transform: translateY(0) !important; }';
-    document.head.appendChild(s);
-  }
+  document.querySelectorAll('[data-reveal]').forEach(function(el) { el.classList.add('revealed'); el.style.opacity = ''; el.style.transform = ''; });
 };
 
 BlockRenderer.defaultBlocks = function(pageSlug) {
