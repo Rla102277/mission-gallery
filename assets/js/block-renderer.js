@@ -28,7 +28,49 @@ var BlockRenderer = {
   renderBlock: function(block, state) {
     var fn = BlockRenderer['render_' + block.type.replace(/-/g, '_')];
     if (!fn) return '';
-    return fn(block.data || {}, state || {}, block.id || '');
+    return fn(BlockRenderer.retire(block.type, block.data || {}), state || {}, block.id || '');
+  },
+
+
+  /*
+   * The Hope Hike and the expedition workshops moved to The Next Path (Randy, Nov 29 2026).
+   * The live copy sits in the admin data, so it is retired here at render time: each rule matches the
+   * old wording only, and stops applying the moment that block is edited in the admin. Nothing is
+   * written back to the config. Delete a rule once its block has been updated in the admin.
+   */
+  NEXT_PATH: 'https://findthenextpath.com',
+  retire: function(type, d) {
+    var has = function(v, re) { return typeof v === 'string' && re.test(v); };
+    var copy = function(o) { return JSON.parse(JSON.stringify(o)); };
+    if (type === 'callout' && has(d.title, /hope hike/i)) {
+      return { eyebrow: 'A sister project', title: 'The Next Path',
+        body: 'Coaching, trail and gatherings for men whose path changed.',
+        ctaText: 'Visit The Next Path', ctaUrl: BlockRenderer.NEXT_PATH };
+    }
+    if (type === 'services-grid' && d.items) {
+      var s = copy(d);
+      s.items = s.items.map(function(it) {
+        if (has(it.title, /adventure workshop/i) || has(it.body, /expedition/i) && !has(it.title, /print/i)) {
+          return { title: 'Trail and Lens', body: 'Half-day photo hikes about learning to see again, run with The Next Path. Small groups, any camera.', price: 'From $150 &middot; Spring 2027' };
+        }
+        if (has(it.body, /the expedition collections/i)) it.body = it.body.replace(/the expedition collections/i, 'the collections');
+        return it;
+      });
+      return s;
+    }
+    if (type === 'newsletter' && (has(d.heading, /expedition/i) || has(d.body, /hope hike/i))) {
+      var n = copy(d);
+      if (n.heading) n.heading = n.heading.replace(/\s*Expedition updates\.\s*(<br\s*\/?>)?\s*/i, ' ').replace(/^\s+|\s+$/g, '');
+      if (n.heading) n.heading = n.heading.replace(/^New work\.\s+/i, 'New work.<br>');
+      if (n.body) n.body = n.body.replace(/,?\s*Hope Hike news,?/i, '').replace(/new collections\s+and/i, 'new collections and').replace(/new collections\s+early/i, 'new collections and early');
+      return n;
+    }
+    if (type === 'featured-list' && d.items) {
+      var f = copy(d);
+      f.items = f.items.filter(function(it) { return !has(it.title, /hope hike/i); });
+      return f;
+    }
+    return d;
   },
 
   esc: function(s) {
@@ -201,8 +243,7 @@ var BlockRenderer = {
   render_featured_list: function(d, state, id) {
     var works = (state.portfolioWorks || []);
     var defaultItems = [
-      { tag:'Expedition &middot; Iceland 2026', title:'Beyond the Daydream: Iceland', description:'429 photographs. 8 thematic series. January light in a country that barely sees the sun. From glacial silences at J&ouml;kuls&aacute;rl&oacute;n to aurora-lit skies above Sn&aelig;fellsnes: this is the project that defines what The Infinite Arch is built to do.' },
-      { tag:'Adventure Wellness &middot; May 2026', title:'The Hope Hike: Guadalupe Peak', description:'Ten people. One summit. Three days on the highest point in Texas with resilience speaker Tia Banks. This isn&rsquo;t adventure tourism. It&rsquo;s what happens when landscape becomes the therapist. Photography documents every step.' },
+      { tag:'Iceland &middot; 2026', title:'Beyond the Daydream: Iceland', description:'429 photographs. 8 thematic series. January light in a country that barely sees the sun. From glacial silences at J&ouml;kuls&aacute;rl&oacute;n to aurora-lit skies above Sn&aelig;fellsnes: this is the project that defines what The Infinite Arch is built to do.' },
       { tag:'Ongoing &middot; North Texas', title:'The Near Distance', description:'The land you drive past every day without stopping. Palo Duro Canyon at blue hour. The Llano Estacado in winter light. Texas landscape is undershot and overlooked. That&rsquo;s exactly why it belongs in the work.' }
     ];
     var items = d.items || (works.length ? works.map(function(w) {

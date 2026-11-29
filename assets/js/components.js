@@ -19,7 +19,7 @@
     nav = [
       { label: 'Home', href: '/' }, { label: 'Portfolio', href: '/pages/portfolio.html' },
       { label: 'Galleries', href: '/pages/galleries.html' }, { label: 'About', href: '/pages/about.html' },
-      { label: 'Prints', href: '/pages/prints.html' }, { label: 'Hope Hike', href: '/pages/hope-hike.html' },
+      { label: 'Prints', href: '/pages/prints.html' },
       { label: 'Contact', href: '/pages/contact.html' }
     ];
   }
@@ -30,6 +30,10 @@
     '<path d="M15 34.5 V15" stroke="#E8833A" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 4"/></svg>';
   var RULE = '<div class="al-rule" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 16" focusable="false"><g fill="currentColor"><rect x="0" y="7" width="96" height="2"/><rect x="144" y="7" width="96" height="2"/><path d="M120 1 L127 8 L120 15 L113 8 Z"/><circle cx="104" cy="8" r="2.5"/><circle cx="136" cy="8" r="2.5"/></g></svg></div>';
 
+  /* The Hope Hike moved to The Next Path (Nov 29 2026): a saved Hope Hike link now goes there. */
+  nav = nav.map(function(n) {
+    return /hope-hike/.test(n.href || '') ? { label: 'The Next Path', href: 'https://findthenextpath.com', visible: true } : n;
+  });
   var last = nav.length - 1;
   var items = nav.map(function(item, i) {
     return '<li' + (i === last ? ' class="al-join"' : '') + '><a href="' + (item.href || '/') + '">' + (item.label || '') + '</a></li>';

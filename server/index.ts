@@ -299,6 +299,10 @@ function registerRoutes() {
   app.get("/test/lightroom", (_req, res) => {
     res.sendFile(path.join(publicDir, "pages", "lightroom-connect.html"));
   });
+  // The Hope Hike moved to The Next Path (Nov 29 2026): send the old page there.
+  app.get(["/pages/hope-hike.html", "/pages/hope-hike"], (_req, res) => {
+    res.redirect(301, "https://findthenextpath.com");
+  });
   app.use(express.static(publicDir));
 
   // Pages created in the admin page builder have no physical HTML file.
@@ -342,7 +346,7 @@ function registerRoutes() {
 
   app.get("/sitemap.xml", (req, res) => {
     const base = `https://${req.get("host") || "infinitearchphoto.com"}`;
-    const urls: string[] = ["/", "/pages/portfolio.html", "/pages/galleries.html", "/pages/about.html", "/pages/prints.html", "/pages/hope-hike.html", "/pages/contact.html"];
+    const urls: string[] = ["/", "/pages/portfolio.html", "/pages/galleries.html", "/pages/about.html", "/pages/prints.html", "/pages/contact.html"];
     const builtIn = new Set(["home", "portfolio", "about", "prints", "hope-hike", "contact"]);
     Object.keys(configCache?.pages || {}).forEach(slug => {
       if (!builtIn.has(slug) && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) urls.push(`/pages/${slug}.html`);
