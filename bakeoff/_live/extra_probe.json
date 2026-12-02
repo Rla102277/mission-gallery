@@ -1,0 +1,547 @@
+{
+ "061cdec0-079b-4eb5-ed7c-7ce72e14a500": {
+  "w": 511,
+  "h": 768,
+  "ratio": 0.665,
+  "file": "DSCF3031.jpg",
+  "inFolder": true
+ },
+ "bbf78a76-ccdd-4e34-969d-2ad030a58c00": {
+  "w": 1151,
+  "h": 768,
+  "ratio": 1.499,
+  "file": "GroundedJewels.jpg",
+  "inFolder": true
+ },
+ "46d239e8-16be-4bb4-cff0-146250174b00": {
+  "w": 1024,
+  "h": 768,
+  "ratio": 1.333,
+  "file": "IMG_0963.jpg",
+  "inFolder": true
+ },
+ "336c718e-ab7e-45d4-a135-6c3c60f2ba00": {
+  "w": 1024,
+  "h": 768,
+  "ratio": 1.333,
+  "file": "GFXS4126.jpg",
+  "inFolder": true
+ },
+ "4cbd4c58-9e4b-448b-f8a5-4cf438c91b00": {
+  "w": 1151,
+  "h": 768,
+  "ratio": 1.499,
+  "file": "DiamondOnABeach.jpg",
+  "inFolder": true
+ },
+ "8fd43213-a965-459b-0e09-79f3bad00800": {
+  "w": 1151,
+  "h": 768,
+  "ratio": 1.499,
+  "file": "DSCF2716.jpg",
+  "inFolder": true
+ },
+ "bf781bce-2fc1-4211-cbfa-be1c3d465c00": {
+  "w": 960,
+  "h": 768,
+  "ratio": 1.25,
+  "file": "FloatingGIants.jpg",
+  "inFolder": true
+ },
+ "aa620978-a9f6-4eff-6eca-803ac9990a00": {
+  "w": 1151,
+  "h": 768,
+  "ratio": 1.499,
+  "file": "TheArch1.jpg",
+  "inFolder": true
+ },
+ "bbf400dc-45aa-443f-3f41-e874e8136400": {
+  "w": 512,
+  "h": 768,
+  "ratio": 0.667,
+  "file": "DSCF3025.jpg",
+  "inFolder": true
+ },
+ "7bd882fd-638e-4ed9-cfb4-93b9d0354600": {
+  "w": 614,
+  "h": 768,
+  "ratio": 0.799,
+  "file": "EphemeralArch.jpg",
+  "inFolder": true
+ },
+ "cee9a4d6-f75c-4cb6-3549-3437c0ddc700": {
+  "w": 1024,
+  "h": 768,
+  "ratio": 1.333,
+  "file": "TheAscent.jpg",
+  "inFolder": true
+ },
+ "e670fe7b-1001-4d74-98ec-1f7b181cfc00": {
+  "w": 960,
+  "h": 768,
+  "ratio": 1.25,
+  "file": "TheAscentB&W.jpg",
+  "inFolder": true
+ },
+ "0aaf145f-8f30-45eb-2f74-010463118400": {
+  "w": 1366,
+  "h": 715,
+  "ratio": 1.91,
+  "file": "TheBirthOfABerg.jpg",
+  "inFolder": true
+ },
+ "4d32cb9e-99f0-470c-f714-746f8233b800": {
+  "w": 1024,
+  "h": 768,
+  "ratio": 1.333,
+  "file": "TheChasm.jpg",
+  "inFolder": true
+ },
+ "7c5ef18f-2fcf-456d-c400-78d340d34c00": {
+  "w": 1151,
+  "h": 768,
+  "ratio": 1.499,
+  "file": "TheCrashOnDiamonds.jpg",
+  "inFolder": true
+ },
+ "b3775384-9812-4911-3356-4b9653ddaf00": {
+  "w": 1151,
+  "h": 768,
+  "ratio": 1.499,
+  "file": "TheFadingLight.jpg",
+  "inFolder": true
+ },
+ "b71ecadd-a353-4af2-d71d-b1b16aa70300": {
+  "w": 576,
+  "h": 768,
+  "ratio": 0.75,
+  "file": "TheHorizon.jpg",
+  "inFolder": true
+ },
+ "e12d97a0-c815-4a2a-fa78-9577ca25a100": {
+  "w": 584,
+  "h": 768,
+  "ratio": 0.76,
+  "file": "TheHidden_GljuÌfrabuÌi.jpg",
+  "inFolder": true
+ },
+ "33491681-d79a-496c-8ff1-70dc3599ca00": {
+  "w": 1024,
+  "h": 768,
+  "ratio": 1.333,
+  "file": "TheIceDiamond.jpg",
+  "inFolder": true
+ },
+ "aa8a7263-5ff3-4cba-3e79-6f3ed3392800": {
+  "w": 1024,
+  "h": 768,
+  "ratio": 1.333,
+  "file": "TheEmptySoul.jpg",
+  "inFolder": true
+ },
+ "73832d05-096e-44e9-3d4b-e3825c0cd700": {
+  "w": 1024,
+  "h": 768,
+  "ratio": 1.333,
+  "file": "TheFirstLight.jpg",
+  "inFolder": true
+ },
+ "d6bf393f-945c-4b89-a68c-0b150a5a1300": {
+  "w": 1151,
+  "h": 768,
+  "ratio": 1.499,
+  "file": "TheFlow.jpg",
+  "inFolder": true
+ },
+ "1943be27-9d01-445f-8544-45cc9ad11a00": {
+  "w": 576,
+  "h": 768,
+  "ratio": 0.75,
+  "file": "TheIconicSentinel.jpg",
+  "inFolder": true
+ },
+ "b61ea51c-9658-4c50-8ca3-e374541e8f00": {
+  "w": 1151,
+  "h": 768,
+  "ratio": 1.499,
+  "file": "TheEmergence-Edit.jpg",
+  "inFolder": true
+ },
+ "a8e4833f-6030-4023-1e93-1b0f8094ec00": {
+  "w": 576,
+  "h": 768,
+  "ratio": 0.75,
+  "file": "TheHorizonOverRekyavik.jpg",
+  "inFolder": true
+ },
+ "ee0336b5-8709-4796-833e-3de85dce1800": {
+  "w": 576,
+  "h": 768,
+  "ratio": 0.75,
+  "file": "TheRoadToLife_Walter_Mitty.jpg",
+  "inFolder": true
+ },
+ "3f4baa9e-97b9-4c27-dfa5-a253b92b1500": {
+  "w": 576,
+  "h": 768,
+  "ratio": 0.75,
+  "file": "TheSanctuaryChurch.jpg",
+  "inFolder": true
+ },
+ "b235bc28-f073-414f-b3dc-8f61f7bf1d00": {
+  "w": 512,
+  "h": 768,
+  "ratio": 0.667,
+  "file": "TheSilentThreshold-2.jpg",
+  "inFolder": true
+ },
+ "e817dea5-e328-4c37-f447-4af0b823b800": {
+  "w": 1024,
+  "h": 768,
+  "ratio": 1.333,
+  "file": "TheSilentThreshold.jpg",
+  "inFolder": true
+ },
+ "016cb2b6-f49b-4c0d-aa40-013ac8406a00": {
+  "status": 404
+ },
+ "5aa38a2b-5112-471b-70c1-00d673752100": {
+  "w": 576,
+  "h": 768,
+  "ratio": 0.75,
+  "file": "TheQuintessence_of_Life_The Moment.jpg",
+  "inFolder": true
+ },
+ "2857af4d-a12a-47d1-8f03-51ade283cb00": {
+  "w": 1024,
+  "h": 768,
+  "ratio": 1.333,
+  "file": "TheWIld3.jpg",
+  "inFolder": true
+ },
+ "04c902c9-3653-42dc-a698-b94a3408a500": {
+  "status": 404
+ },
+ "081ed7a0-19d5-496f-ef91-6cf7147a8d00": {
+  "status": 404
+ },
+ "bdf632b2-f32c-4f76-1429-83b07a277e00": {
+  "w": 938,
+  "h": 768,
+  "ratio": 1.221,
+  "file": "TheWildIcleandicHorse.jpg",
+  "inFolder": true
+ },
+ "9245e00b-ba0c-48dd-6691-394b760a0800": {
+  "w": 614,
+  "h": 768,
+  "ratio": 0.799,
+  "file": "TheApproach-topaz.jpg",
+  "inFolder": true
+ },
+ "0cae2895-f5c9-4651-bad3-e1d44c76aa00": {
+  "status": 404
+ },
+ "155e04b9-2e0c-46b4-245f-5406e5c06b00": {
+  "status": 404
+ },
+ "1493a588-5866-483d-78dc-8722fb9fbe00": {
+  "status": 404
+ },
+ "147747a1-045a-4675-6315-cb098b808200": {
+  "status": 404
+ },
+ "1787f712-20e7-4fc0-d8f1-1bdf3af8ea00": {
+  "status": 404
+ },
+ "48cafff8-066d-4fe5-0669-64267c46c900": {
+  "w": 1151,
+  "h": 768,
+  "ratio": 1.499,
+  "file": "TheHeart.jpg",
+  "inFolder": true
+ },
+ "1f832e15-6fad-4df1-726c-d3d7ae3ed100": {
+  "status": 404
+ },
+ "18ebfe0b-cb57-42e7-d656-2062edd24a00": {
+  "status": 404
+ },
+ "24eabead-3bcd-4252-ea21-ff38fd7b0800": {
+  "status": 404
+ },
+ "86ae443b-cafc-46e0-7e36-2245bf183800": {
+  "w": 614,
+  "h": 768,
+  "ratio": 0.799,
+  "file": "TheStaircase.jpg",
+  "inFolder": true
+ },
+ "23b7b3b7-00be-4b8b-3e9d-e6a00e812f00": {
+  "status": 404
+ },
+ "2d4c2ae7-fc8d-468b-dbe6-9f41862b2800": {
+  "status": 404
+ },
+ "35709f79-7b3f-4672-6f6b-dc112dea2500": {
+  "status": 404
+ },
+ "2abca690-e8f5-4ea7-e6f5-91b858511100": {
+  "status": 404
+ },
+ "372217eb-3612-419e-3f8a-a62275cafe00": {
+  "status": 404
+ },
+ "38ad590f-88a8-4b86-905d-7db7a42ba100": {
+  "status": 404
+ },
+ "4136d14d-36e5-44c0-b338-904c8b56c900": {
+  "status": 404
+ },
+ "39a0619a-13f3-41ec-b0fb-844e9814ca00": {
+  "status": 404
+ },
+ "150a5aaf-d6d7-435e-f68f-f15867327100": {
+  "w": 1366,
+  "h": 504,
+  "ratio": 2.71,
+  "file": "DSCF2756.jpg",
+  "inFolder": false
+ },
+ "3e36f39a-fdb0-4e5f-b705-a67efb629a00": {
+  "status": 404
+ },
+ "463957ca-6193-42b1-0d28-6d213f05dd00": {
+  "status": 404
+ },
+ "42634935-6f83-4eee-559a-9f798ba62900": {
+  "status": 404
+ },
+ "441dcb78-c64e-459d-62f2-ac2e65dccf00": {
+  "status": 404
+ },
+ "4c4f3369-af42-4dc6-7564-61d58160d400": {
+  "status": 404
+ },
+ "4bc727d5-5b3d-401d-8771-76cc8fc10700": {
+  "status": 404
+ },
+ "52262239-7aac-4938-8b4e-cbc89d210500": {
+  "status": 404
+ },
+ "5b1e9358-d0df-4662-7e36-994f26ade500": {
+  "status": 404
+ },
+ "4de330a9-fc82-4a1b-ea16-fe2f723cd300": {
+  "w": 1024,
+  "h": 768,
+  "ratio": 1.333,
+  "file": "WhereDragonsFly.jpg",
+  "inFolder": true
+ },
+ "4c611ccb-bf61-4003-a988-b5e286887800": {
+  "status": 404
+ },
+ "6d748e64-28cd-4cfb-c3da-99157b239400": {
+  "status": 404
+ },
+ "66847d6e-071d-4c3c-a91b-fa53feb48200": {
+  "status": 404
+ },
+ "64250547-40a0-45c1-e274-c490a9eabf00": {
+  "status": 404
+ },
+ "723f307c-a3ae-4e0e-85f9-b6f0a882ad00": {
+  "status": 404
+ },
+ "7a811e32-b332-4a8b-a647-be4beaacdd00": {
+  "status": 404
+ },
+ "75331ca8-4859-48be-d9be-a13e094c1d00": {
+  "status": 404
+ },
+ "6c63ea07-bfd4-4c46-a91b-4904fee1a500": {
+  "status": 404
+ },
+ "690eae7d-2d6f-47a0-d18d-3c89a0c7b400": {
+  "status": 404
+ },
+ "601ccb05-cee0-411f-08c9-19f7126a8b00": {
+  "status": 404
+ },
+ "7d12fc6a-cc19-40a4-34d8-bee9df415800": {
+  "status": 404
+ },
+ "7d460cc8-532c-426f-4528-27c505e82b00": {
+  "status": 404
+ },
+ "7885cd48-1894-4ed3-d551-321c6df5fe00": {
+  "status": 404
+ },
+ "7cddccc6-5b4c-4397-76a1-07d48f19e600": {
+  "status": 404
+ },
+ "84d8d6da-7060-40f1-48c3-18956631e600": {
+  "status": 404
+ },
+ "845969c7-e60a-4e32-d7c3-1b9c19055200": {
+  "status": 404
+ },
+ "81d67b2b-83dd-41eb-e312-2b1c475f2700": {
+  "status": 404
+ },
+ "8891ad4f-df85-49a0-eb99-fc0914294100": {
+  "status": 404
+ },
+ "8580d628-4950-4b51-e0cf-270de2f14800": {
+  "status": 404
+ },
+ "8727b8eb-dd2d-40e3-99d0-e9ffb6d1ac00": {
+  "status": 404
+ },
+ "7e61eccf-6921-46cf-3e31-ca176bced200": {
+  "status": 404
+ },
+ "86d3b556-5e0a-4f88-dc39-ad46fb873c00": {
+  "status": 404
+ },
+ "86eeabb0-76c0-4d89-83a6-dca05bf1b300": {
+  "status": 404
+ },
+ "914062aa-16a8-40ac-3638-cf0cface3600": {
+  "status": 404
+ },
+ "928fe159-74a2-47b0-0cdd-9fa8b0f37300": {
+  "status": 404
+ },
+ "95f870d4-31a9-49c8-8589-4d6ea1ee9200": {
+  "status": 404
+ },
+ "a09dc356-9658-4555-aec9-00200e78ba00": {
+  "status": 404
+ },
+ "8f0e4bd9-b736-4a19-298f-58d7df8ad500": {
+  "status": 404
+ },
+ "912ffdaa-7dce-4a9a-cd41-2ce3fa5f8200": {
+  "status": 404
+ },
+ "a094a995-4ab4-4cb8-69a8-b9338ab5b200": {
+  "status": 404
+ },
+ "9359dd6f-0d9d-4b3f-1452-8a29b3ba5800": {
+  "status": 404
+ },
+ "b2e3f251-f708-4cee-1274-9c80b1d0b500": {
+  "status": 404
+ },
+ "a216afec-2624-46f3-6ec5-55cb96733400": {
+  "status": 404
+ },
+ "acb4cb09-23e5-4a6a-db08-e6ed8a7f9a00": {
+  "status": 404
+ },
+ "b42e7758-3a26-4a6e-3f33-65c7b6136400": {
+  "status": 404
+ },
+ "b83a6c7c-5e11-462e-750c-b29f93ea1e00": {
+  "status": 404
+ },
+ "aa1e2b18-8716-4ce7-b120-3f365aa7cb00": {
+  "status": 404
+ },
+ "ab5ed910-bcd9-442b-492d-81d5525e2800": {
+  "status": 404
+ },
+ "cb3b4efb-e029-4243-c82e-4ae57d823600": {
+  "status": 404
+ },
+ "ba6f4ef8-630e-467e-0b03-b2aaf5cade00": {
+  "status": 404
+ },
+ "d1ffebdc-18cb-4d22-9885-997a19a69f00": {
+  "status": 404
+ },
+ "d394b295-a88d-4b4c-95fe-056171b0e800": {
+  "status": 404
+ },
+ "c23257b8-d415-4cc3-29f7-9dd570de7300": {
+  "status": 404
+ },
+ "d416f9ef-7677-48a3-a5f0-4cd7d4e67800": {
+  "status": 404
+ },
+ "d4ad75dd-c6f4-470f-9648-9293dee27c00": {
+  "status": 404
+ },
+ "d450351f-c9b0-4a45-98d8-cd829543a600": {
+  "status": 404
+ },
+ "cf786493-77cd-48cf-aa19-2804d79fed00": {
+  "status": 404
+ },
+ "e67e895f-a413-4748-39f1-c0d19b094400": {
+  "status": 404
+ },
+ "d61c2fb9-56ef-4667-654d-a706610bda00": {
+  "status": 404
+ },
+ "efcbe648-d15c-45b3-d3ba-ded684d39d00": {
+  "status": 404
+ },
+ "ed880a7f-53de-4633-4367-b01eb5550900": {
+  "status": 404
+ },
+ "f0c4864b-59ae-4ec3-f6ef-da034c3c0200": {
+  "status": 404
+ },
+ "e599128b-fd5f-42a6-2f81-d692de6ab400": {
+  "status": 404
+ },
+ "d6571716-3f0b-4a11-8398-56c87bc56100": {
+  "status": 404
+ },
+ "e29d52cd-ba33-4bfb-a109-1b19022dcf00": {
+  "status": 404
+ },
+ "e90e120b-4ca3-409e-e5f0-f57f641b8f00": {
+  "status": 404
+ },
+ "eac708b9-35fe-430f-f79f-b4a125e6b000": {
+  "status": 404
+ },
+ "f2e23754-72d3-4308-c4bf-e3cb7bc1ae00": {
+  "status": 404
+ },
+ "f87be321-86c0-4b79-b5e8-6de51301dd00": {
+  "status": 404
+ },
+ "f9b2dc84-63d9-4142-ab18-618fc1700500": {
+  "status": 404
+ },
+ "f4ddd9cd-0980-4aa8-48d3-a681772e0f00": {
+  "status": 404
+ },
+ "f140854b-e02c-4c4e-4700-83989d680c00": {
+  "status": 404
+ },
+ "faf4ee33-e4c1-4d1b-8534-88eceb288f00": {
+  "status": 404
+ },
+ "ffe5b621-fcfa-47ba-961d-22ba4d269e00": {
+  "status": 404
+ },
+ "fdb510a1-24e4-4678-f7bb-18edb8763000": {
+  "status": 404
+ },
+ "477c2dd0-146f-4d04-c051-44b3a8868800": {
+  "w": 1024,
+  "h": 768,
+  "ratio": 1.333,
+  "file": "TheWild5.jpg",
+  "inFolder": true
+ },
+ "7f8d5ed0-4297-46aa-6a75-912795280f00": {
+  "status": 504
+ }
+}

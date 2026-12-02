@@ -1,0 +1,3400 @@
+{
+ "DHZZ7dn": {
+  "imageKey": "DHZZ7dn",
+  "filename": "Ghost Structure.jpg",
+  "sizes": {
+   "large": "https://photos.smugmug.com/The-Platform/i-DHZZ7dn/0/MwNHNVRbhXQmdnfxgsdvB4nftBF2PdsXsWRBnxjr7/L/Ghost%20Structure-L.jpg",
+   "medium": "https://photos.smugmug.com/The-Platform/i-DHZZ7dn/0/MwNHNVRbhXQmdnfxgsdvB4nftBF2PdsXsWRBnxjr7/M/Ghost%20Structure-M.jpg",
+   "xlarge": "https://photos.smugmug.com/The-Platform/i-DHZZ7dn/0/MwNHNVRbhXQmdnfxgsdvB4nftBF2PdsXsWRBnxjr7/XL/Ghost%20Structure-XL.jpg",
+   "x2large": "https://photos.smugmug.com/The-Platform/i-DHZZ7dn/0/MwNHNVRbhXQmdnfxgsdvB4nftBF2PdsXsWRBnxjr7/X2/Ghost%20Structure-X2.jpg"
+  },
+  "webUri": "https://theinfinitearch.smugmug.com/The-Platform/i-DHZZ7dn",
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Witnesses > Monuments to Nobody",
+    "camera": "FUJI GFX 100RF, Fuji X-E5, Fuji GFX 50R",
+    "location": "Various",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   },
+   {
+    "src": "portfolioWorks",
+    "path": " > Witnesses > Monuments to Nobody > The Keepers",
+    "camera": "Various",
+    "location": "American West",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   },
+   {
+    "src": "portfolioWorks",
+    "path": " > Witnesses > Monuments to Nobody > The Keepers",
+    "camera": "Various",
+    "location": "American West",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "coverAssetId"
+   },
+   {
+    "src": "portfolioWorks",
+    "path": " > Witnesses",
+    "camera": "FUJI GFX 100RF, Fuji X-E5, Yashica 35 GSN, Fuji GFX 100sii, Konica Hexar RF",
+    "location": "Iceland · Guadalupe Peak · and beyond",
+    "format": "Digital and Film",
+    "type": "Structures & Relics",
+    "field": "featuredImageId"
+   },
+   {
+    "src": "pages",
+    "field": "backgroundImage",
+    "path": " > ",
+    "type": "hero"
+   },
+   {
+    "src": "pages",
+    "field": "backgroundImage",
+    "path": " > ",
+    "type": "hero"
+   }
+  ],
+  "variants": {
+   "large": {
+    "url": "https://photos.smugmug.com/The-Platform/i-DHZZ7dn/0/MwNHNVRbhXQmdnfxgsdvB4nftBF2PdsXsWRBnxjr7/L/Ghost%20Structure-L.jpg",
+    "status": 404
+   },
+   "medium": {
+    "url": "https://photos.smugmug.com/The-Platform/i-DHZZ7dn/0/MwNHNVRbhXQmdnfxgsdvB4nftBF2PdsXsWRBnxjr7/M/Ghost%20Structure-M.jpg",
+    "status": 404
+   },
+   "x2large": {
+    "url": "https://photos.smugmug.com/The-Platform/i-DHZZ7dn/0/MwNHNVRbhXQmdnfxgsdvB4nftBF2PdsXsWRBnxjr7/X2/Ghost%20Structure-X2.jpg",
+    "status": 404
+   },
+   "xlarge": {
+    "url": "https://photos.smugmug.com/The-Platform/i-DHZZ7dn/0/MwNHNVRbhXQmdnfxgsdvB4nftBF2PdsXsWRBnxjr7/XL/Ghost%20Structure-XL.jpg",
+    "status": 404
+   }
+  }
+ },
+ "lr-64c1eee1876e4f1d92ed18b65a83e697": {
+  "imageKey": "lr-64c1eee1876e4f1d92ed18b65a83e697",
+  "filename": "e3ddacfd14f7fae487aab90a11625-Topaz-Gigapixel-2X.dng",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-64c1eee1876e4f1d92ed18b65a83e697/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-64c1eee1876e4f1d92ed18b65a83e697/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-64c1eee1876e4f1d92ed18b65a83e697/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-64c1eee1876e4f1d92ed18b65a83e697/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Witnesses > Monuments to Nobody > The Keepers",
+    "camera": "Various",
+    "location": "American West",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   }
+  ],
+  "variants": {
+   "cf_thumb": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-64c1eee1876e4f1d92ed18b65a83e697/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 22182,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "medium": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-64c1eee1876e4f1d92ed18b65a83e697/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 22182,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "cf_public": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-64c1eee1876e4f1d92ed18b65a83e697/public",
+    "w": 518,
+    "h": 768,
+    "bytes": 73004,
+    "fmt": "jpeg",
+    "ratio": 0.6745
+   },
+   "large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-64c1eee1876e4f1d92ed18b65a83e697/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 146109,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_cover": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-64c1eee1876e4f1d92ed18b65a83e697/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 146109,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "xlarge": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-64c1eee1876e4f1d92ed18b65a83e697/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 409897,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_hero": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-64c1eee1876e4f1d92ed18b65a83e697/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 409897,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_full": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-64c1eee1876e4f1d92ed18b65a83e697/full",
+    "w": 1383,
+    "h": 2048,
+    "bytes": 652840,
+    "fmt": "jpeg",
+    "ratio": 0.6753
+   },
+   "x2large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-64c1eee1876e4f1d92ed18b65a83e697/full",
+    "w": 1383,
+    "h": 2048,
+    "bytes": 652840,
+    "fmt": "jpeg",
+    "ratio": 0.6753
+   }
+  }
+ },
+ "lr-4f9e3ddacfd14f7fae487aab90a11625": {
+  "imageKey": "lr-4f9e3ddacfd14f7fae487aab90a11625",
+  "filename": "Sentinel.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-4f9e3ddacfd14f7fae487aab90a11625/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-4f9e3ddacfd14f7fae487aab90a11625/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-4f9e3ddacfd14f7fae487aab90a11625/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-4f9e3ddacfd14f7fae487aab90a11625/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Witnesses > Monuments to Nobody > The Keepers",
+    "camera": "Various",
+    "location": "American West",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   },
+   {
+    "src": "portfolioWorks",
+    "path": " > Witnesses",
+    "camera": "FUJI GFX 100RF, Fuji X-E5, Yashica 35 GSN, Fuji GFX 100sii, Konica Hexar RF",
+    "location": "Iceland · Guadalupe Peak · and beyond",
+    "format": "Digital and Film",
+    "type": "Structures & Relics",
+    "field": "coverAssetId"
+   }
+  ],
+  "variants": {
+   "cf_thumb": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-4f9e3ddacfd14f7fae487aab90a11625/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 22302,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "medium": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-4f9e3ddacfd14f7fae487aab90a11625/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 22302,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-4f9e3ddacfd14f7fae487aab90a11625/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 129963,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_public": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-4f9e3ddacfd14f7fae487aab90a11625/public",
+    "w": 518,
+    "h": 768,
+    "bytes": 73475,
+    "fmt": "jpeg",
+    "ratio": 0.6745
+   },
+   "cf_hero": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-4f9e3ddacfd14f7fae487aab90a11625/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 348095,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "xlarge": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-4f9e3ddacfd14f7fae487aab90a11625/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 348095,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_cover": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-4f9e3ddacfd14f7fae487aab90a11625/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 129963,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "x2large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-4f9e3ddacfd14f7fae487aab90a11625/full",
+    "w": 1383,
+    "h": 2048,
+    "bytes": 545651,
+    "fmt": "jpeg",
+    "ratio": 0.6753
+   },
+   "cf_full": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-4f9e3ddacfd14f7fae487aab90a11625/full",
+    "w": 1383,
+    "h": 2048,
+    "bytes": 545651,
+    "fmt": "jpeg",
+    "ratio": 0.6753
+   }
+  }
+ },
+ "lr-3b40567643e44909926a43c44a83d2c1": {
+  "imageKey": "lr-3b40567643e44909926a43c44a83d2c1",
+  "filename": "Structural Interval.raf",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-3b40567643e44909926a43c44a83d2c1/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-3b40567643e44909926a43c44a83d2c1/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-3b40567643e44909926a43c44a83d2c1/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-3b40567643e44909926a43c44a83d2c1/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Witnesses > Monuments to Nobody > The Keepers",
+    "camera": "Various",
+    "location": "American West",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   },
+   {
+    "src": "portfolioWorks",
+    "path": " > Witnesses > Monuments to Nobody",
+    "camera": "FUJI GFX 100RF, Fuji X-E5, Fuji GFX 50R",
+    "location": "Various",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "coverAssetId"
+   }
+  ],
+  "variants": {
+   "medium": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-3b40567643e44909926a43c44a83d2c1/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 25396,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "cf_thumb": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-3b40567643e44909926a43c44a83d2c1/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 25396,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "cf_cover": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-3b40567643e44909926a43c44a83d2c1/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 128323,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-3b40567643e44909926a43c44a83d2c1/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 128323,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_public": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-3b40567643e44909926a43c44a83d2c1/public",
+    "w": 1152,
+    "h": 768,
+    "bytes": 161293,
+    "fmt": "jpeg",
+    "ratio": 1.5
+   },
+   "x2large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-3b40567643e44909926a43c44a83d2c1/full",
+    "w": 2048,
+    "h": 1365,
+    "bytes": 452052,
+    "fmt": "jpeg",
+    "ratio": 1.5004
+   },
+   "xlarge": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-3b40567643e44909926a43c44a83d2c1/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 355030,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_hero": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-3b40567643e44909926a43c44a83d2c1/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 355030,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_full": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-3b40567643e44909926a43c44a83d2c1/full",
+    "w": 2048,
+    "h": 1365,
+    "bytes": 452052,
+    "fmt": "jpeg",
+    "ratio": 1.5004
+   }
+  }
+ },
+ "lr-79cf0cc79bb344ba8a3bbf776fe0096b": {
+  "imageKey": "lr-79cf0cc79bb344ba8a3bbf776fe0096b",
+  "filename": "TheRedRoof1.HIF",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-79cf0cc79bb344ba8a3bbf776fe0096b/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-79cf0cc79bb344ba8a3bbf776fe0096b/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-79cf0cc79bb344ba8a3bbf776fe0096b/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-79cf0cc79bb344ba8a3bbf776fe0096b/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Witnesses > The Faith That Built These Walls > The Northern Churches",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Iceland",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   },
+   {
+    "src": "portfolioWorks",
+    "path": " > Witnesses > The Faith That Built These Walls",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Iceland · and beyond",
+    "format": "Digital and Film",
+    "type": "Structures",
+    "field": "coverAssetId"
+   }
+  ],
+  "variants": {
+   "cf_thumb": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-79cf0cc79bb344ba8a3bbf776fe0096b/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 14226,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "medium": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-79cf0cc79bb344ba8a3bbf776fe0096b/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 14226,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-79cf0cc79bb344ba8a3bbf776fe0096b/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 74073,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_cover": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-79cf0cc79bb344ba8a3bbf776fe0096b/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 74073,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "xlarge": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-79cf0cc79bb344ba8a3bbf776fe0096b/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 238710,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "x2large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-79cf0cc79bb344ba8a3bbf776fe0096b/full",
+    "w": 2048,
+    "h": 1536,
+    "bytes": 331612,
+    "fmt": "jpeg",
+    "ratio": 1.3333
+   },
+   "cf_public": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-79cf0cc79bb344ba8a3bbf776fe0096b/public",
+    "w": 1024,
+    "h": 768,
+    "bytes": 76483,
+    "fmt": "jpeg",
+    "ratio": 1.3333
+   },
+   "cf_hero": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-79cf0cc79bb344ba8a3bbf776fe0096b/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 238710,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_full": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-79cf0cc79bb344ba8a3bbf776fe0096b/full",
+    "w": 2048,
+    "h": 1536,
+    "bytes": 331612,
+    "fmt": "jpeg",
+    "ratio": 1.3333
+   }
+  }
+ },
+ "lr-859a74b4197e42c28a833eb2963fa2ae": {
+  "imageKey": "lr-859a74b4197e42c28a833eb2963fa2ae",
+  "filename": "TheSanctuaryChurch.RAF",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-859a74b4197e42c28a833eb2963fa2ae/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-859a74b4197e42c28a833eb2963fa2ae/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-859a74b4197e42c28a833eb2963fa2ae/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-859a74b4197e42c28a833eb2963fa2ae/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Witnesses > The Faith That Built These Walls > The Northern Churches",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Iceland",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   }
+  ],
+  "variants": {
+   "cf_thumb": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-859a74b4197e42c28a833eb2963fa2ae/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 19409,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "medium": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-859a74b4197e42c28a833eb2963fa2ae/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 19409,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-859a74b4197e42c28a833eb2963fa2ae/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 97743,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_public": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-859a74b4197e42c28a833eb2963fa2ae/public",
+    "w": 576,
+    "h": 768,
+    "bytes": 59925,
+    "fmt": "jpeg",
+    "ratio": 0.75
+   },
+   "cf_cover": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-859a74b4197e42c28a833eb2963fa2ae/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 97743,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "xlarge": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-859a74b4197e42c28a833eb2963fa2ae/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 277731,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_full": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-859a74b4197e42c28a833eb2963fa2ae/full",
+    "w": 1536,
+    "h": 2048,
+    "bytes": 424156,
+    "fmt": "jpeg",
+    "ratio": 0.75
+   },
+   "x2large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-859a74b4197e42c28a833eb2963fa2ae/full",
+    "w": 1536,
+    "h": 2048,
+    "bytes": 424156,
+    "fmt": "jpeg",
+    "ratio": 0.75
+   },
+   "cf_hero": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-859a74b4197e42c28a833eb2963fa2ae/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 277731,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   }
+  }
+ },
+ "lr-cd2aabf536ac4034aefe7ad90f5e5a1c": {
+  "imageKey": "lr-cd2aabf536ac4034aefe7ad90f5e5a1c",
+  "filename": "TheSilentThreshold.RAF",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-cd2aabf536ac4034aefe7ad90f5e5a1c/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-cd2aabf536ac4034aefe7ad90f5e5a1c/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-cd2aabf536ac4034aefe7ad90f5e5a1c/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-cd2aabf536ac4034aefe7ad90f5e5a1c/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Witnesses > The Faith That Built These Walls > The Northern Churches",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Iceland",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   }
+  ],
+  "variants": {
+   "medium": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-cd2aabf536ac4034aefe7ad90f5e5a1c/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 29102,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "cf_thumb": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-cd2aabf536ac4034aefe7ad90f5e5a1c/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 29102,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-cd2aabf536ac4034aefe7ad90f5e5a1c/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 148583,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_cover": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-cd2aabf536ac4034aefe7ad90f5e5a1c/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 148583,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_public": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-cd2aabf536ac4034aefe7ad90f5e5a1c/public",
+    "w": 1024,
+    "h": 768,
+    "bytes": 166432,
+    "fmt": "jpeg",
+    "ratio": 1.3333
+   },
+   "cf_hero": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-cd2aabf536ac4034aefe7ad90f5e5a1c/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 421738,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "xlarge": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-cd2aabf536ac4034aefe7ad90f5e5a1c/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 421738,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_full": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-cd2aabf536ac4034aefe7ad90f5e5a1c/full",
+    "w": 2048,
+    "h": 1536,
+    "bytes": 593626,
+    "fmt": "jpeg",
+    "ratio": 1.3333
+   },
+   "x2large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-cd2aabf536ac4034aefe7ad90f5e5a1c/full",
+    "w": 2048,
+    "h": 1536,
+    "bytes": 593626,
+    "fmt": "jpeg",
+    "ratio": 1.3333
+   }
+  }
+ },
+ "lr-9d593aa84ce6485ba4889986b9856276": {
+  "imageKey": "lr-9d593aa84ce6485ba4889986b9856276",
+  "filename": "DSCF3031.RAF",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-9d593aa84ce6485ba4889986b9856276/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-9d593aa84ce6485ba4889986b9856276/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-9d593aa84ce6485ba4889986b9856276/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-9d593aa84ce6485ba4889986b9856276/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Witnesses > The Faith That Built These Walls > The Northern Churches",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Iceland",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   }
+  ],
+  "variants": {
+   "medium": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-9d593aa84ce6485ba4889986b9856276/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 8029,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-9d593aa84ce6485ba4889986b9856276/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 40688,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_thumb": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-9d593aa84ce6485ba4889986b9856276/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 8029,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "cf_cover": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-9d593aa84ce6485ba4889986b9856276/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 40688,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "xlarge": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-9d593aa84ce6485ba4889986b9856276/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 154810,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_hero": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-9d593aa84ce6485ba4889986b9856276/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 154810,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_public": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-9d593aa84ce6485ba4889986b9856276/public",
+    "w": 511,
+    "h": 768,
+    "bytes": 33798,
+    "fmt": "jpeg",
+    "ratio": 0.6654
+   },
+   "x2large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-9d593aa84ce6485ba4889986b9856276/full",
+    "w": 1365,
+    "h": 2048,
+    "bytes": 279937,
+    "fmt": "jpeg",
+    "ratio": 0.6665
+   },
+   "cf_full": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-9d593aa84ce6485ba4889986b9856276/full",
+    "w": 1365,
+    "h": 2048,
+    "bytes": 279937,
+    "fmt": "jpeg",
+    "ratio": 0.6665
+   }
+  }
+ },
+ "lr-6854647d57f64f2baf0495fd7a5cceae": {
+  "imageKey": "lr-6854647d57f64f2baf0495fd7a5cceae",
+  "filename": "TheIconicSentinel.jpeg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-6854647d57f64f2baf0495fd7a5cceae/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-6854647d57f64f2baf0495fd7a5cceae/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-6854647d57f64f2baf0495fd7a5cceae/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-6854647d57f64f2baf0495fd7a5cceae/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Witnesses > The Faith That Built These Walls > The Northern Churches",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Iceland",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   }
+  ],
+  "variants": {
+   "medium": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-6854647d57f64f2baf0495fd7a5cceae/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 23934,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "cf_thumb": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-6854647d57f64f2baf0495fd7a5cceae/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 23934,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "cf_cover": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-6854647d57f64f2baf0495fd7a5cceae/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 116393,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_public": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-6854647d57f64f2baf0495fd7a5cceae/public",
+    "w": 576,
+    "h": 768,
+    "bytes": 84917,
+    "fmt": "jpeg",
+    "ratio": 0.75
+   },
+   "large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-6854647d57f64f2baf0495fd7a5cceae/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 116393,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "xlarge": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-6854647d57f64f2baf0495fd7a5cceae/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 301102,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_hero": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-6854647d57f64f2baf0495fd7a5cceae/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 301102,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_full": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-6854647d57f64f2baf0495fd7a5cceae/full",
+    "w": 1536,
+    "h": 2048,
+    "bytes": 488909,
+    "fmt": "jpeg",
+    "ratio": 0.75
+   },
+   "x2large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-6854647d57f64f2baf0495fd7a5cceae/full",
+    "w": 1536,
+    "h": 2048,
+    "bytes": 488909,
+    "fmt": "jpeg",
+    "ratio": 0.75
+   }
+  }
+ },
+ "lr-944ab9a178d04ccb98149136b9ef8498": {
+  "imageKey": "lr-944ab9a178d04ccb98149136b9ef8498",
+  "filename": "TheRoadToLife_Walter_Mitty.jpeg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-944ab9a178d04ccb98149136b9ef8498/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-944ab9a178d04ccb98149136b9ef8498/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-944ab9a178d04ccb98149136b9ef8498/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-944ab9a178d04ccb98149136b9ef8498/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Thresholds > The Way In > The Roads That Called",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Various",
+    "format": "Digital",
+    "type": "Series",
+    "field": "photos"
+   },
+   {
+    "src": "portfolioWorks",
+    "path": " > Thresholds > The Way In",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Various",
+    "format": "Digital",
+    "type": "Series",
+    "field": "coverAssetId"
+   },
+   {
+    "src": "portfolioWorks",
+    "path": " > Thresholds",
+    "camera": "GFX 100S II",
+    "location": "Roads, trails, bridges · everywhere",
+    "format": "Digital",
+    "type": "Series",
+    "field": "coverAssetId"
+   }
+  ],
+  "variants": {
+   "cf_thumb": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-944ab9a178d04ccb98149136b9ef8498/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 18523,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "medium": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-944ab9a178d04ccb98149136b9ef8498/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 18523,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-944ab9a178d04ccb98149136b9ef8498/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 148443,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_cover": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-944ab9a178d04ccb98149136b9ef8498/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 148443,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_public": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-944ab9a178d04ccb98149136b9ef8498/public",
+    "w": 576,
+    "h": 768,
+    "bytes": 80665,
+    "fmt": "jpeg",
+    "ratio": 0.75
+   },
+   "xlarge": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-944ab9a178d04ccb98149136b9ef8498/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 398232,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_hero": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-944ab9a178d04ccb98149136b9ef8498/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 398232,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_full": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-944ab9a178d04ccb98149136b9ef8498/full",
+    "w": 1345,
+    "h": 1793,
+    "bytes": 477840,
+    "fmt": "jpeg",
+    "ratio": 0.7501
+   },
+   "x2large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-944ab9a178d04ccb98149136b9ef8498/full",
+    "w": 1345,
+    "h": 1793,
+    "bytes": 477840,
+    "fmt": "jpeg",
+    "ratio": 0.7501
+   }
+  }
+ },
+ "lr-34625474131b4736896ae1b4e4a74ecd": {
+  "imageKey": "lr-34625474131b4736896ae1b4e4a74ecd",
+  "filename": "0020_###-2.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-34625474131b4736896ae1b4e4a74ecd/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-34625474131b4736896ae1b4e4a74ecd/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-34625474131b4736896ae1b4e4a74ecd/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-34625474131b4736896ae1b4e4a74ecd/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Companions > Until You Found Your Own Path > The Ones Who Also Chose to Be Out There",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Various",
+    "format": "Digital",
+    "type": "Series",
+    "field": "photos"
+   }
+  ],
+  "variants": {
+   "medium": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-34625474131b4736896ae1b4e4a74ecd/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 20256,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "cf_thumb": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-34625474131b4736896ae1b4e4a74ecd/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 20256,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "cf_cover": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-34625474131b4736896ae1b4e4a74ecd/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 96395,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-34625474131b4736896ae1b4e4a74ecd/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 96395,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_public": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-34625474131b4736896ae1b4e4a74ecd/public",
+    "w": 1159,
+    "h": 768,
+    "bytes": 110648,
+    "fmt": "jpeg",
+    "ratio": 1.5091
+   },
+   "xlarge": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-34625474131b4736896ae1b4e4a74ecd/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 305518,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_hero": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-34625474131b4736896ae1b4e4a74ecd/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 305518,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "x2large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-34625474131b4736896ae1b4e4a74ecd/full",
+    "w": 2048,
+    "h": 1357,
+    "bytes": 386520,
+    "fmt": "jpeg",
+    "ratio": 1.5092
+   },
+   "cf_full": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-34625474131b4736896ae1b4e4a74ecd/full",
+    "w": 2048,
+    "h": 1357,
+    "bytes": 386520,
+    "fmt": "jpeg",
+    "ratio": 1.5092
+   }
+  }
+ },
+ "lr-bb0d2926bccc4251bdbf223db1ad910e": {
+  "imageKey": "lr-bb0d2926bccc4251bdbf223db1ad910e",
+  "filename": "0016_###.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-bb0d2926bccc4251bdbf223db1ad910e/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-bb0d2926bccc4251bdbf223db1ad910e/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-bb0d2926bccc4251bdbf223db1ad910e/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-bb0d2926bccc4251bdbf223db1ad910e/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Companions > Until You Found Your Own Path > The Ones Who Also Chose to Be Out There",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Various",
+    "format": "Digital",
+    "type": "Series",
+    "field": "photos"
+   }
+  ],
+  "variants": {
+   "medium": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-bb0d2926bccc4251bdbf223db1ad910e/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 25400,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "cf_cover": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-bb0d2926bccc4251bdbf223db1ad910e/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 120706,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-bb0d2926bccc4251bdbf223db1ad910e/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 120706,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_thumb": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-bb0d2926bccc4251bdbf223db1ad910e/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 25400,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "cf_public": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-bb0d2926bccc4251bdbf223db1ad910e/public",
+    "w": 1159,
+    "h": 768,
+    "bytes": 135138,
+    "fmt": "jpeg",
+    "ratio": 1.5091
+   },
+   "xlarge": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-bb0d2926bccc4251bdbf223db1ad910e/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 375824,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_hero": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-bb0d2926bccc4251bdbf223db1ad910e/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 375824,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "x2large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-bb0d2926bccc4251bdbf223db1ad910e/full",
+    "w": 2048,
+    "h": 1357,
+    "bytes": 476067,
+    "fmt": "jpeg",
+    "ratio": 1.5092
+   },
+   "cf_full": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-bb0d2926bccc4251bdbf223db1ad910e/full",
+    "w": 2048,
+    "h": 1357,
+    "bytes": 476067,
+    "fmt": "jpeg",
+    "ratio": 1.5092
+   }
+  }
+ },
+ "lr-48c7d063f7a548ce94cf4c0df00bff41": {
+  "imageKey": "lr-48c7d063f7a548ce94cf4c0df00bff41",
+  "filename": "GFXR9427.RAF",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-48c7d063f7a548ce94cf4c0df00bff41/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-48c7d063f7a548ce94cf4c0df00bff41/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-48c7d063f7a548ce94cf4c0df00bff41/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-48c7d063f7a548ce94cf4c0df00bff41/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Companions > Until You Found Your Own Path > The Ones Who Also Chose to Be Out There",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Various",
+    "format": "Digital",
+    "type": "Series",
+    "field": "photos"
+   }
+  ],
+  "variants": {
+   "medium": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-48c7d063f7a548ce94cf4c0df00bff41/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 16886,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "cf_thumb": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-48c7d063f7a548ce94cf4c0df00bff41/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 16886,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-48c7d063f7a548ce94cf4c0df00bff41/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 70845,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_cover": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-48c7d063f7a548ce94cf4c0df00bff41/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 70845,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "xlarge": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-48c7d063f7a548ce94cf4c0df00bff41/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 228674,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_hero": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-48c7d063f7a548ce94cf4c0df00bff41/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 228674,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_public": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-48c7d063f7a548ce94cf4c0df00bff41/public",
+    "w": 1024,
+    "h": 768,
+    "bytes": 78605,
+    "fmt": "jpeg",
+    "ratio": 1.3333
+   },
+   "x2large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-48c7d063f7a548ce94cf4c0df00bff41/full",
+    "w": 2048,
+    "h": 1536,
+    "bytes": 317201,
+    "fmt": "jpeg",
+    "ratio": 1.3333
+   },
+   "cf_full": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-48c7d063f7a548ce94cf4c0df00bff41/full",
+    "w": 2048,
+    "h": 1536,
+    "bytes": 317201,
+    "fmt": "jpeg",
+    "ratio": 1.3333
+   }
+  }
+ },
+ "lr-9966e6f65082434fb5f14ea74042b0f2": {
+  "imageKey": "lr-9966e6f65082434fb5f14ea74042b0f2",
+  "filename": "0024_###.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-9966e6f65082434fb5f14ea74042b0f2/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-9966e6f65082434fb5f14ea74042b0f2/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-9966e6f65082434fb5f14ea74042b0f2/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-9966e6f65082434fb5f14ea74042b0f2/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Companions > Until You Found Your Own Path > The Ones Who Also Chose to Be Out There",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Various",
+    "format": "Digital",
+    "type": "Series",
+    "field": "photos"
+   }
+  ],
+  "variants": {
+   "medium": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-9966e6f65082434fb5f14ea74042b0f2/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 31899,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "cf_thumb": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-9966e6f65082434fb5f14ea74042b0f2/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 31899,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-9966e6f65082434fb5f14ea74042b0f2/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 133456,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_cover": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-9966e6f65082434fb5f14ea74042b0f2/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 133456,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_public": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-9966e6f65082434fb5f14ea74042b0f2/public",
+    "w": 1159,
+    "h": 768,
+    "bytes": 173033,
+    "fmt": "jpeg",
+    "ratio": 1.5091
+   },
+   "cf_hero": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-9966e6f65082434fb5f14ea74042b0f2/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 398858,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_full": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-9966e6f65082434fb5f14ea74042b0f2/full",
+    "w": 2048,
+    "h": 1357,
+    "bytes": 532400,
+    "fmt": "jpeg",
+    "ratio": 1.5092
+   },
+   "x2large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-9966e6f65082434fb5f14ea74042b0f2/full",
+    "w": 2048,
+    "h": 1357,
+    "bytes": 532400,
+    "fmt": "jpeg",
+    "ratio": 1.5092
+   },
+   "xlarge": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-9966e6f65082434fb5f14ea74042b0f2/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 398858,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   }
+  }
+ },
+ "a0982ae1-4595-4187-9801-16523cd53500": {
+  "imageKey": "a0982ae1-4595-4187-9801-16523cd53500",
+  "filename": "TheBasaltMaw.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/a0982ae1-4595-4187-9801-16523cd53500/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/a0982ae1-4595-4187-9801-16523cd53500/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/a0982ae1-4595-4187-9801-16523cd53500/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/a0982ae1-4595-4187-9801-16523cd53500/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland > The Architecture of Erosion",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Reynisfjara",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   },
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland > The Architecture of Erosion",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Reynisfjara",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "coverAssetId"
+   }
+  ],
+  "variants": {
+   "medium": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/a0982ae1-4595-4187-9801-16523cd53500/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 24856,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "cf_thumb": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/a0982ae1-4595-4187-9801-16523cd53500/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 24856,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/a0982ae1-4595-4187-9801-16523cd53500/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 179494,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_cover": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/a0982ae1-4595-4187-9801-16523cd53500/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 179494,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_hero": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/a0982ae1-4595-4187-9801-16523cd53500/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 593374,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_public": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/a0982ae1-4595-4187-9801-16523cd53500/public",
+    "w": 1024,
+    "h": 768,
+    "bytes": 172522,
+    "fmt": "jpeg",
+    "ratio": 1.3333
+   },
+   "xlarge": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/a0982ae1-4595-4187-9801-16523cd53500/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 593374,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_full": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/a0982ae1-4595-4187-9801-16523cd53500/full",
+    "w": 2048,
+    "h": 1536,
+    "bytes": 823783,
+    "fmt": "jpeg",
+    "ratio": 1.3333
+   },
+   "x2large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/a0982ae1-4595-4187-9801-16523cd53500/full",
+    "w": 2048,
+    "h": 1536,
+    "bytes": 823783,
+    "fmt": "jpeg",
+    "ratio": 1.3333
+   }
+  }
+ },
+ "70e9c487-75b1-4730-d70b-587c7ffd7b00": {
+  "imageKey": "70e9c487-75b1-4730-d70b-587c7ffd7b00",
+  "filename": "TheBasaltGeometry.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/70e9c487-75b1-4730-d70b-587c7ffd7b00/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/70e9c487-75b1-4730-d70b-587c7ffd7b00/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/70e9c487-75b1-4730-d70b-587c7ffd7b00/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/70e9c487-75b1-4730-d70b-587c7ffd7b00/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland > The Architecture of Erosion",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Reynisfjara",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   }
+  ],
+  "variants": {
+   "medium": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/70e9c487-75b1-4730-d70b-587c7ffd7b00/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 23388,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "cf_thumb": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/70e9c487-75b1-4730-d70b-587c7ffd7b00/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 23388,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/70e9c487-75b1-4730-d70b-587c7ffd7b00/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 177819,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_cover": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/70e9c487-75b1-4730-d70b-587c7ffd7b00/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 177819,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_public": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/70e9c487-75b1-4730-d70b-587c7ffd7b00/public",
+    "w": 614,
+    "h": 768,
+    "bytes": 89483,
+    "fmt": "jpeg",
+    "ratio": 0.7995
+   },
+   "xlarge": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/70e9c487-75b1-4730-d70b-587c7ffd7b00/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 719451,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_hero": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/70e9c487-75b1-4730-d70b-587c7ffd7b00/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 719451,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "x2large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/70e9c487-75b1-4730-d70b-587c7ffd7b00/full",
+    "w": 2048,
+    "h": 2560,
+    "bytes": 1547702,
+    "fmt": "jpeg",
+    "ratio": 0.8
+   },
+   "cf_full": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/70e9c487-75b1-4730-d70b-587c7ffd7b00/full",
+    "w": 2048,
+    "h": 2560,
+    "bytes": 1547702,
+    "fmt": "jpeg",
+    "ratio": 0.8
+   }
+  }
+ },
+ "1a67d9d6-c1ac-4407-ea70-339f96ee0d00": {
+  "imageKey": "1a67d9d6-c1ac-4407-ea70-339f96ee0d00",
+  "filename": "TheBasaltCathedral2.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/1a67d9d6-c1ac-4407-ea70-339f96ee0d00/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/1a67d9d6-c1ac-4407-ea70-339f96ee0d00/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/1a67d9d6-c1ac-4407-ea70-339f96ee0d00/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/1a67d9d6-c1ac-4407-ea70-339f96ee0d00/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland > The Architecture of Erosion",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Reynisfjara",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   }
+  ],
+  "variants": {
+   "cf_thumb": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/1a67d9d6-c1ac-4407-ea70-339f96ee0d00/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 28999,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "medium": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/1a67d9d6-c1ac-4407-ea70-339f96ee0d00/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 28999,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "cf_cover": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/1a67d9d6-c1ac-4407-ea70-339f96ee0d00/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 181485,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/1a67d9d6-c1ac-4407-ea70-339f96ee0d00/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 181485,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_public": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/1a67d9d6-c1ac-4407-ea70-339f96ee0d00/public",
+    "w": 1024,
+    "h": 768,
+    "bytes": 193044,
+    "fmt": "jpeg",
+    "ratio": 1.3333
+   },
+   "cf_hero": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/1a67d9d6-c1ac-4407-ea70-339f96ee0d00/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 596861,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "xlarge": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/1a67d9d6-c1ac-4407-ea70-339f96ee0d00/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 596861,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "x2large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/1a67d9d6-c1ac-4407-ea70-339f96ee0d00/full",
+    "w": 2048,
+    "h": 1536,
+    "bytes": 857217,
+    "fmt": "jpeg",
+    "ratio": 1.3333
+   },
+   "cf_full": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/1a67d9d6-c1ac-4407-ea70-339f96ee0d00/full",
+    "w": 2048,
+    "h": 1536,
+    "bytes": 857217,
+    "fmt": "jpeg",
+    "ratio": 1.3333
+   }
+  }
+ },
+ "b8f2383a-0180-426b-ed44-ecdd0de74700": {
+  "imageKey": "b8f2383a-0180-426b-ed44-ecdd0de74700",
+  "filename": "TheSeaStacks-Edit.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/b8f2383a-0180-426b-ed44-ecdd0de74700/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/b8f2383a-0180-426b-ed44-ecdd0de74700/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/b8f2383a-0180-426b-ed44-ecdd0de74700/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/b8f2383a-0180-426b-ed44-ecdd0de74700/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland > The Architecture of Erosion",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Reynisfjara",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   },
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland",
+    "camera": "FUJI GFX 100RF, Fuji X-E5, Yashica 35 GSN, Fuji GFX 100sii, Konica Hexar RF",
+    "location": "Iceland",
+    "format": "Digital and Film",
+    "type": "Trips",
+    "field": "coverAssetId"
+   }
+  ],
+  "variants": {
+   "medium": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/b8f2383a-0180-426b-ed44-ecdd0de74700/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 18615,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "cf_thumb": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/b8f2383a-0180-426b-ed44-ecdd0de74700/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 18615,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "cf_cover": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/b8f2383a-0180-426b-ed44-ecdd0de74700/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 112106,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "xlarge": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/b8f2383a-0180-426b-ed44-ecdd0de74700/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 338201,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/b8f2383a-0180-426b-ed44-ecdd0de74700/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 112106,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_hero": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/b8f2383a-0180-426b-ed44-ecdd0de74700/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 338201,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_full": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/b8f2383a-0180-426b-ed44-ecdd0de74700/full",
+    "w": 2048,
+    "h": 1357,
+    "bytes": 421967,
+    "fmt": "jpeg",
+    "ratio": 1.5092
+   },
+   "cf_public": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/b8f2383a-0180-426b-ed44-ecdd0de74700/public",
+    "w": 1158,
+    "h": 768,
+    "bytes": 130261,
+    "fmt": "jpeg",
+    "ratio": 1.5078
+   },
+   "x2large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/b8f2383a-0180-426b-ed44-ecdd0de74700/full",
+    "w": 2048,
+    "h": 1357,
+    "bytes": 421967,
+    "fmt": "jpeg",
+    "ratio": 1.5092
+   }
+  }
+ },
+ "c22414ad-40a2-46bf-1ccc-963ac3f4b100": {
+  "imageKey": "c22414ad-40a2-46bf-1ccc-963ac3f4b100",
+  "filename": "BasaltCathedral.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/c22414ad-40a2-46bf-1ccc-963ac3f4b100/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/c22414ad-40a2-46bf-1ccc-963ac3f4b100/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/c22414ad-40a2-46bf-1ccc-963ac3f4b100/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/c22414ad-40a2-46bf-1ccc-963ac3f4b100/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland > The Architecture of Erosion",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Reynisfjara",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   }
+  ],
+  "variants": {
+   "cf_thumb": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/c22414ad-40a2-46bf-1ccc-963ac3f4b100/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 17402,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "medium": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/c22414ad-40a2-46bf-1ccc-963ac3f4b100/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 17402,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "cf_cover": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/c22414ad-40a2-46bf-1ccc-963ac3f4b100/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 106706,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/c22414ad-40a2-46bf-1ccc-963ac3f4b100/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 106706,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "xlarge": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/c22414ad-40a2-46bf-1ccc-963ac3f4b100/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 349787,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_public": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/c22414ad-40a2-46bf-1ccc-963ac3f4b100/public",
+    "w": 576,
+    "h": 768,
+    "bytes": 49196,
+    "fmt": "jpeg",
+    "ratio": 0.75
+   },
+   "cf_full": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/c22414ad-40a2-46bf-1ccc-963ac3f4b100/full",
+    "w": 2048,
+    "h": 2730,
+    "bytes": 672088,
+    "fmt": "jpeg",
+    "ratio": 0.7502
+   },
+   "x2large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/c22414ad-40a2-46bf-1ccc-963ac3f4b100/full",
+    "w": 2048,
+    "h": 2730,
+    "bytes": 672088,
+    "fmt": "jpeg",
+    "ratio": 0.7502
+   },
+   "cf_hero": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/c22414ad-40a2-46bf-1ccc-963ac3f4b100/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 349787,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   }
+  }
+ },
+ "5c8cc859-971f-4424-b3e2-fc83cd9e1200": {
+  "imageKey": "5c8cc859-971f-4424-b3e2-fc83cd9e1200",
+  "filename": "TheAzureVein.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/5c8cc859-971f-4424-b3e2-fc83cd9e1200/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/5c8cc859-971f-4424-b3e2-fc83cd9e1200/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/5c8cc859-971f-4424-b3e2-fc83cd9e1200/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/5c8cc859-971f-4424-b3e2-fc83cd9e1200/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland > The Impossible Blues",
+    "camera": "Fujifilm X-E5 · GFX 100S II",
+    "location": "Seljalandsfoss · Gullfoss · Brúarfoss",
+    "format": "Digital and Film",
+    "type": "Triptych",
+    "field": "photos"
+   },
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland > The Impossible Blues",
+    "camera": "Fujifilm X-E5 · GFX 100S II",
+    "location": "Seljalandsfoss · Gullfoss · Brúarfoss",
+    "format": "Digital and Film",
+    "type": "Triptych",
+    "field": "coverAssetId"
+   }
+  ],
+  "variants": {
+   "medium": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/5c8cc859-971f-4424-b3e2-fc83cd9e1200/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 22128,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "cf_thumb": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/5c8cc859-971f-4424-b3e2-fc83cd9e1200/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 22128,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "cf_cover": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/5c8cc859-971f-4424-b3e2-fc83cd9e1200/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 98017,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/5c8cc859-971f-4424-b3e2-fc83cd9e1200/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 98017,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_public": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/5c8cc859-971f-4424-b3e2-fc83cd9e1200/public",
+    "w": 576,
+    "h": 768,
+    "bytes": 72891,
+    "fmt": "jpeg",
+    "ratio": 0.75
+   },
+   "xlarge": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/5c8cc859-971f-4424-b3e2-fc83cd9e1200/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 275901,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_hero": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/5c8cc859-971f-4424-b3e2-fc83cd9e1200/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 275901,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_full": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/5c8cc859-971f-4424-b3e2-fc83cd9e1200/full",
+    "w": 2048,
+    "h": 2730,
+    "bytes": 699478,
+    "fmt": "jpeg",
+    "ratio": 0.7502
+   },
+   "x2large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/5c8cc859-971f-4424-b3e2-fc83cd9e1200/full",
+    "w": 2048,
+    "h": 2730,
+    "bytes": 699478,
+    "fmt": "jpeg",
+    "ratio": 0.7502
+   }
+  }
+ },
+ "ca24d3ec-2d83-4bde-cc49-d5c9105ad200": {
+  "imageKey": "ca24d3ec-2d83-4bde-cc49-d5c9105ad200",
+  "filename": "The_Grandeur_Seljalandsfoss.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/ca24d3ec-2d83-4bde-cc49-d5c9105ad200/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/ca24d3ec-2d83-4bde-cc49-d5c9105ad200/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/ca24d3ec-2d83-4bde-cc49-d5c9105ad200/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/ca24d3ec-2d83-4bde-cc49-d5c9105ad200/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland > The Impossible Blues",
+    "camera": "Fujifilm X-E5 · GFX 100S II",
+    "location": "Seljalandsfoss · Gullfoss · Brúarfoss",
+    "format": "Digital and Film",
+    "type": "Triptych",
+    "field": "photos"
+   },
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere",
+    "camera": "FUJI GFX 100RF, Fuji X-E5, Yashica 35 GSN, Fuji GFX 100sii, Konica Hexar RF",
+    "location": "Iceland · Alaska · Oregon · Appalachia · Québec * Japan",
+    "format": "Digital and Film",
+    "type": "Film · Konica Hexar",
+    "field": "coverAssetId"
+   },
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere",
+    "camera": "FUJI GFX 100RF, Fuji X-E5, Yashica 35 GSN, Fuji GFX 100sii, Konica Hexar RF",
+    "location": "Iceland · Alaska · Oregon · Appalachia · Québec * Japan",
+    "format": "Digital and Film",
+    "type": "Film · Konica Hexar",
+    "field": "featuredImageId"
+   }
+  ],
+  "variants": {
+   "cf_thumb": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/ca24d3ec-2d83-4bde-cc49-d5c9105ad200/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 22574,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "medium": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/ca24d3ec-2d83-4bde-cc49-d5c9105ad200/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 22574,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "cf_public": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/ca24d3ec-2d83-4bde-cc49-d5c9105ad200/public",
+    "w": 1027,
+    "h": 768,
+    "bytes": 148301,
+    "fmt": "jpeg",
+    "ratio": 1.3372
+   },
+   "cf_full": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/ca24d3ec-2d83-4bde-cc49-d5c9105ad200/full",
+    "w": 2048,
+    "h": 1531,
+    "bytes": 650553,
+    "fmt": "jpeg",
+    "ratio": 1.3377
+   },
+   "large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/ca24d3ec-2d83-4bde-cc49-d5c9105ad200/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 120881,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "x2large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/ca24d3ec-2d83-4bde-cc49-d5c9105ad200/full",
+    "w": 2048,
+    "h": 1531,
+    "bytes": 650553,
+    "fmt": "jpeg",
+    "ratio": 1.3377
+   },
+   "cf_cover": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/ca24d3ec-2d83-4bde-cc49-d5c9105ad200/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 120881,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_hero": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/ca24d3ec-2d83-4bde-cc49-d5c9105ad200/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 411808,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "xlarge": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/ca24d3ec-2d83-4bde-cc49-d5c9105ad200/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 411808,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   }
+  }
+ },
+ "73a65d42-d3db-4e18-78f9-70f6fdeb8500": {
+  "imageKey": "73a65d42-d3db-4e18-78f9-70f6fdeb8500",
+  "filename": "PurePower.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/73a65d42-d3db-4e18-78f9-70f6fdeb8500/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/73a65d42-d3db-4e18-78f9-70f6fdeb8500/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/73a65d42-d3db-4e18-78f9-70f6fdeb8500/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/73a65d42-d3db-4e18-78f9-70f6fdeb8500/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland > The Impossible Blues",
+    "camera": "Fujifilm X-E5 · GFX 100S II",
+    "location": "Seljalandsfoss · Gullfoss · Brúarfoss",
+    "format": "Digital and Film",
+    "type": "Triptych",
+    "field": "photos"
+   }
+  ],
+  "variants": {
+   "medium": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/73a65d42-d3db-4e18-78f9-70f6fdeb8500/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 23128,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "cf_thumb": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/73a65d42-d3db-4e18-78f9-70f6fdeb8500/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 23128,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/73a65d42-d3db-4e18-78f9-70f6fdeb8500/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 144477,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_cover": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/73a65d42-d3db-4e18-78f9-70f6fdeb8500/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 144477,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_public": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/73a65d42-d3db-4e18-78f9-70f6fdeb8500/public",
+    "w": 1024,
+    "h": 768,
+    "bytes": 140375,
+    "fmt": "jpeg",
+    "ratio": 1.3333
+   },
+   "xlarge": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/73a65d42-d3db-4e18-78f9-70f6fdeb8500/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 441557,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_hero": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/73a65d42-d3db-4e18-78f9-70f6fdeb8500/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 441557,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "x2large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/73a65d42-d3db-4e18-78f9-70f6fdeb8500/full",
+    "w": 2048,
+    "h": 1536,
+    "bytes": 596299,
+    "fmt": "jpeg",
+    "ratio": 1.3333
+   },
+   "cf_full": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/73a65d42-d3db-4e18-78f9-70f6fdeb8500/full",
+    "w": 2048,
+    "h": 1536,
+    "bytes": 596299,
+    "fmt": "jpeg",
+    "ratio": 1.3333
+   }
+  }
+ },
+ "3280c43e-adc9-4f55-730f-51a279bbe000": {
+  "imageKey": "3280c43e-adc9-4f55-730f-51a279bbe000",
+  "filename": "TheEmergence.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/3280c43e-adc9-4f55-730f-51a279bbe000/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/3280c43e-adc9-4f55-730f-51a279bbe000/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/3280c43e-adc9-4f55-730f-51a279bbe000/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/3280c43e-adc9-4f55-730f-51a279bbe000/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland > The Blue Cathedral",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Vatnajökull",
+    "format": "Digital and Film",
+    "type": "Triptych",
+    "field": "photos"
+   },
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland > The Blue Cathedral",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Vatnajökull",
+    "format": "Digital and Film",
+    "type": "Triptych",
+    "field": "coverAssetId"
+   }
+  ],
+  "variants": {
+   "medium": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/3280c43e-adc9-4f55-730f-51a279bbe000/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 26932,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "cf_thumb": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/3280c43e-adc9-4f55-730f-51a279bbe000/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 26932,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "cf_cover": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/3280c43e-adc9-4f55-730f-51a279bbe000/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 160908,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/3280c43e-adc9-4f55-730f-51a279bbe000/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 160908,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "xlarge": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/3280c43e-adc9-4f55-730f-51a279bbe000/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 526337,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_hero": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/3280c43e-adc9-4f55-730f-51a279bbe000/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 526337,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_public": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/3280c43e-adc9-4f55-730f-51a279bbe000/public",
+    "w": 1152,
+    "h": 768,
+    "bytes": 188327,
+    "fmt": "jpeg",
+    "ratio": 1.5
+   },
+   "cf_full": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/3280c43e-adc9-4f55-730f-51a279bbe000/full",
+    "w": 2048,
+    "h": 1365,
+    "bytes": 702253,
+    "fmt": "jpeg",
+    "ratio": 1.5004
+   },
+   "x2large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/3280c43e-adc9-4f55-730f-51a279bbe000/full",
+    "w": 2048,
+    "h": 1365,
+    "bytes": 702253,
+    "fmt": "jpeg",
+    "ratio": 1.5004
+   }
+  }
+ },
+ "cadb7fc6-2892-4a80-6936-e380d3170900": {
+  "imageKey": "cadb7fc6-2892-4a80-6936-e380d3170900",
+  "filename": "TheDepth.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/cadb7fc6-2892-4a80-6936-e380d3170900/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/cadb7fc6-2892-4a80-6936-e380d3170900/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/cadb7fc6-2892-4a80-6936-e380d3170900/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/cadb7fc6-2892-4a80-6936-e380d3170900/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland > The Blue Cathedral",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Vatnajökull",
+    "format": "Digital and Film",
+    "type": "Triptych",
+    "field": "photos"
+   }
+  ],
+  "variants": {
+   "medium": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/cadb7fc6-2892-4a80-6936-e380d3170900/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 33776,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "cf_thumb": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/cadb7fc6-2892-4a80-6936-e380d3170900/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 33776,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/cadb7fc6-2892-4a80-6936-e380d3170900/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 254840,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_cover": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/cadb7fc6-2892-4a80-6936-e380d3170900/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 254840,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_public": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/cadb7fc6-2892-4a80-6936-e380d3170900/public",
+    "w": 614,
+    "h": 768,
+    "bytes": 143379,
+    "fmt": "jpeg",
+    "ratio": 0.7995
+   },
+   "cf_hero": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/cadb7fc6-2892-4a80-6936-e380d3170900/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 956900,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "xlarge": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/cadb7fc6-2892-4a80-6936-e380d3170900/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 956900,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_full": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/cadb7fc6-2892-4a80-6936-e380d3170900/full",
+    "w": 2048,
+    "h": 2560,
+    "bytes": 1842373,
+    "fmt": "jpeg",
+    "ratio": 0.8
+   },
+   "x2large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/cadb7fc6-2892-4a80-6936-e380d3170900/full",
+    "w": 2048,
+    "h": 2560,
+    "bytes": 1842373,
+    "fmt": "jpeg",
+    "ratio": 0.8
+   }
+  }
+ },
+ "c3257cf3-712b-40ea-2dea-8f9f8ce32500": {
+  "imageKey": "c3257cf3-712b-40ea-2dea-8f9f8ce32500",
+  "filename": "TheApproach.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/c3257cf3-712b-40ea-2dea-8f9f8ce32500/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/c3257cf3-712b-40ea-2dea-8f9f8ce32500/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/c3257cf3-712b-40ea-2dea-8f9f8ce32500/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/c3257cf3-712b-40ea-2dea-8f9f8ce32500/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland > The Blue Cathedral",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Vatnajökull",
+    "format": "Digital and Film",
+    "type": "Triptych",
+    "field": "photos"
+   }
+  ],
+  "variants": {
+   "cf_thumb": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/c3257cf3-712b-40ea-2dea-8f9f8ce32500/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 35597,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "medium": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/c3257cf3-712b-40ea-2dea-8f9f8ce32500/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 35597,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/c3257cf3-712b-40ea-2dea-8f9f8ce32500/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 197385,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_cover": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/c3257cf3-712b-40ea-2dea-8f9f8ce32500/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 197385,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_public": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/c3257cf3-712b-40ea-2dea-8f9f8ce32500/public",
+    "w": 614,
+    "h": 768,
+    "bytes": 125054,
+    "fmt": "jpeg",
+    "ratio": 0.7995
+   },
+   "xlarge": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/c3257cf3-712b-40ea-2dea-8f9f8ce32500/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 644940,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_hero": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/c3257cf3-712b-40ea-2dea-8f9f8ce32500/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 644940,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "x2large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/c3257cf3-712b-40ea-2dea-8f9f8ce32500/full",
+    "w": 2048,
+    "h": 2560,
+    "bytes": 1552199,
+    "fmt": "jpeg",
+    "ratio": 0.8
+   },
+   "cf_full": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/c3257cf3-712b-40ea-2dea-8f9f8ce32500/full",
+    "w": 2048,
+    "h": 2560,
+    "bytes": 1552199,
+    "fmt": "jpeg",
+    "ratio": 0.8
+   }
+  }
+ },
+ "fa3882eb-ba11-4150-54d6-7ac156701500": {
+  "imageKey": "fa3882eb-ba11-4150-54d6-7ac156701500",
+  "filename": "TheTexture.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/fa3882eb-ba11-4150-54d6-7ac156701500/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/fa3882eb-ba11-4150-54d6-7ac156701500/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/fa3882eb-ba11-4150-54d6-7ac156701500/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/fa3882eb-ba11-4150-54d6-7ac156701500/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland > The Crystal Ossuary",
+    "camera": "Fujifilm GFX 100RF · 50R · X-E5",
+    "location": "Southeast Iceland",
+    "format": "Digital and Film",
+    "type": "Diptych",
+    "field": "photos"
+   }
+  ],
+  "variants": {
+   "large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/fa3882eb-ba11-4150-54d6-7ac156701500/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 89639,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_cover": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/fa3882eb-ba11-4150-54d6-7ac156701500/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 89639,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_thumb": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/fa3882eb-ba11-4150-54d6-7ac156701500/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 16027,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "medium": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/fa3882eb-ba11-4150-54d6-7ac156701500/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 16027,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "xlarge": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/fa3882eb-ba11-4150-54d6-7ac156701500/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 527154,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_public": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/fa3882eb-ba11-4150-54d6-7ac156701500/public",
+    "w": 1151,
+    "h": 768,
+    "bytes": 108749,
+    "fmt": "jpeg",
+    "ratio": 1.4987
+   },
+   "cf_hero": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/fa3882eb-ba11-4150-54d6-7ac156701500/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 527154,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "x2large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/fa3882eb-ba11-4150-54d6-7ac156701500/full",
+    "w": 2048,
+    "h": 1365,
+    "bytes": 750957,
+    "fmt": "jpeg",
+    "ratio": 1.5004
+   },
+   "cf_full": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/fa3882eb-ba11-4150-54d6-7ac156701500/full",
+    "w": 2048,
+    "h": 1365,
+    "bytes": 750957,
+    "fmt": "jpeg",
+    "ratio": 1.5004
+   }
+  }
+ },
+ "d7058441-8604-4f6d-7d22-90258ebacc00": {
+  "imageKey": "d7058441-8604-4f6d-7d22-90258ebacc00",
+  "filename": "TheSurge.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/d7058441-8604-4f6d-7d22-90258ebacc00/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/d7058441-8604-4f6d-7d22-90258ebacc00/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/d7058441-8604-4f6d-7d22-90258ebacc00/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/d7058441-8604-4f6d-7d22-90258ebacc00/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland > The Crystal Ossuary",
+    "camera": "Fujifilm GFX 100RF · 50R · X-E5",
+    "location": "Southeast Iceland",
+    "format": "Digital and Film",
+    "type": "Diptych",
+    "field": "photos"
+   }
+  ],
+  "variants": {
+   "cf_thumb": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/d7058441-8604-4f6d-7d22-90258ebacc00/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 20335,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "medium": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/d7058441-8604-4f6d-7d22-90258ebacc00/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 20335,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "cf_cover": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/d7058441-8604-4f6d-7d22-90258ebacc00/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 142038,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/d7058441-8604-4f6d-7d22-90258ebacc00/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 142038,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_public": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/d7058441-8604-4f6d-7d22-90258ebacc00/public",
+    "w": 1024,
+    "h": 768,
+    "bytes": 142458,
+    "fmt": "jpeg",
+    "ratio": 1.3333
+   },
+   "xlarge": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/d7058441-8604-4f6d-7d22-90258ebacc00/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 414920,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_hero": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/d7058441-8604-4f6d-7d22-90258ebacc00/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 414920,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "x2large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/d7058441-8604-4f6d-7d22-90258ebacc00/full",
+    "w": 2048,
+    "h": 1536,
+    "bytes": 575372,
+    "fmt": "jpeg",
+    "ratio": 1.3333
+   },
+   "cf_full": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/d7058441-8604-4f6d-7d22-90258ebacc00/full",
+    "w": 2048,
+    "h": 1536,
+    "bytes": 575372,
+    "fmt": "jpeg",
+    "ratio": 1.3333
+   }
+  }
+ },
+ "5aa1ba07-8a13-49fa-d58c-b39a58752c00": {
+  "imageKey": "5aa1ba07-8a13-49fa-d58c-b39a58752c00",
+  "filename": "TheCrystalSkull.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/5aa1ba07-8a13-49fa-d58c-b39a58752c00/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/5aa1ba07-8a13-49fa-d58c-b39a58752c00/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/5aa1ba07-8a13-49fa-d58c-b39a58752c00/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/5aa1ba07-8a13-49fa-d58c-b39a58752c00/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland > The Crystal Ossuary",
+    "camera": "Fujifilm GFX 100RF · 50R · X-E5",
+    "location": "Southeast Iceland",
+    "format": "Digital and Film",
+    "type": "Diptych",
+    "field": "photos"
+   }
+  ],
+  "variants": {
+   "medium": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/5aa1ba07-8a13-49fa-d58c-b39a58752c00/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 20357,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "cf_thumb": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/5aa1ba07-8a13-49fa-d58c-b39a58752c00/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 20357,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/5aa1ba07-8a13-49fa-d58c-b39a58752c00/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 90701,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_hero": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/5aa1ba07-8a13-49fa-d58c-b39a58752c00/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 370412,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_public": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/5aa1ba07-8a13-49fa-d58c-b39a58752c00/public",
+    "w": 576,
+    "h": 768,
+    "bytes": 64690,
+    "fmt": "jpeg",
+    "ratio": 0.75
+   },
+   "cf_cover": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/5aa1ba07-8a13-49fa-d58c-b39a58752c00/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 90701,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "xlarge": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/5aa1ba07-8a13-49fa-d58c-b39a58752c00/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 370412,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_full": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/5aa1ba07-8a13-49fa-d58c-b39a58752c00/full",
+    "w": 2048,
+    "h": 2730,
+    "bytes": 1021869,
+    "fmt": "jpeg",
+    "ratio": 0.7502
+   },
+   "x2large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/5aa1ba07-8a13-49fa-d58c-b39a58752c00/full",
+    "w": 2048,
+    "h": 2730,
+    "bytes": 1021869,
+    "fmt": "jpeg",
+    "ratio": 0.7502
+   }
+  }
+ },
+ "d6ba64fd-5148-4527-7397-53b84adabc00": {
+  "imageKey": "d6ba64fd-5148-4527-7397-53b84adabc00",
+  "filename": "TheRelic.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/d6ba64fd-5148-4527-7397-53b84adabc00/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/d6ba64fd-5148-4527-7397-53b84adabc00/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/d6ba64fd-5148-4527-7397-53b84adabc00/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/d6ba64fd-5148-4527-7397-53b84adabc00/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland > The Crystal Ossuary",
+    "camera": "Fujifilm GFX 100RF · 50R · X-E5",
+    "location": "Southeast Iceland",
+    "format": "Digital and Film",
+    "type": "Diptych",
+    "field": "photos"
+   },
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland > The Crystal Ossuary",
+    "camera": "Fujifilm GFX 100RF · 50R · X-E5",
+    "location": "Southeast Iceland",
+    "format": "Digital and Film",
+    "type": "Diptych",
+    "field": "coverAssetId"
+   }
+  ],
+  "variants": {
+   "cf_thumb": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/d6ba64fd-5148-4527-7397-53b84adabc00/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 21170,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "medium": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/d6ba64fd-5148-4527-7397-53b84adabc00/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 21170,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/d6ba64fd-5148-4527-7397-53b84adabc00/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 115708,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_cover": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/d6ba64fd-5148-4527-7397-53b84adabc00/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 115708,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_public": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/d6ba64fd-5148-4527-7397-53b84adabc00/public",
+    "w": 1024,
+    "h": 768,
+    "bytes": 110531,
+    "fmt": "jpeg",
+    "ratio": 1.3333
+   },
+   "cf_full": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/d6ba64fd-5148-4527-7397-53b84adabc00/full",
+    "w": 2048,
+    "h": 1536,
+    "bytes": 492370,
+    "fmt": "jpeg",
+    "ratio": 1.3333
+   },
+   "xlarge": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/d6ba64fd-5148-4527-7397-53b84adabc00/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 352657,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "x2large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/d6ba64fd-5148-4527-7397-53b84adabc00/full",
+    "w": 2048,
+    "h": 1536,
+    "bytes": 492370,
+    "fmt": "jpeg",
+    "ratio": 1.3333
+   },
+   "cf_hero": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/d6ba64fd-5148-4527-7397-53b84adabc00/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 352657,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   }
+  }
+ },
+ "lr-89f186979dc84a67a328da8d9f177fc2": {
+  "imageKey": "lr-89f186979dc84a67a328da8d9f177fc2",
+  "filename": "0008_###-3.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-89f186979dc84a67a328da8d9f177fc2/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-89f186979dc84a67a328da8d9f177fc2/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-89f186979dc84a67a328da8d9f177fc2/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-89f186979dc84a67a328da8d9f177fc2/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Quiet Between Gates - Japan > The Quiet Between Gates",
+    "camera": "Fuji Klasse W , Fuji GFX100 RF",
+    "location": "Fushimi Inari-taisha, Kyoto. The mountain trail ascending behind the main shrine, where several thousand vermilion torii pass through cedar and cypress toward the summit of Inari-yama. Photographs made in the lower corridors before the site opens to general visitors.",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   }
+  ],
+  "variants": {
+   "large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-89f186979dc84a67a328da8d9f177fc2/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 133714,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "medium": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-89f186979dc84a67a328da8d9f177fc2/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 23652,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "cf_thumb": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-89f186979dc84a67a328da8d9f177fc2/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 23652,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "cf_cover": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-89f186979dc84a67a328da8d9f177fc2/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 133714,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "xlarge": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-89f186979dc84a67a328da8d9f177fc2/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 362301,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_public": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-89f186979dc84a67a328da8d9f177fc2/public",
+    "w": 508,
+    "h": 768,
+    "bytes": 72179,
+    "fmt": "jpeg",
+    "ratio": 0.6615
+   },
+   "cf_hero": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-89f186979dc84a67a328da8d9f177fc2/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 362301,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_full": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-89f186979dc84a67a328da8d9f177fc2/full",
+    "w": 1357,
+    "h": 2048,
+    "bytes": 550965,
+    "fmt": "jpeg",
+    "ratio": 0.6626
+   },
+   "x2large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-89f186979dc84a67a328da8d9f177fc2/full",
+    "w": 1357,
+    "h": 2048,
+    "bytes": 550965,
+    "fmt": "jpeg",
+    "ratio": 0.6626
+   }
+  }
+ },
+ "lr-3c6e08dd0e09481a975ac97d68778f13": {
+  "imageKey": "lr-3c6e08dd0e09481a975ac97d68778f13",
+  "filename": "0012_###-3.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-3c6e08dd0e09481a975ac97d68778f13/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-3c6e08dd0e09481a975ac97d68778f13/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-3c6e08dd0e09481a975ac97d68778f13/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-3c6e08dd0e09481a975ac97d68778f13/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Quiet Between Gates - Japan > The Quiet Between Gates",
+    "camera": "Fuji Klasse W , Fuji GFX100 RF",
+    "location": "Fushimi Inari-taisha, Kyoto. The mountain trail ascending behind the main shrine, where several thousand vermilion torii pass through cedar and cypress toward the summit of Inari-yama. Photographs made in the lower corridors before the site opens to general visitors.",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   }
+  ],
+  "variants": {
+   "medium": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-3c6e08dd0e09481a975ac97d68778f13/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 14575,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "cf_thumb": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-3c6e08dd0e09481a975ac97d68778f13/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 14575,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "cf_cover": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-3c6e08dd0e09481a975ac97d68778f13/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 91542,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-3c6e08dd0e09481a975ac97d68778f13/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 91542,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_public": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-3c6e08dd0e09481a975ac97d68778f13/public",
+    "w": 1159,
+    "h": 768,
+    "bytes": 108918,
+    "fmt": "jpeg",
+    "ratio": 1.5091
+   },
+   "cf_hero": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-3c6e08dd0e09481a975ac97d68778f13/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 342493,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "x2large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-3c6e08dd0e09481a975ac97d68778f13/full",
+    "w": 2048,
+    "h": 1357,
+    "bytes": 444063,
+    "fmt": "jpeg",
+    "ratio": 1.5092
+   },
+   "xlarge": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-3c6e08dd0e09481a975ac97d68778f13/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 342493,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_full": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-3c6e08dd0e09481a975ac97d68778f13/full",
+    "w": 2048,
+    "h": 1357,
+    "bytes": 444063,
+    "fmt": "jpeg",
+    "ratio": 1.5092
+   }
+  }
+ },
+ "lr-7b1e8f1a958b4e6bbc490d3c6dc54668": {
+  "imageKey": "lr-7b1e8f1a958b4e6bbc490d3c6dc54668",
+  "filename": "0023_###.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-7b1e8f1a958b4e6bbc490d3c6dc54668/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-7b1e8f1a958b4e6bbc490d3c6dc54668/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-7b1e8f1a958b4e6bbc490d3c6dc54668/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-7b1e8f1a958b4e6bbc490d3c6dc54668/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Quiet Between Gates - Japan > The Quiet Between Gates",
+    "camera": "Fuji Klasse W , Fuji GFX100 RF",
+    "location": "Fushimi Inari-taisha, Kyoto. The mountain trail ascending behind the main shrine, where several thousand vermilion torii pass through cedar and cypress toward the summit of Inari-yama. Photographs made in the lower corridors before the site opens to general visitors.",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   }
+  ],
+  "variants": {
+   "cf_thumb": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-7b1e8f1a958b4e6bbc490d3c6dc54668/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 40819,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "medium": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-7b1e8f1a958b4e6bbc490d3c6dc54668/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 40819,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "cf_cover": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-7b1e8f1a958b4e6bbc490d3c6dc54668/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 170170,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-7b1e8f1a958b4e6bbc490d3c6dc54668/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 170170,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_public": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-7b1e8f1a958b4e6bbc490d3c6dc54668/public",
+    "w": 1159,
+    "h": 768,
+    "bytes": 205487,
+    "fmt": "jpeg",
+    "ratio": 1.5091
+   },
+   "xlarge": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-7b1e8f1a958b4e6bbc490d3c6dc54668/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 478412,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "x2large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-7b1e8f1a958b4e6bbc490d3c6dc54668/full",
+    "w": 2048,
+    "h": 1357,
+    "bytes": 622476,
+    "fmt": "jpeg",
+    "ratio": 1.5092
+   },
+   "cf_full": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-7b1e8f1a958b4e6bbc490d3c6dc54668/full",
+    "w": 2048,
+    "h": 1357,
+    "bytes": 622476,
+    "fmt": "jpeg",
+    "ratio": 1.5092
+   },
+   "cf_hero": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-7b1e8f1a958b4e6bbc490d3c6dc54668/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 478412,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   }
+  }
+ },
+ "lr-95c421c841a64a0b9a01a09a674a1fdd": {
+  "imageKey": "lr-95c421c841a64a0b9a01a09a674a1fdd",
+  "filename": "0021_###-3.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-95c421c841a64a0b9a01a09a674a1fdd/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-95c421c841a64a0b9a01a09a674a1fdd/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-95c421c841a64a0b9a01a09a674a1fdd/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-95c421c841a64a0b9a01a09a674a1fdd/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Quiet Between Gates - Japan > The Quiet Between Gates",
+    "camera": "Fuji Klasse W , Fuji GFX100 RF",
+    "location": "Fushimi Inari-taisha, Kyoto. The mountain trail ascending behind the main shrine, where several thousand vermilion torii pass through cedar and cypress toward the summit of Inari-yama. Photographs made in the lower corridors before the site opens to general visitors.",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   }
+  ],
+  "variants": {
+   "medium": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-95c421c841a64a0b9a01a09a674a1fdd/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 28089,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "cf_thumb": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-95c421c841a64a0b9a01a09a674a1fdd/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 28089,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-95c421c841a64a0b9a01a09a674a1fdd/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 138933,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_cover": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-95c421c841a64a0b9a01a09a674a1fdd/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 138933,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "xlarge": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-95c421c841a64a0b9a01a09a674a1fdd/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 444515,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_public": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-95c421c841a64a0b9a01a09a674a1fdd/public",
+    "w": 1159,
+    "h": 768,
+    "bytes": 167324,
+    "fmt": "jpeg",
+    "ratio": 1.5091
+   },
+   "cf_hero": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-95c421c841a64a0b9a01a09a674a1fdd/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 444515,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "x2large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-95c421c841a64a0b9a01a09a674a1fdd/full",
+    "w": 2048,
+    "h": 1357,
+    "bytes": 589095,
+    "fmt": "jpeg",
+    "ratio": 1.5092
+   },
+   "cf_full": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-95c421c841a64a0b9a01a09a674a1fdd/full",
+    "w": 2048,
+    "h": 1357,
+    "bytes": 589095,
+    "fmt": "jpeg",
+    "ratio": 1.5092
+   }
+  }
+ },
+ "lr-2c9db78083cd4b34992a6c2e17c17864": {
+  "imageKey": "lr-2c9db78083cd4b34992a6c2e17c17864",
+  "filename": "0017_###-3.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-2c9db78083cd4b34992a6c2e17c17864/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-2c9db78083cd4b34992a6c2e17c17864/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-2c9db78083cd4b34992a6c2e17c17864/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-2c9db78083cd4b34992a6c2e17c17864/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Quiet Between Gates - Japan > The Quiet Between Gates",
+    "camera": "Fuji Klasse W , Fuji GFX100 RF",
+    "location": "Fushimi Inari-taisha, Kyoto. The mountain trail ascending behind the main shrine, where several thousand vermilion torii pass through cedar and cypress toward the summit of Inari-yama. Photographs made in the lower corridors before the site opens to general visitors.",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   },
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Quiet Between Gates - Japan",
+    "camera": "Fuji Klasse W , Fuji GFX100 RF",
+    "location": "Japan",
+    "format": "Digital and Film",
+    "type": "Film · Konica Hexar",
+    "field": "coverAssetId"
+   }
+  ],
+  "variants": {
+   "cf_thumb": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-2c9db78083cd4b34992a6c2e17c17864/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 19220,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "medium": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-2c9db78083cd4b34992a6c2e17c17864/thumb",
+    "w": 400,
+    "h": 267,
+    "bytes": 19220,
+    "fmt": "jpeg",
+    "ratio": 1.4981
+   },
+   "cf_cover": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-2c9db78083cd4b34992a6c2e17c17864/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 117193,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-2c9db78083cd4b34992a6c2e17c17864/cover",
+    "w": 1200,
+    "h": 600,
+    "bytes": 117193,
+    "fmt": "jpeg",
+    "ratio": 2
+   },
+   "cf_public": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-2c9db78083cd4b34992a6c2e17c17864/public",
+    "w": 1159,
+    "h": 768,
+    "bytes": 141735,
+    "fmt": "jpeg",
+    "ratio": 1.5091
+   },
+   "xlarge": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-2c9db78083cd4b34992a6c2e17c17864/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 382969,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "cf_full": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-2c9db78083cd4b34992a6c2e17c17864/full",
+    "w": 2048,
+    "h": 1357,
+    "bytes": 488489,
+    "fmt": "jpeg",
+    "ratio": 1.5092
+   },
+   "cf_hero": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-2c9db78083cd4b34992a6c2e17c17864/hero",
+    "w": 1920,
+    "h": 1080,
+    "bytes": 382969,
+    "fmt": "jpeg",
+    "ratio": 1.7778
+   },
+   "x2large": {
+    "url": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-2c9db78083cd4b34992a6c2e17c17864/full",
+    "w": 2048,
+    "h": 1357,
+    "bytes": 488489,
+    "fmt": "jpeg",
+    "ratio": 1.5092
+   }
+  }
+ }
+}

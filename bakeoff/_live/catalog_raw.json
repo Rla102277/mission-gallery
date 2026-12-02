@@ -1,0 +1,940 @@
+{
+ "DHZZ7dn": {
+  "imageKey": "DHZZ7dn",
+  "filename": "Ghost Structure.jpg",
+  "sizes": {
+   "large": "https://photos.smugmug.com/The-Platform/i-DHZZ7dn/0/MwNHNVRbhXQmdnfxgsdvB4nftBF2PdsXsWRBnxjr7/L/Ghost%20Structure-L.jpg",
+   "medium": "https://photos.smugmug.com/The-Platform/i-DHZZ7dn/0/MwNHNVRbhXQmdnfxgsdvB4nftBF2PdsXsWRBnxjr7/M/Ghost%20Structure-M.jpg",
+   "xlarge": "https://photos.smugmug.com/The-Platform/i-DHZZ7dn/0/MwNHNVRbhXQmdnfxgsdvB4nftBF2PdsXsWRBnxjr7/XL/Ghost%20Structure-XL.jpg",
+   "x2large": "https://photos.smugmug.com/The-Platform/i-DHZZ7dn/0/MwNHNVRbhXQmdnfxgsdvB4nftBF2PdsXsWRBnxjr7/X2/Ghost%20Structure-X2.jpg"
+  },
+  "webUri": "https://theinfinitearch.smugmug.com/The-Platform/i-DHZZ7dn",
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Witnesses > Monuments to Nobody",
+    "camera": "FUJI GFX 100RF, Fuji X-E5, Fuji GFX 50R",
+    "location": "Various",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   },
+   {
+    "src": "portfolioWorks",
+    "path": " > Witnesses > Monuments to Nobody > The Keepers",
+    "camera": "Various",
+    "location": "American West",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   },
+   {
+    "src": "portfolioWorks",
+    "path": " > Witnesses > Monuments to Nobody > The Keepers",
+    "camera": "Various",
+    "location": "American West",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "coverAssetId"
+   },
+   {
+    "src": "portfolioWorks",
+    "path": " > Witnesses",
+    "camera": "FUJI GFX 100RF, Fuji X-E5, Yashica 35 GSN, Fuji GFX 100sii, Konica Hexar RF",
+    "location": "Iceland \u00b7 Guadalupe Peak \u00b7 and beyond",
+    "format": "Digital and Film",
+    "type": "Structures & Relics",
+    "field": "featuredImageId"
+   },
+   {
+    "src": "pages",
+    "field": "backgroundImage",
+    "path": " > ",
+    "type": "hero"
+   },
+   {
+    "src": "pages",
+    "field": "backgroundImage",
+    "path": " > ",
+    "type": "hero"
+   }
+  ]
+ },
+ "lr-64c1eee1876e4f1d92ed18b65a83e697": {
+  "imageKey": "lr-64c1eee1876e4f1d92ed18b65a83e697",
+  "filename": "e3ddacfd14f7fae487aab90a11625-Topaz-Gigapixel-2X.dng",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-64c1eee1876e4f1d92ed18b65a83e697/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-64c1eee1876e4f1d92ed18b65a83e697/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-64c1eee1876e4f1d92ed18b65a83e697/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-64c1eee1876e4f1d92ed18b65a83e697/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Witnesses > Monuments to Nobody > The Keepers",
+    "camera": "Various",
+    "location": "American West",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   }
+  ]
+ },
+ "lr-4f9e3ddacfd14f7fae487aab90a11625": {
+  "imageKey": "lr-4f9e3ddacfd14f7fae487aab90a11625",
+  "filename": "Sentinel.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-4f9e3ddacfd14f7fae487aab90a11625/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-4f9e3ddacfd14f7fae487aab90a11625/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-4f9e3ddacfd14f7fae487aab90a11625/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-4f9e3ddacfd14f7fae487aab90a11625/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Witnesses > Monuments to Nobody > The Keepers",
+    "camera": "Various",
+    "location": "American West",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   },
+   {
+    "src": "portfolioWorks",
+    "path": " > Witnesses",
+    "camera": "FUJI GFX 100RF, Fuji X-E5, Yashica 35 GSN, Fuji GFX 100sii, Konica Hexar RF",
+    "location": "Iceland \u00b7 Guadalupe Peak \u00b7 and beyond",
+    "format": "Digital and Film",
+    "type": "Structures & Relics",
+    "field": "coverAssetId"
+   }
+  ]
+ },
+ "lr-3b40567643e44909926a43c44a83d2c1": {
+  "imageKey": "lr-3b40567643e44909926a43c44a83d2c1",
+  "filename": "Structural Interval.raf",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-3b40567643e44909926a43c44a83d2c1/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-3b40567643e44909926a43c44a83d2c1/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-3b40567643e44909926a43c44a83d2c1/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-3b40567643e44909926a43c44a83d2c1/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Witnesses > Monuments to Nobody > The Keepers",
+    "camera": "Various",
+    "location": "American West",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   },
+   {
+    "src": "portfolioWorks",
+    "path": " > Witnesses > Monuments to Nobody",
+    "camera": "FUJI GFX 100RF, Fuji X-E5, Fuji GFX 50R",
+    "location": "Various",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "coverAssetId"
+   }
+  ]
+ },
+ "lr-79cf0cc79bb344ba8a3bbf776fe0096b": {
+  "imageKey": "lr-79cf0cc79bb344ba8a3bbf776fe0096b",
+  "filename": "TheRedRoof1.HIF",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-79cf0cc79bb344ba8a3bbf776fe0096b/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-79cf0cc79bb344ba8a3bbf776fe0096b/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-79cf0cc79bb344ba8a3bbf776fe0096b/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-79cf0cc79bb344ba8a3bbf776fe0096b/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Witnesses > The Faith That Built These Walls > The Northern Churches",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Iceland",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   },
+   {
+    "src": "portfolioWorks",
+    "path": " > Witnesses > The Faith That Built These Walls",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Iceland \u00b7 and beyond",
+    "format": "Digital and Film",
+    "type": "Structures",
+    "field": "coverAssetId"
+   }
+  ]
+ },
+ "lr-859a74b4197e42c28a833eb2963fa2ae": {
+  "imageKey": "lr-859a74b4197e42c28a833eb2963fa2ae",
+  "filename": "TheSanctuaryChurch.RAF",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-859a74b4197e42c28a833eb2963fa2ae/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-859a74b4197e42c28a833eb2963fa2ae/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-859a74b4197e42c28a833eb2963fa2ae/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-859a74b4197e42c28a833eb2963fa2ae/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Witnesses > The Faith That Built These Walls > The Northern Churches",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Iceland",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   }
+  ]
+ },
+ "lr-cd2aabf536ac4034aefe7ad90f5e5a1c": {
+  "imageKey": "lr-cd2aabf536ac4034aefe7ad90f5e5a1c",
+  "filename": "TheSilentThreshold.RAF",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-cd2aabf536ac4034aefe7ad90f5e5a1c/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-cd2aabf536ac4034aefe7ad90f5e5a1c/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-cd2aabf536ac4034aefe7ad90f5e5a1c/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-cd2aabf536ac4034aefe7ad90f5e5a1c/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Witnesses > The Faith That Built These Walls > The Northern Churches",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Iceland",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   }
+  ]
+ },
+ "lr-9d593aa84ce6485ba4889986b9856276": {
+  "imageKey": "lr-9d593aa84ce6485ba4889986b9856276",
+  "filename": "DSCF3031.RAF",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-9d593aa84ce6485ba4889986b9856276/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-9d593aa84ce6485ba4889986b9856276/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-9d593aa84ce6485ba4889986b9856276/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-9d593aa84ce6485ba4889986b9856276/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Witnesses > The Faith That Built These Walls > The Northern Churches",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Iceland",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   }
+  ]
+ },
+ "lr-6854647d57f64f2baf0495fd7a5cceae": {
+  "imageKey": "lr-6854647d57f64f2baf0495fd7a5cceae",
+  "filename": "TheIconicSentinel.jpeg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-6854647d57f64f2baf0495fd7a5cceae/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-6854647d57f64f2baf0495fd7a5cceae/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-6854647d57f64f2baf0495fd7a5cceae/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-6854647d57f64f2baf0495fd7a5cceae/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Witnesses > The Faith That Built These Walls > The Northern Churches",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Iceland",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   }
+  ]
+ },
+ "lr-944ab9a178d04ccb98149136b9ef8498": {
+  "imageKey": "lr-944ab9a178d04ccb98149136b9ef8498",
+  "filename": "TheRoadToLife_Walter_Mitty.jpeg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-944ab9a178d04ccb98149136b9ef8498/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-944ab9a178d04ccb98149136b9ef8498/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-944ab9a178d04ccb98149136b9ef8498/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-944ab9a178d04ccb98149136b9ef8498/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Thresholds > The Way In > The Roads That Called",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Various",
+    "format": "Digital",
+    "type": "Series",
+    "field": "photos"
+   },
+   {
+    "src": "portfolioWorks",
+    "path": " > Thresholds > The Way In",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Various",
+    "format": "Digital",
+    "type": "Series",
+    "field": "coverAssetId"
+   },
+   {
+    "src": "portfolioWorks",
+    "path": " > Thresholds",
+    "camera": "GFX 100S II",
+    "location": "Roads, trails, bridges \u00b7 everywhere",
+    "format": "Digital",
+    "type": "Series",
+    "field": "coverAssetId"
+   }
+  ]
+ },
+ "lr-34625474131b4736896ae1b4e4a74ecd": {
+  "imageKey": "lr-34625474131b4736896ae1b4e4a74ecd",
+  "filename": "0020_###-2.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-34625474131b4736896ae1b4e4a74ecd/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-34625474131b4736896ae1b4e4a74ecd/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-34625474131b4736896ae1b4e4a74ecd/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-34625474131b4736896ae1b4e4a74ecd/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Companions > Until You Found Your Own Path > The Ones Who Also Chose to Be Out There",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Various",
+    "format": "Digital",
+    "type": "Series",
+    "field": "photos"
+   }
+  ]
+ },
+ "lr-bb0d2926bccc4251bdbf223db1ad910e": {
+  "imageKey": "lr-bb0d2926bccc4251bdbf223db1ad910e",
+  "filename": "0016_###.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-bb0d2926bccc4251bdbf223db1ad910e/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-bb0d2926bccc4251bdbf223db1ad910e/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-bb0d2926bccc4251bdbf223db1ad910e/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-bb0d2926bccc4251bdbf223db1ad910e/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Companions > Until You Found Your Own Path > The Ones Who Also Chose to Be Out There",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Various",
+    "format": "Digital",
+    "type": "Series",
+    "field": "photos"
+   }
+  ]
+ },
+ "lr-48c7d063f7a548ce94cf4c0df00bff41": {
+  "imageKey": "lr-48c7d063f7a548ce94cf4c0df00bff41",
+  "filename": "GFXR9427.RAF",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-48c7d063f7a548ce94cf4c0df00bff41/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-48c7d063f7a548ce94cf4c0df00bff41/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-48c7d063f7a548ce94cf4c0df00bff41/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-48c7d063f7a548ce94cf4c0df00bff41/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Companions > Until You Found Your Own Path > The Ones Who Also Chose to Be Out There",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Various",
+    "format": "Digital",
+    "type": "Series",
+    "field": "photos"
+   }
+  ]
+ },
+ "lr-9966e6f65082434fb5f14ea74042b0f2": {
+  "imageKey": "lr-9966e6f65082434fb5f14ea74042b0f2",
+  "filename": "0024_###.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-9966e6f65082434fb5f14ea74042b0f2/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-9966e6f65082434fb5f14ea74042b0f2/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-9966e6f65082434fb5f14ea74042b0f2/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-9966e6f65082434fb5f14ea74042b0f2/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Companions > Until You Found Your Own Path > The Ones Who Also Chose to Be Out There",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Various",
+    "format": "Digital",
+    "type": "Series",
+    "field": "photos"
+   }
+  ]
+ },
+ "a0982ae1-4595-4187-9801-16523cd53500": {
+  "imageKey": "a0982ae1-4595-4187-9801-16523cd53500",
+  "filename": "TheBasaltMaw.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/a0982ae1-4595-4187-9801-16523cd53500/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/a0982ae1-4595-4187-9801-16523cd53500/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/a0982ae1-4595-4187-9801-16523cd53500/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/a0982ae1-4595-4187-9801-16523cd53500/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland > The Architecture of Erosion",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Reynisfjara",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   },
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland > The Architecture of Erosion",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Reynisfjara",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "coverAssetId"
+   }
+  ]
+ },
+ "70e9c487-75b1-4730-d70b-587c7ffd7b00": {
+  "imageKey": "70e9c487-75b1-4730-d70b-587c7ffd7b00",
+  "filename": "TheBasaltGeometry.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/70e9c487-75b1-4730-d70b-587c7ffd7b00/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/70e9c487-75b1-4730-d70b-587c7ffd7b00/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/70e9c487-75b1-4730-d70b-587c7ffd7b00/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/70e9c487-75b1-4730-d70b-587c7ffd7b00/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland > The Architecture of Erosion",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Reynisfjara",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   }
+  ]
+ },
+ "1a67d9d6-c1ac-4407-ea70-339f96ee0d00": {
+  "imageKey": "1a67d9d6-c1ac-4407-ea70-339f96ee0d00",
+  "filename": "TheBasaltCathedral2.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/1a67d9d6-c1ac-4407-ea70-339f96ee0d00/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/1a67d9d6-c1ac-4407-ea70-339f96ee0d00/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/1a67d9d6-c1ac-4407-ea70-339f96ee0d00/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/1a67d9d6-c1ac-4407-ea70-339f96ee0d00/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland > The Architecture of Erosion",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Reynisfjara",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   }
+  ]
+ },
+ "b8f2383a-0180-426b-ed44-ecdd0de74700": {
+  "imageKey": "b8f2383a-0180-426b-ed44-ecdd0de74700",
+  "filename": "TheSeaStacks-Edit.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/b8f2383a-0180-426b-ed44-ecdd0de74700/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/b8f2383a-0180-426b-ed44-ecdd0de74700/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/b8f2383a-0180-426b-ed44-ecdd0de74700/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/b8f2383a-0180-426b-ed44-ecdd0de74700/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland > The Architecture of Erosion",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Reynisfjara",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   },
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland",
+    "camera": "FUJI GFX 100RF, Fuji X-E5, Yashica 35 GSN, Fuji GFX 100sii, Konica Hexar RF",
+    "location": "Iceland",
+    "format": "Digital and Film",
+    "type": "Trips",
+    "field": "coverAssetId"
+   }
+  ]
+ },
+ "c22414ad-40a2-46bf-1ccc-963ac3f4b100": {
+  "imageKey": "c22414ad-40a2-46bf-1ccc-963ac3f4b100",
+  "filename": "BasaltCathedral.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/c22414ad-40a2-46bf-1ccc-963ac3f4b100/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/c22414ad-40a2-46bf-1ccc-963ac3f4b100/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/c22414ad-40a2-46bf-1ccc-963ac3f4b100/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/c22414ad-40a2-46bf-1ccc-963ac3f4b100/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland > The Architecture of Erosion",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Reynisfjara",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   }
+  ]
+ },
+ "5c8cc859-971f-4424-b3e2-fc83cd9e1200": {
+  "imageKey": "5c8cc859-971f-4424-b3e2-fc83cd9e1200",
+  "filename": "TheAzureVein.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/5c8cc859-971f-4424-b3e2-fc83cd9e1200/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/5c8cc859-971f-4424-b3e2-fc83cd9e1200/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/5c8cc859-971f-4424-b3e2-fc83cd9e1200/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/5c8cc859-971f-4424-b3e2-fc83cd9e1200/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland > The Impossible Blues",
+    "camera": "Fujifilm X-E5 \u00b7 GFX 100S II",
+    "location": "Seljalandsfoss \u00b7 Gullfoss \u00b7 Br\u00faarfoss",
+    "format": "Digital and Film",
+    "type": "Triptych",
+    "field": "photos"
+   },
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland > The Impossible Blues",
+    "camera": "Fujifilm X-E5 \u00b7 GFX 100S II",
+    "location": "Seljalandsfoss \u00b7 Gullfoss \u00b7 Br\u00faarfoss",
+    "format": "Digital and Film",
+    "type": "Triptych",
+    "field": "coverAssetId"
+   }
+  ]
+ },
+ "ca24d3ec-2d83-4bde-cc49-d5c9105ad200": {
+  "imageKey": "ca24d3ec-2d83-4bde-cc49-d5c9105ad200",
+  "filename": "The_Grandeur_Seljalandsfoss.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/ca24d3ec-2d83-4bde-cc49-d5c9105ad200/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/ca24d3ec-2d83-4bde-cc49-d5c9105ad200/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/ca24d3ec-2d83-4bde-cc49-d5c9105ad200/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/ca24d3ec-2d83-4bde-cc49-d5c9105ad200/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland > The Impossible Blues",
+    "camera": "Fujifilm X-E5 \u00b7 GFX 100S II",
+    "location": "Seljalandsfoss \u00b7 Gullfoss \u00b7 Br\u00faarfoss",
+    "format": "Digital and Film",
+    "type": "Triptych",
+    "field": "photos"
+   },
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere",
+    "camera": "FUJI GFX 100RF, Fuji X-E5, Yashica 35 GSN, Fuji GFX 100sii, Konica Hexar RF",
+    "location": "Iceland \u00b7 Alaska \u00b7 Oregon \u00b7 Appalachia \u00b7 Qu\u00e9bec * Japan",
+    "format": "Digital and Film",
+    "type": "Film \u00b7 Konica Hexar",
+    "field": "coverAssetId"
+   },
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere",
+    "camera": "FUJI GFX 100RF, Fuji X-E5, Yashica 35 GSN, Fuji GFX 100sii, Konica Hexar RF",
+    "location": "Iceland \u00b7 Alaska \u00b7 Oregon \u00b7 Appalachia \u00b7 Qu\u00e9bec * Japan",
+    "format": "Digital and Film",
+    "type": "Film \u00b7 Konica Hexar",
+    "field": "featuredImageId"
+   }
+  ]
+ },
+ "73a65d42-d3db-4e18-78f9-70f6fdeb8500": {
+  "imageKey": "73a65d42-d3db-4e18-78f9-70f6fdeb8500",
+  "filename": "PurePower.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/73a65d42-d3db-4e18-78f9-70f6fdeb8500/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/73a65d42-d3db-4e18-78f9-70f6fdeb8500/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/73a65d42-d3db-4e18-78f9-70f6fdeb8500/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/73a65d42-d3db-4e18-78f9-70f6fdeb8500/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland > The Impossible Blues",
+    "camera": "Fujifilm X-E5 \u00b7 GFX 100S II",
+    "location": "Seljalandsfoss \u00b7 Gullfoss \u00b7 Br\u00faarfoss",
+    "format": "Digital and Film",
+    "type": "Triptych",
+    "field": "photos"
+   }
+  ]
+ },
+ "3280c43e-adc9-4f55-730f-51a279bbe000": {
+  "imageKey": "3280c43e-adc9-4f55-730f-51a279bbe000",
+  "filename": "TheEmergence.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/3280c43e-adc9-4f55-730f-51a279bbe000/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/3280c43e-adc9-4f55-730f-51a279bbe000/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/3280c43e-adc9-4f55-730f-51a279bbe000/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/3280c43e-adc9-4f55-730f-51a279bbe000/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland > The Blue Cathedral",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Vatnaj\u00f6kull",
+    "format": "Digital and Film",
+    "type": "Triptych",
+    "field": "photos"
+   },
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland > The Blue Cathedral",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Vatnaj\u00f6kull",
+    "format": "Digital and Film",
+    "type": "Triptych",
+    "field": "coverAssetId"
+   }
+  ]
+ },
+ "cadb7fc6-2892-4a80-6936-e380d3170900": {
+  "imageKey": "cadb7fc6-2892-4a80-6936-e380d3170900",
+  "filename": "TheDepth.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/cadb7fc6-2892-4a80-6936-e380d3170900/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/cadb7fc6-2892-4a80-6936-e380d3170900/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/cadb7fc6-2892-4a80-6936-e380d3170900/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/cadb7fc6-2892-4a80-6936-e380d3170900/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland > The Blue Cathedral",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Vatnaj\u00f6kull",
+    "format": "Digital and Film",
+    "type": "Triptych",
+    "field": "photos"
+   }
+  ]
+ },
+ "c3257cf3-712b-40ea-2dea-8f9f8ce32500": {
+  "imageKey": "c3257cf3-712b-40ea-2dea-8f9f8ce32500",
+  "filename": "TheApproach.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/c3257cf3-712b-40ea-2dea-8f9f8ce32500/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/c3257cf3-712b-40ea-2dea-8f9f8ce32500/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/c3257cf3-712b-40ea-2dea-8f9f8ce32500/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/c3257cf3-712b-40ea-2dea-8f9f8ce32500/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland > The Blue Cathedral",
+    "camera": "Fujifilm GFX 100S II",
+    "location": "Vatnaj\u00f6kull",
+    "format": "Digital and Film",
+    "type": "Triptych",
+    "field": "photos"
+   }
+  ]
+ },
+ "fa3882eb-ba11-4150-54d6-7ac156701500": {
+  "imageKey": "fa3882eb-ba11-4150-54d6-7ac156701500",
+  "filename": "TheTexture.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/fa3882eb-ba11-4150-54d6-7ac156701500/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/fa3882eb-ba11-4150-54d6-7ac156701500/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/fa3882eb-ba11-4150-54d6-7ac156701500/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/fa3882eb-ba11-4150-54d6-7ac156701500/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland > The Crystal Ossuary",
+    "camera": "Fujifilm GFX 100RF \u00b7 50R \u00b7 X-E5",
+    "location": "Southeast Iceland",
+    "format": "Digital and Film",
+    "type": "Diptych",
+    "field": "photos"
+   }
+  ]
+ },
+ "d7058441-8604-4f6d-7d22-90258ebacc00": {
+  "imageKey": "d7058441-8604-4f6d-7d22-90258ebacc00",
+  "filename": "TheSurge.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/d7058441-8604-4f6d-7d22-90258ebacc00/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/d7058441-8604-4f6d-7d22-90258ebacc00/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/d7058441-8604-4f6d-7d22-90258ebacc00/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/d7058441-8604-4f6d-7d22-90258ebacc00/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland > The Crystal Ossuary",
+    "camera": "Fujifilm GFX 100RF \u00b7 50R \u00b7 X-E5",
+    "location": "Southeast Iceland",
+    "format": "Digital and Film",
+    "type": "Diptych",
+    "field": "photos"
+   }
+  ]
+ },
+ "5aa1ba07-8a13-49fa-d58c-b39a58752c00": {
+  "imageKey": "5aa1ba07-8a13-49fa-d58c-b39a58752c00",
+  "filename": "TheCrystalSkull.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/5aa1ba07-8a13-49fa-d58c-b39a58752c00/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/5aa1ba07-8a13-49fa-d58c-b39a58752c00/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/5aa1ba07-8a13-49fa-d58c-b39a58752c00/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/5aa1ba07-8a13-49fa-d58c-b39a58752c00/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland > The Crystal Ossuary",
+    "camera": "Fujifilm GFX 100RF \u00b7 50R \u00b7 X-E5",
+    "location": "Southeast Iceland",
+    "format": "Digital and Film",
+    "type": "Diptych",
+    "field": "photos"
+   }
+  ]
+ },
+ "d6ba64fd-5148-4527-7397-53b84adabc00": {
+  "imageKey": "d6ba64fd-5148-4527-7397-53b84adabc00",
+  "filename": "TheRelic.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/d6ba64fd-5148-4527-7397-53b84adabc00/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/d6ba64fd-5148-4527-7397-53b84adabc00/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/d6ba64fd-5148-4527-7397-53b84adabc00/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/d6ba64fd-5148-4527-7397-53b84adabc00/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland > The Crystal Ossuary",
+    "camera": "Fujifilm GFX 100RF \u00b7 50R \u00b7 X-E5",
+    "location": "Southeast Iceland",
+    "format": "Digital and Film",
+    "type": "Diptych",
+    "field": "photos"
+   },
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Ice Remembers: Iceland > The Crystal Ossuary",
+    "camera": "Fujifilm GFX 100RF \u00b7 50R \u00b7 X-E5",
+    "location": "Southeast Iceland",
+    "format": "Digital and Film",
+    "type": "Diptych",
+    "field": "coverAssetId"
+   }
+  ]
+ },
+ "lr-89f186979dc84a67a328da8d9f177fc2": {
+  "imageKey": "lr-89f186979dc84a67a328da8d9f177fc2",
+  "filename": "0008_###-3.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-89f186979dc84a67a328da8d9f177fc2/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-89f186979dc84a67a328da8d9f177fc2/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-89f186979dc84a67a328da8d9f177fc2/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-89f186979dc84a67a328da8d9f177fc2/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Quiet Between Gates - Japan > The Quiet Between Gates",
+    "camera": "Fuji Klasse W , Fuji GFX100 RF",
+    "location": "Fushimi Inari-taisha, Kyoto. The mountain trail ascending behind the main shrine, where several thousand vermilion torii pass through cedar and cypress toward the summit of Inari-yama. Photographs made in the lower corridors before the site opens to general visitors.",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   }
+  ]
+ },
+ "lr-3c6e08dd0e09481a975ac97d68778f13": {
+  "imageKey": "lr-3c6e08dd0e09481a975ac97d68778f13",
+  "filename": "0012_###-3.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-3c6e08dd0e09481a975ac97d68778f13/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-3c6e08dd0e09481a975ac97d68778f13/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-3c6e08dd0e09481a975ac97d68778f13/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-3c6e08dd0e09481a975ac97d68778f13/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Quiet Between Gates - Japan > The Quiet Between Gates",
+    "camera": "Fuji Klasse W , Fuji GFX100 RF",
+    "location": "Fushimi Inari-taisha, Kyoto. The mountain trail ascending behind the main shrine, where several thousand vermilion torii pass through cedar and cypress toward the summit of Inari-yama. Photographs made in the lower corridors before the site opens to general visitors.",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   }
+  ]
+ },
+ "lr-7b1e8f1a958b4e6bbc490d3c6dc54668": {
+  "imageKey": "lr-7b1e8f1a958b4e6bbc490d3c6dc54668",
+  "filename": "0023_###.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-7b1e8f1a958b4e6bbc490d3c6dc54668/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-7b1e8f1a958b4e6bbc490d3c6dc54668/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-7b1e8f1a958b4e6bbc490d3c6dc54668/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-7b1e8f1a958b4e6bbc490d3c6dc54668/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Quiet Between Gates - Japan > The Quiet Between Gates",
+    "camera": "Fuji Klasse W , Fuji GFX100 RF",
+    "location": "Fushimi Inari-taisha, Kyoto. The mountain trail ascending behind the main shrine, where several thousand vermilion torii pass through cedar and cypress toward the summit of Inari-yama. Photographs made in the lower corridors before the site opens to general visitors.",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   }
+  ]
+ },
+ "lr-95c421c841a64a0b9a01a09a674a1fdd": {
+  "imageKey": "lr-95c421c841a64a0b9a01a09a674a1fdd",
+  "filename": "0021_###-3.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-95c421c841a64a0b9a01a09a674a1fdd/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-95c421c841a64a0b9a01a09a674a1fdd/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-95c421c841a64a0b9a01a09a674a1fdd/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-95c421c841a64a0b9a01a09a674a1fdd/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Quiet Between Gates - Japan > The Quiet Between Gates",
+    "camera": "Fuji Klasse W , Fuji GFX100 RF",
+    "location": "Fushimi Inari-taisha, Kyoto. The mountain trail ascending behind the main shrine, where several thousand vermilion torii pass through cedar and cypress toward the summit of Inari-yama. Photographs made in the lower corridors before the site opens to general visitors.",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   }
+  ]
+ },
+ "lr-2c9db78083cd4b34992a6c2e17c17864": {
+  "imageKey": "lr-2c9db78083cd4b34992a6c2e17c17864",
+  "filename": "0017_###-3.jpg",
+  "sizes": {
+   "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-2c9db78083cd4b34992a6c2e17c17864/cover",
+   "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-2c9db78083cd4b34992a6c2e17c17864/thumb",
+   "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-2c9db78083cd4b34992a6c2e17c17864/hero",
+   "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-2c9db78083cd4b34992a6c2e17c17864/full"
+  },
+  "webUri": null,
+  "caption": "",
+  "contexts": [
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Quiet Between Gates - Japan > The Quiet Between Gates",
+    "camera": "Fuji Klasse W , Fuji GFX100 RF",
+    "location": "Fushimi Inari-taisha, Kyoto. The mountain trail ascending behind the main shrine, where several thousand vermilion torii pass through cedar and cypress toward the summit of Inari-yama. Photographs made in the lower corridors before the site opens to general visitors.",
+    "format": "Digital and Film",
+    "type": "Series",
+    "field": "photos"
+   },
+   {
+    "src": "portfolioWorks",
+    "path": " > Elsewhere > The Quiet Between Gates - Japan",
+    "camera": "Fuji Klasse W , Fuji GFX100 RF",
+    "location": "Japan",
+    "format": "Digital and Film",
+    "type": "Film \u00b7 Konica Hexar",
+    "field": "coverAssetId"
+   }
+  ]
+ }
+}
