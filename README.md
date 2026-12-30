@@ -170,6 +170,8 @@ Never commit `.env`.
 
 ### Deploying
 
+**Cloudflare (this branch):** pushes to `cloudflare` build and deploy the public site to the `infinitearchphoto` Worker (`wrangler.jsonc`, `worker/`, `script/build-cf.mjs`). Content comes from `data/tia-config.json`. The admin has not moved yet.
+
 Production runs on **Replit autoscale**: build `node script/build.cjs`, run `node dist/index.cjs` (see `.replit`).
 
 - **Dev and production have separate databases.** Edits in the live admin only exist in prod, and code fixes need a republish to reach prod
