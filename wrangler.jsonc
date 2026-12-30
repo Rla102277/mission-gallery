@@ -1,0 +1,18 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "infinitearchphoto",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "build": { "command": "node script/build-cf.mjs" },
+  "assets": {
+    "directory": "dist-cf",
+    "binding": "ASSETS",
+    // Keep the .html URLs exactly as they were on Replit (no redirects).
+    "html_handling": "none",
+    "not_found_handling": "none"
+  },
+  "vars": { "CF_IMAGES_HASH": "W2O7t84FW9eAHociDpBWSg" },
+  "observability": { "enabled": true }
+}
