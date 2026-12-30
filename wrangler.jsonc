@@ -17,8 +17,10 @@
   "d1_databases": [{ "binding": "DB", "database_name": "infinitearchphoto", "database_id": "bac51849-193f-4d71-a4cb-ac277762b008" }],
   "vars": {
     "CF_IMAGES_HASH": "W2O7t84FW9eAHociDpBWSg",
-    "ADMIN_EMAILS": "rla1022@gmail.com"
-    // TEAM_DOMAIN and POLICY_AUD: added once Cloudflare Access is on. The admin stays locked until then.
+    "ADMIN_EMAILS": "rla1022@gmail.com",
+    // Cloudflare Access application "Infinite Arch admin"
+    "TEAM_DOMAIN": "https://twilight-sea-77e0.cloudflareaccess.com",
+    "POLICY_AUD": "26430a2d19371cfc391a6841757aa0da308f3d820a3b24d09cd1ed7999c7c2c1"
   },
   "keep_vars": true,
   "observability": { "enabled": true }
