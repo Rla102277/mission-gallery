@@ -53,7 +53,7 @@
     if (!auth.expiresAt || auth.expiresAt > Date.now()) return auth.accessToken;
     if (!auth.refreshToken) { clear(); return null; }
     try {
-      var res = await fetch('/api/adobe/refresh-token', {
+      var res = await fetch('/admin/api/adobe/refresh-token', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         credentials: 'include',

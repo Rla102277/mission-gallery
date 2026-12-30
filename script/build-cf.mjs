@@ -1,13 +1,16 @@
 // Copies the public site into dist-cf for the Cloudflare Worker.
-// The admin and sign-in pages stay out until the admin moves over.
 import { cpSync, rmSync, writeFileSync } from "node:fs";
 
 const out = "dist-cf";
-const skip = new Set(["hope-hike.html", "sign-in.html", "sign-up.html", "lightroom-connect.html"]);
+const skip = new Set(["hope-hike.html", "sign-in.html", "sign-up.html"]);
 
 rmSync(out, { recursive: true, force: true });
 cpSync("index.html", `${out}/index.html`);
-cpSync("assets", `${out}/assets`, { recursive: true });
+cpSync("admin/index.html", `${out}/admin/index.html`);
+cpSync("assets", `${out}/assets`, {
+  recursive: true,
+  filter: (src) => !src.endsWith("clerk-auth.js"), // Replit sign-in only
+});
 cpSync("pages", `${out}/pages`, {
   recursive: true,
   filter: (src) => !skip.has(src.split(/[\\/]/).pop()),

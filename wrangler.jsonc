@@ -13,6 +13,13 @@
     "html_handling": "none",
     "not_found_handling": "none"
   },
-  "vars": { "CF_IMAGES_HASH": "W2O7t84FW9eAHociDpBWSg" },
+  "images": { "binding": "IMAGES" },
+  "d1_databases": [{ "binding": "DB", "database_name": "infinitearchphoto", "database_id": "bac51849-193f-4d71-a4cb-ac277762b008" }],
+  "vars": {
+    "CF_IMAGES_HASH": "W2O7t84FW9eAHociDpBWSg",
+    "ADMIN_EMAILS": "rla1022@gmail.com"
+    // TEAM_DOMAIN and POLICY_AUD: added once Cloudflare Access is on. The admin stays locked until then.
+  },
+  "keep_vars": true,
   "observability": { "enabled": true }
 }

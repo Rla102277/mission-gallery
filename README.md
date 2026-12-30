@@ -170,7 +170,7 @@ Never commit `.env`.
 
 ### Deploying
 
-**Cloudflare (this branch):** pushes to `cloudflare` build and deploy the public site to the `infinitearchphoto` Worker (`wrangler.jsonc`, `worker/`, `script/build-cf.mjs`). Content comes from `data/tia-config.json`. The admin has not moved yet.
+**Cloudflare (this branch):** pushes to `cloudflare` build and deploy the `infinitearchphoto` Worker (`wrangler.jsonc`, `worker/`, `script/build-cf.mjs`). Site content is stored in D1 (each save is a new row, newest 50 kept), with `data/tia-config.json` as the starting copy. The admin is at `/admin/`, its API is under `/admin/api/`, and both sit behind Cloudflare Access. Secrets: `ADOBE_CLIENT_ID`, `ADOBE_CLIENT_SECRET`, `ANTHROPIC_API_KEY`. SmugMug is not used here.
 
 Production runs on **Replit autoscale**: build `node script/build.cjs`, run `node dist/index.cjs` (see `.replit`).
 

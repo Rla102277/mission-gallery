@@ -371,7 +371,7 @@ button,input,select,textarea{font-family:var(--font)}a{color:var(--gold)}
     <span class="auth-logo">The Infinite Arch &middot; Admin</span>
     <h1 class="auth-h">Photo Manager</h1>
     <p style="color:var(--muted);font-size:14px;margin:0 0 18px 0;text-align:center;line-height:1.5">Sign in to your account.<br>Only authorized admins may enter.</p>
-    <a class="auth-btn" href="/sign-in" style="display:block;text-align:center;text-decoration:none" data-testid="link-login">Sign In</a>
+    <a class="auth-btn" href="/admin/" style="display:block;text-align:center;text-decoration:none" data-testid="link-login">Sign In</a>
     <div class="auth-err" id="authErr" style="margin-top:14px"></div>
   </div>
 </div>
@@ -480,7 +480,6 @@ button,input,select,textarea{font-family:var(--font)}a{color:var(--gold)}
 <div class="toast" id="toast"></div>
 
 <script src="/assets/js/lightroom-auth.js"></script>
-<script src="/assets/js/clerk-auth.js"></script>
 <script>
 // ═══════════════════════════════════════════════════════════════
 // TIA-DATA.JS  v8
@@ -520,7 +519,7 @@ const TIA = {
 
   async load() {
     try {
-      const res = await fetch('/api/config?t=' + Date.now());
+      const res = await fetch('/admin/api/config?t=' + Date.now());
       if (res.ok) {
         const data = await res.json();
         if (data && Object.keys(data).length > 0) {
@@ -547,11 +546,13 @@ const TIA = {
   async save(state) {
     TIA._state = state;
     localStorage.setItem(TIA.STORE_KEY, JSON.stringify(state));
-    const res = await fetch('/api/config', {
+    const res = await fetch('/admin/api/config', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(state),
+      redirect: 'manual',
     });
+    if (res.type === 'opaqueredirect' || res.status === 401) throw new Error('your sign-in expired. Open /admin/ in a new tab to sign in, then save again here.');
     if (!res.ok) throw new Error('Config save failed: ' + await res.text());
     const result = await res.json();
     if (result.timestamp) {
@@ -629,16 +630,15 @@ const TIA = {
 };
 
 
-// AUTH (Clerk session cookie — admin allowlist enforced server-side)
+// AUTH (Cloudflare Access signs you in; the server checks the email again)
 let authed = false;
 let currentUser = null;
 
-async function doLogout() { await TIAClerk.signOut(); }
+function doLogout() { location.href = "/cdn-cgi/access/logout"; }
 
 async function checkAuth() {
   try {
-    await TIAClerk.ready();
-    const r = await fetch("/api/auth/user", { credentials: "include" });
+    const r = await fetch("/admin/api/auth/user", { credentials: "include" });
     if (r.status === 401) {
       showLoginScreen();
       return;
@@ -726,12 +726,12 @@ async function init(){
   delete STATE.lr;
   Object.assign(CF_PHOTOS,STATE.cf.assetMeta);
   const hadHash=!!STATE.cf.hash;
-  try{const cfgRes=await fetch("/api/images/config");const cfg=await cfgRes.json();if(cfg.hash){TIA.CF_HASH=cfg.hash;STATE.cf.hash=cfg.hash;}}catch{}
+  try{const cfgRes=await fetch("/admin/api/images/config");const cfg=await cfgRes.json();if(cfg.hash){TIA.CF_HASH=cfg.hash;STATE.cf.hash=cfg.hash;}}catch{}
   if(TIA.CF_HASH&&!hadHash){await TIA.save(STATE);console.log("[Admin] Auto-saved CF hash to config");}
   setSyncStatus("ok","Synced");
   switchTab("portfolio");
   try{
-    const listRes=await fetch("/api/images/list");
+    const listRes=await fetch("/admin/api/images/list");
     if(listRes.ok){
       const listData=await listRes.json();
       imgAllImages=listData.images||[];
@@ -880,11 +880,11 @@ function renderSeriesContent(sid,s,photos,cover,isCustom){
   html+=`<div class="gallery-upload" id="galleryUpload"
     onclick="openSmugMugPicker('series','${sid}')">
     <div class="gallery-upload-ico">&#x2191;</div>
-    <div class="gallery-upload-lbl">Click to add photos from SmugMug</div>
+    <div class="gallery-upload-lbl">Click to add photos</div>
     <div class="gallery-upload-sub">Select an album, then choose photos to add to this gallery</div>
   </div>`;
   if(!photos.length){
-    html+="<div class='empty'><p>No photos yet &mdash; click above to add photos from SmugMug</p></div>";
+    html+="<div class='empty'><p>No photos yet &mdash; click above to add photos</p></div>";
   }else{
     html+=`<div class="sec-lbl"><span>${photos.length} photo${photos.length!==1?"s":""} &mdash; click to set cover or remove</span></div><div class="pg">`;
     photos.forEach(p=>{
@@ -1769,7 +1769,7 @@ function renderGalleryEditor(w,workIdx,galIdx){
   html+='<div class="sec-lbl" style="margin-bottom:6px"><span>'+(folders.length?'Unsorted Photos (Collection Root)':'Photos')+'</span></div>';
   html+='<div class="gallery-upload" onclick="openSmugMugPicker(\'gallery\',\''+workIdx+'__'+galIdx+'\')">';
   html+='<div class="gallery-upload-ico">&#x2191;</div>';
-  html+='<div class="gallery-upload-lbl">Click to add photos from SmugMug</div>';
+  html+='<div class="gallery-upload-lbl">Click to add photos</div>';
   html+='</div>';
   html+='<div style="display:flex;gap:6px;margin:8px 0"><button class="btn" onclick="assignPhotosToGallery('+workIdx+','+galIdx+')" data-testid="btn-assign-photos-'+workIdx+'-'+galIdx+'">Add from Library</button></div>';
   var photos=g.photos||[];
@@ -1791,7 +1791,7 @@ function renderGalleryEditor(w,workIdx,galIdx){
     });
     html+='</div>';
   } else {
-    html+='<div style="padding:16px;text-align:center;opacity:.2;font-size:9px;letter-spacing:3px;text-transform:uppercase;margin-top:8px">No photos — add from SmugMug above</div>';
+    html+='<div style="padding:16px;text-align:center;opacity:.2;font-size:9px;letter-spacing:3px;text-transform:uppercase;margin-top:8px">No photos yet, add some above</div>';
   }
   html+='</div>';
   return html;
@@ -1820,7 +1820,7 @@ function renderFolderEditor(workIdx,galIdx,folderIdx,f){
   html+='</div></div>';
   html+='<div class="gallery-upload" style="padding:12px" onclick="openSmugMugPicker(\'folder\',\''+workIdx+'__'+galIdx+'__'+folderIdx+'\')">';
   html+='<div class="gallery-upload-ico" style="font-size:14px">&#x2191;</div>';
-  html+='<div class="gallery-upload-lbl" style="font-size:9px">Click to add photos from SmugMug</div>';
+  html+='<div class="gallery-upload-lbl" style="font-size:9px">Click to add photos</div>';
   html+='</div>';
   html+='<div style="display:flex;gap:6px;margin:6px 0"><button class="btn" onclick="assignPhotosToFolder('+workIdx+','+galIdx+','+folderIdx+')" data-testid="btn-assign-folder-photos-'+workIdx+'-'+galIdx+'-'+folderIdx+'" style="font-size:10px">Add from Library</button></div>';
   var photos=f.photos||[];
@@ -2155,7 +2155,7 @@ async function runAi(type,idx,field,mode){
   var btn=document.getElementById(btnId);
   if(btn){btn.classList.add('loading');btn.innerHTML='';}
   try{
-    var resp=await fetch('/api/ai/enrich',{
+    var resp=await fetch('/admin/api/ai/enrich',{
       method:'POST',
       headers:{'Content-Type':'application/json'},
       credentials:'include',
@@ -2528,7 +2528,7 @@ async function lrListAlbums(){
   if(!out)return;
   out.innerHTML='<span style="color:var(--gold)">Loading albums from Lightroom…</span>';
   try{
-    var cfgRes=await fetch('/api/adobe/client-id',{credentials:'include'});
+    var cfgRes=await fetch('/admin/api/adobe/client-id',{credentials:'include'});
     if(!cfgRes.ok)throw new Error('Server config error ('+cfgRes.status+')');
     var apiKey=(await cfgRes.json()).clientId;
     await LightroomAuth.lrFetch('https://lr.adobe.io/v2/account',apiKey);
@@ -2581,7 +2581,7 @@ function testCfConnection(){
   var statusEl=document.getElementById("cfStatus");
   if(!statusEl)return;
   statusEl.innerHTML='<span style="color:var(--gold)">Testing...</span>';
-  fetch("/api/images/list").then(function(res){
+  fetch("/admin/api/images/list").then(function(res){
     if(res.ok){
       statusEl.innerHTML='<span style="color:var(--green)">Connected</span>';
       toast("Cloudflare connection successful");
@@ -2629,8 +2629,7 @@ async function pkRenderSource(){
 }
 
 function pkSourceBar(){
-  return '<button class="pk-f '+(pkSource==='smugmug'?'active':'')+'" onclick="pkSetSource(\'smugmug\')" data-testid="btn-pk-src-smugmug">SmugMug</button>'
-       + '<button class="pk-f '+(pkSource==='library'?'active':'')+'" onclick="pkSetSource(\'library\')" data-testid="btn-pk-src-library">Site Library</button>';
+  return '<button class="pk-f '+(pkSource==='library'?'active':'')+'" onclick="pkSetSource(\'library\')" data-testid="btn-pk-src-library">Site Library</button>';
 }
 
 function pkSetSource(src){
@@ -2760,7 +2759,7 @@ function pkShowLibrary(){
     }
     document.getElementById("pkFilter").innerHTML=pkSourceBar()+pkScopeOptions();
     if(!smugmugImages.length){
-      grid.innerHTML="<div class='empty' style='grid-column:1/-1'><p>No photos on the site yet — push from Lightroom or add from SmugMug first.</p></div>";
+      grid.innerHTML="<div class='empty' style='grid-column:1/-1'><p>No photos on the site yet — push some from Lightroom first.</p></div>";
       return;
     }
     renderSmugMugImages();
@@ -2775,7 +2774,7 @@ async function loadSmugMugAlbums(){
   const grid=document.getElementById("pkGrid");
   grid.innerHTML="<div class='empty' style='grid-column:1/-1'><p>Loading albums...</p></div>";
   try{
-    const res=await fetch("/api/smugmug/albums");
+    const res=await fetch("/admin/api/smugmug/albums");
     if(!res.ok)throw new Error("Failed to load albums");
     smugmugAlbums=await res.json();
   }catch(err){
@@ -2811,7 +2810,7 @@ async function selectSmugMugAlbum(albumKey){
   const filter=document.getElementById("pkFilter");
   filter.innerHTML=pkSourceBar()+`<button class="pk-f" onclick="renderSmugMugAlbums()">← Back to Albums</button>`;
   try{
-    const res=await fetch("/api/smugmug/albums/"+encodeURIComponent(albumKey)+"/images");
+    const res=await fetch("/admin/api/smugmug/albums/"+encodeURIComponent(albumKey)+"/images");
     if(!res.ok)throw new Error("Failed to load images");
     smugmugImages=await res.json();
     renderSmugMugImages();
@@ -3122,7 +3121,6 @@ async function showImagesPanel(){
         </div>
         <div class="img-toolbar-right">
           <button class="btn ${imgSource==="library"?"gold":""}" onclick="imgSwitchSource('library')" data-testid="btn-src-library">Site Library</button>
-          <button class="btn ${imgSource==="smugmug"?"gold":""}" onclick="imgSwitchSource('smugmug')" data-testid="btn-src-smugmug">SmugMug</button>
           <button class="btn ${imgSource==="lightroom"?"gold":""}" onclick="imgSwitchSource('lightroom')" data-testid="btn-src-lightroom">Lightroom</button>
         </div>
       </div>
@@ -3321,7 +3319,7 @@ async function cdnShowLibraryInTab(){
   grid.innerHTML="<div style='grid-column:1/-1;text-align:center;padding:30px;font-size:9px;letter-spacing:3px;text-transform:uppercase;opacity:.3'>Loading CDN images...</div>";
   try{
     if(!imgAllImages||!imgAllImages.length){
-      const res=await fetch("/api/images/list");
+      const res=await fetch("/admin/api/images/list");
       if(!res.ok)throw new Error("Failed to load CDN images");
       const data=await res.json();
       imgAllImages=data.images||[];
@@ -3372,7 +3370,7 @@ async function selectSmugMugAlbumInTab(albumKey){
   const grid=document.getElementById("imgGrid");
   grid.innerHTML="<div style='grid-column:1/-1;text-align:center;padding:30px;font-size:9px;letter-spacing:3px;text-transform:uppercase;opacity:.3'>Loading images...</div>";
   try{
-    const res=await fetch("/api/smugmug/albums/"+encodeURIComponent(albumKey)+"/images");
+    const res=await fetch("/admin/api/smugmug/albums/"+encodeURIComponent(albumKey)+"/images");
     if(!res.ok)throw new Error("Failed to load images");
     smugmugImages=await res.json();
     renderSmugMugImagesInTab();
@@ -3584,7 +3582,7 @@ function lrSafeId(id){return typeof id==="string"&&/^[A-Za-z0-9_-]{1,128}$/.test
 
 async function lrApiKey(){
   if(lrApiKeyCache)return lrApiKeyCache;
-  const res=await fetch('/api/adobe/client-id',{credentials:'include'});
+  const res=await fetch('/admin/api/adobe/client-id',{credentials:'include'});
   if(!res.ok)throw new Error('Server config error ('+res.status+')');
   lrApiKeyCache=(await res.json()).clientId;
   return lrApiKeyCache;
@@ -3842,7 +3840,7 @@ async function lrDoPush(){
       if(progress)progress.textContent=`Pushing ${i+1} of ${ids.length}… (${asset?asset.filename:id})`;
       try{
         const freshToken=await LightroomAuth.getValidAccessToken();
-        const res=await fetch('/api/lightroom/push',{
+        const res=await fetch('/admin/api/lightroom/push',{
           method:'POST',credentials:'include',
           headers:{'Content-Type':'application/json','X-Lightroom-Token':freshToken||token},
           body:JSON.stringify({catalogId:catId,assetId:id,filename:asset?asset.filename:"",destinations:dests})
@@ -3880,7 +3878,7 @@ async function lrResyncSelected(){
       try{
         const token=await LightroomAuth.getValidAccessToken();
         if(!token)throw new Error("Lightroom connection expired");
-        const res=await fetch('/api/lightroom/resync',{
+        const res=await fetch('/admin/api/lightroom/resync',{
           method:'POST',credentials:'include',
           headers:{'Content-Type':'application/json','X-Lightroom-Token':token},
           body:JSON.stringify({catalogId:catId,assetId:id})
@@ -3946,7 +3944,7 @@ async function imgRefresh(){
   const grid=document.getElementById("imgGrid");
   if(grid)grid.innerHTML="<div style='grid-column:1/-1;text-align:center;padding:30px;font-size:9px;letter-spacing:3px;text-transform:uppercase;opacity:.3'>Loading images from Cloudflare...</div>";
   try{
-    const res=await fetch("/api/images/list");
+    const res=await fetch("/admin/api/images/list");
     if(!res.ok)throw new Error("Failed to load images");
     const data=await res.json();
     imgAllImages=data.images||[];
@@ -4575,7 +4573,7 @@ async function imgDeleteSelected(){
   let deleted=0;
   for(const cfId of imgSelected){
     try{
-      const res=await fetch("/api/images/"+cfId,{method:"DELETE"});
+      const res=await fetch("/admin/api/images/"+cfId,{method:"DELETE"});
       if(res.ok){
         deleted++;
         imgAllImages=imgAllImages.filter(i=>i.id!==cfId);
