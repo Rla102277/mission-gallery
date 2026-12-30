@@ -16,8 +16,7 @@
       },
       "lr-6854647d57f64f2baf0495fd7a5cceae": {
         "id": "lr-6854647d57f64f2baf0495fd7a5cceae",
-        "filename": "TheIconicSentinel.jpeg",
-        "location": "Test Location Bulk"
+        "filename": "TheIconicSentinel.jpeg"
       },
       "lr-79cf0cc79bb344ba8a3bbf776fe0096b": {
         "id": "lr-79cf0cc79bb344ba8a3bbf776fe0096b",
@@ -634,6 +633,42 @@
       "ffe5b621-fcfa-47ba-961d-22ba4d269e00": {
         "id": "ffe5b621-fcfa-47ba-961d-22ba4d269e00",
         "filename": "GFXS4143.jpg"
+      },
+      "lr-34625474131b4736896ae1b4e4a74ecd": {
+        "id": "lr-34625474131b4736896ae1b4e4a74ecd",
+        "filename": "0020_###-2.jpg"
+      },
+      "lr-bb0d2926bccc4251bdbf223db1ad910e": {
+        "id": "lr-bb0d2926bccc4251bdbf223db1ad910e",
+        "filename": "0016_###.jpg"
+      },
+      "lr-48c7d063f7a548ce94cf4c0df00bff41": {
+        "id": "lr-48c7d063f7a548ce94cf4c0df00bff41",
+        "filename": "GFXR9427.RAF"
+      },
+      "lr-9966e6f65082434fb5f14ea74042b0f2": {
+        "id": "lr-9966e6f65082434fb5f14ea74042b0f2",
+        "filename": "0024_###.jpg"
+      },
+      "lr-89f186979dc84a67a328da8d9f177fc2": {
+        "id": "lr-89f186979dc84a67a328da8d9f177fc2",
+        "filename": "0008_###-3.jpg"
+      },
+      "lr-3c6e08dd0e09481a975ac97d68778f13": {
+        "id": "lr-3c6e08dd0e09481a975ac97d68778f13",
+        "filename": "0012_###-3.jpg"
+      },
+      "lr-7b1e8f1a958b4e6bbc490d3c6dc54668": {
+        "id": "lr-7b1e8f1a958b4e6bbc490d3c6dc54668",
+        "filename": "0023_###.jpg"
+      },
+      "lr-95c421c841a64a0b9a01a09a674a1fdd": {
+        "id": "lr-95c421c841a64a0b9a01a09a674a1fdd",
+        "filename": "0021_###-3.jpg"
+      },
+      "lr-2c9db78083cd4b34992a6c2e17c17864": {
+        "id": "lr-2c9db78083cd4b34992a6c2e17c17864",
+        "filename": "0017_###-3.jpg"
       }
     }
   },
@@ -722,7 +757,7 @@
                 "title": "Commission Work"
               },
               {
-                "body": "Small-group expeditions combining landscape photography instruction with wilderness immersion. Not a photo tour: a genuine creative expedition into terrain that asks something of you.",
+                "body": "Small-group expeditions combining landscape photography instruction with wilderness immersion. Not a photo tour. A genuine creative expedition into terrain that asks something of you.",
                 "price": "From $850 &middot; Limited availability",
                 "title": "Adventure Workshops"
               }
@@ -783,7 +818,7 @@
         {
           "id": "a4",
           "data": {
-            "body": "The Infinite Arch started as a trail name. A play on my last name and the idea that every arch leads to a path worth discovering. It became a brand because it became a belief. What's next? The next trail, the next race, the next adventure with friends and family. I started hiking and running later than most people would expect, and I have not stopped since. Every arch opens onto another path. Every path leads somewhere I have not been yet. A name, a brand, and a reminder that the possibilities are infinite if you keep moving forward.\nI came to photography the same way I came to the trail. Slowly, and later than most people would admit. Life moves fast, and I wasn't good at stopping to see the world around me. The camera fixed that. I shoot Fujifilm GFX medium format and X Series digital. I still load film into a vintage Minolta X-700, because film asks something digital does not. It asks you to commit. Every frame costs something. Every shutter press is a decision.\nThe paths I have chosen have taken me to the summit of Guadalupe Peak, at 8,751 feet the highest point in Texas. To the black volcanic sand of Reynisfjara, and into the crevasses of Vatnajökull, Europe's largest glacier. And back down the forgotten back roads of North Texas, where the land is flat and the sky goes on forever. These are the journeys that go beyond the daydream.\n",
+            "body": "The Infinite Arch started as a trail name. A play on my last name and the idea that every arch leads to a path worth discovering. It became a brand because it became a belief. What's next? The next trail, the next race, the next adventure with friends and family. I started hiking and running later than most people would expect, and I have not stopped since. Every arch opens onto another path. Every path leads somewhere I have not been yet. A name, a brand, and a reminder that the possibilities are infinite if you keep moving forward.\nI came to photography the same way I came to the trail. Slowly, and later than most people would admit. Life moves fast, and I wasn't good at stopping to see the world around me. The camera fixed that. I shoot a Leica Q3 43 and a Fujifilm GFX 50R. I still load film into a vintage Minolta X-700 and a Konica Hexar RF, because film asks something digital does not. It asks you to commit. Every frame costs something. Every shutter press is a decision.\nThe paths I have chosen have taken me to the summit of Guadalupe Peak, at 8,751 feet the highest point in Texas. To the black volcanic sand of Reynisfjara, and into the crevasses of Vatnajökull, Europe's largest glacier. And back down the forgotten back roads of North Texas, where the land is flat and the sky goes on forever. These are the journeys past the daydream.\n",
             "closing": "Welcome to the other side of the daydream. The next path starts here.",
             "variant": "article"
           },
@@ -800,7 +835,7 @@
         {
           "id": "text-1783926458823",
           "data": {
-            "body": "Randy Archambault is a fine art photographer based in Frisco, Texas. Shooting under The Infinite Arch, he works with Fujifilm medium format and vintage film cameras across landscapes, journeys, and the moments most people scroll past. His work explores passage, presence, and what waits on the other side of the daydream.",
+            "body": "Randy Archambault is a fine art photographer based in Frisco, Texas. Shooting under The Infinite Arch, he works with a Leica Q3 43, Fujifilm medium format and vintage film cameras across landscapes, journeys, and the moments most people scroll past. His work explores passage, presence, and the next path waiting on the other side of the daydream.",
             "ctaUrl": "",
             "ctaText": "",
             "eyebrow": "",
@@ -820,12 +855,14 @@
           "id": "gearstrip-1783927365079",
           "data": {
             "items": [
-              "Fujifilm GFX 100SII",
-              "Fujifilm GFX 100RF",
-              "Fujifilm X-E5",
+              "Leica Q3 43",
+              "Fujifilm GFX 50R",
               "Konica Hexar RF",
-              "Yashica 35 GSN",
-              "Minolta X700"
+              "Fuji Natura Classica",
+              "Fuji Klasse W",
+              "Minolta X-700",
+              "Canon A2E",
+              "Yashica Electro 35"
             ]
           },
           "type": "gear-strip"
@@ -833,7 +870,7 @@
         {
           "id": "text-1783927587783",
           "data": {
-            "body": "The tools are few and chosen carefully.\n\nFor medium format digital work, two Fujifilm GFX bodies: the GFX 100S II and the GFX 100RF. The former for deliberate, considered shooting; the latter for work that asks for something more compact, more present in the landscape. Both render with a quality of light that still surprises, even after years of use.\n\nFor lighter expeditions and moments that call for speed over deliberation, the Fujifilm X-E5. Small enough to disappear into a jacket pocket, capable enough to hold its own against far larger systems.\n\nThen film. A Konica Hexar RF, a Minolta X-700, a Yashica Electro 35. Each with its own character, its own way of slowing the act of seeing. Film cameras ask something different of the photographer: a certain commitment, a willingness to trust the frame before it is confirmed. That tension is part of what makes them worth carrying.\n\nThe gear is not the point. But the right tools, used honestly, tend to stay out of the way and let the work happen.",
+            "body": "The tools are few and chosen carefully.\n\nFor digital, a Leica Q3 43. One fixed lens, one focal length, nothing to zoom and hide behind. It goes everywhere, and it makes me walk closer or step back instead of twisting a ring. I built my own Infinite Arch Looks for it, so what I see on the back of the camera is close to what ends up on the wall.\n\nFor medium format, the Fujifilm GFX 50R with the GF 50mm, and a Mitakon 135mm f/2.5 when the landscape needs compressing. Slower, heavier, more deliberate. That's the camera for the big prints.\n\nThen film. A Konica Hexar RF, a Fuji Natura Classica, a Fuji Klasse W, a Minolta X-700, a Canon A2E and a Yashica Electro 35. Each with its own character, its own way of slowing the act of seeing. Film asks for commitment. You trust the frame before it's confirmed, and that tension is part of what makes them worth carrying.\n\nEverything gets finished in Lightroom Classic and printed on an Epson, or at Bay Photo and Lumaprints for the large pieces.\n\nThe gear is not the point. But the right tools, used honestly, stay out of the way and let the work happen.",
             "ctaUrl": "",
             "ctaText": "",
             "eyebrow": "The tools I work with",
@@ -985,7 +1022,7 @@
         {
           "id": "pf1",
           "data": {
-            "body": "<p>The Infinite Arch takes its name from two things at once: the natural arch in rock and the arch of a human life. Both describe the same passage: a threshold between what was and what's possible.</p><p>I shoot Fujifilm's GFX medium format system because 102 megapixels demands intention. Every frame is a choice. Every trip into the field is a commitment to be present for whatever the light decides to do.</p><p>This work is landscape as contemplation. The camera is the last step in a process that begins with arriving, waiting, and being willing to return. The image is the record of that patience.</p>",
+            "body": "<p>The Infinite Arch takes its name from two things at once: the natural arch in rock and the arch of a human life. Both describe the same passage: a threshold between what was and what's possible.</p><p>I shoot a fixed-lens Leica, a medium format Fujifilm and a shelf of film cameras, because every one of them demands intention. Every frame is a choice. Every trip into the field is a commitment to be present for whatever the light decides to do.</p><p>This work is landscape as contemplation. The camera is the last step in a process that begins with arriving, waiting, and being willing to return. The image is the record of that patience.</p>",
             "quote": "The space between things is not empty. It is where the picture lives.",
             "title": "I don't photograph the destination. I photograph the way in.",
             "byline": "Randy Archambault · The Infinite Arch · Fine Art Landscape Photography",
@@ -998,13 +1035,14 @@
           "id": "pf2",
           "data": {
             "items": [
-              "Fujifilm GFX 100S II",
-              "GF 32–64mm f/4",
-              "Fujifilm X-E5",
-              "Fujifilm GFX 100RF",
-              "Lightroom",
+              "Leica Q3 43",
+              "Fujifilm GFX 50R",
+              "GF 50mm f/3.5",
+              "Mitakon 135mm f/2.5",
               "Konica Hexar RF",
-              "Yashica 35 GSN"
+              "Fuji Natura Classica",
+              "Lightroom Classic",
+              "Epson"
             ],
             "label": "System"
           },
@@ -1115,7 +1153,7 @@
                 "title": "Commission Work"
               },
               {
-                "body": "Small-group expeditions combining landscape photography instruction with wilderness immersion. Not a photo tour: a genuine creative expedition into terrain that asks something of you.",
+                "body": "Small-group expeditions combining landscape photography instruction with wilderness immersion. Not a photo tour. A genuine creative expedition into terrain that asks something of you.",
                 "price": "From $850 &middot; Limited availability",
                 "title": "Adventure Workshops"
               }
@@ -1559,7 +1597,19 @@
           ],
           "location": "Various",
           "subtitle": "Roads and trails that ask you to come further.",
-          "coverAssetId": ""
+          "coverAssetId": {
+            "sizes": {
+              "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-944ab9a178d04ccb98149136b9ef8498/cover",
+              "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-944ab9a178d04ccb98149136b9ef8498/thumb",
+              "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-944ab9a178d04ccb98149136b9ef8498/hero",
+              "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-944ab9a178d04ccb98149136b9ef8498/full"
+            },
+            "source": "lightroom",
+            "assetId": "944ab9a178d04ccb98149136b9ef8498",
+            "caption": "",
+            "filename": "TheRoadToLife_Walter_Mitty.jpeg",
+            "imageKey": "lr-944ab9a178d04ccb98149136b9ef8498"
+          }
         },
         {
           "id": "gal-1783958491381-2",
@@ -1616,7 +1666,19 @@
         }
       ],
       "description": " Roads, trails, bridges, the openings in a landscape that ask you to come further in. I don't photograph destinations. I photograph the approach, the bend, the passage, the threshold you cross to reach whatever waits on the other side. The path is the subject.",
-      "coverAssetId": ""
+      "coverAssetId": {
+        "sizes": {
+          "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-944ab9a178d04ccb98149136b9ef8498/cover",
+          "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-944ab9a178d04ccb98149136b9ef8498/thumb",
+          "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-944ab9a178d04ccb98149136b9ef8498/hero",
+          "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-944ab9a178d04ccb98149136b9ef8498/full"
+        },
+        "source": "lightroom",
+        "assetId": "944ab9a178d04ccb98149136b9ef8498",
+        "caption": "",
+        "filename": "TheRoadToLife_Walter_Mitty.jpeg",
+        "imageKey": "lr-944ab9a178d04ccb98149136b9ef8498"
+      }
     },
     {
       "id": "pw-moment",
@@ -1659,7 +1721,60 @@
               "type": "Series",
               "title": "The Ones Who Also Chose to Be Out There",
               "camera": "Fujifilm GFX 100S II",
-              "photos": [],
+              "photos": [
+                {
+                  "sizes": {
+                    "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-34625474131b4736896ae1b4e4a74ecd/cover",
+                    "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-34625474131b4736896ae1b4e4a74ecd/thumb",
+                    "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-34625474131b4736896ae1b4e4a74ecd/hero",
+                    "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-34625474131b4736896ae1b4e4a74ecd/full"
+                  },
+                  "source": "lightroom",
+                  "assetId": "34625474131b4736896ae1b4e4a74ecd",
+                  "caption": "",
+                  "filename": "0020_###-2.jpg",
+                  "imageKey": "lr-34625474131b4736896ae1b4e4a74ecd"
+                },
+                {
+                  "sizes": {
+                    "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-bb0d2926bccc4251bdbf223db1ad910e/cover",
+                    "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-bb0d2926bccc4251bdbf223db1ad910e/thumb",
+                    "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-bb0d2926bccc4251bdbf223db1ad910e/hero",
+                    "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-bb0d2926bccc4251bdbf223db1ad910e/full"
+                  },
+                  "source": "lightroom",
+                  "assetId": "bb0d2926bccc4251bdbf223db1ad910e",
+                  "caption": "",
+                  "filename": "0016_###.jpg",
+                  "imageKey": "lr-bb0d2926bccc4251bdbf223db1ad910e"
+                },
+                {
+                  "sizes": {
+                    "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-48c7d063f7a548ce94cf4c0df00bff41/cover",
+                    "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-48c7d063f7a548ce94cf4c0df00bff41/thumb",
+                    "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-48c7d063f7a548ce94cf4c0df00bff41/hero",
+                    "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-48c7d063f7a548ce94cf4c0df00bff41/full"
+                  },
+                  "source": "lightroom",
+                  "assetId": "48c7d063f7a548ce94cf4c0df00bff41",
+                  "caption": "",
+                  "filename": "GFXR9427.RAF",
+                  "imageKey": "lr-48c7d063f7a548ce94cf4c0df00bff41"
+                },
+                {
+                  "sizes": {
+                    "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-9966e6f65082434fb5f14ea74042b0f2/cover",
+                    "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-9966e6f65082434fb5f14ea74042b0f2/thumb",
+                    "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-9966e6f65082434fb5f14ea74042b0f2/hero",
+                    "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-9966e6f65082434fb5f14ea74042b0f2/full"
+                  },
+                  "source": "lightroom",
+                  "assetId": "9966e6f65082434fb5f14ea74042b0f2",
+                  "caption": "",
+                  "filename": "0024_###.jpg",
+                  "imageKey": "lr-9966e6f65082434fb5f14ea74042b0f2"
+                }
+              ],
               "location": "Various",
               "subtitle": "Strangers who answered the same call to go. The horses live here too.",
               "coverAssetId": ""
@@ -1670,8 +1785,20 @@
           "coverAssetId": ""
         }
       ],
-      "description": "There is something that shifts when a figure enters the frame. The landscape doesn't diminish. It clarifies. Scale arrives, and with it, something closer to truth.\n\nThese photographs follow people moving through open country: Zoë walking toward a horizon that keeps its distance, strangers crossing a bridge without knowing they're being watched, figures small against terrain that was never as empty as it appeared. Each one carries the quiet suggestion that we have always gone to wild places in search of something we struggle to name at home.\n\nWhat interests me isn't the solitude of wilderness but its companionship, the particular intimacy of shared passage, the way a journey changes when you make it alongside someone else, or simply not alone. These are the people encountered on the way through: some known, some not, all of them briefly part of the same unfolding distance.",
-      "coverAssetId": ""
+      "description": "There is something that shifts when a figure enters the frame. The landscape doesn't diminish. It clarifies. Scale arrives, and with it, something closer to truth.\n\nThese photographs follow people moving through open country: Zoë walking toward a horizon that keeps its distance, strangers crossing a bridge without knowing they're being watched, figures small against terrain that was never as empty as it appeared. Each one carries the quiet suggestion that we have always gone to wild places in search of something we struggle to name at home.\n\nWhat interests me isn't the solitude of wilderness but its companionship: the particular intimacy of shared passage, the way a journey changes when you make it alongside someone else, or simply not alone. These are the people encountered on the way through: some known, some not, all of them briefly part of the same unfolding distance.",
+      "coverAssetId": {
+        "sizes": {
+          "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-34625474131b4736896ae1b4e4a74ecd/cover",
+          "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-34625474131b4736896ae1b4e4a74ecd/thumb",
+          "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-34625474131b4736896ae1b4e4a74ecd/hero",
+          "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-34625474131b4736896ae1b4e4a74ecd/full"
+        },
+        "source": "lightroom",
+        "assetId": "34625474131b4736896ae1b4e4a74ecd",
+        "caption": "",
+        "filename": "0020_###-2.jpg",
+        "imageKey": "lr-34625474131b4736896ae1b4e4a74ecd"
+      }
     },
     {
       "id": "pw-shutter",
@@ -2088,9 +2215,75 @@
               "id": "fld-1783957926393-1",
               "type": "Series",
               "title": "The Quiet Between Gates",
-              "camera": "Fujifilm GFX 100RF",
-              "photos": [],
-              "location": "Fushimi Inari",
+              "camera": "Fuji Klasse W , Fuji GFX100 RF",
+              "photos": [
+                {
+                  "sizes": {
+                    "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-89f186979dc84a67a328da8d9f177fc2/cover",
+                    "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-89f186979dc84a67a328da8d9f177fc2/thumb",
+                    "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-89f186979dc84a67a328da8d9f177fc2/hero",
+                    "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-89f186979dc84a67a328da8d9f177fc2/full"
+                  },
+                  "source": "lightroom",
+                  "assetId": "89f186979dc84a67a328da8d9f177fc2",
+                  "caption": "",
+                  "filename": "0008_###-3.jpg",
+                  "imageKey": "lr-89f186979dc84a67a328da8d9f177fc2"
+                },
+                {
+                  "sizes": {
+                    "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-3c6e08dd0e09481a975ac97d68778f13/cover",
+                    "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-3c6e08dd0e09481a975ac97d68778f13/thumb",
+                    "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-3c6e08dd0e09481a975ac97d68778f13/hero",
+                    "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-3c6e08dd0e09481a975ac97d68778f13/full"
+                  },
+                  "source": "lightroom",
+                  "assetId": "3c6e08dd0e09481a975ac97d68778f13",
+                  "caption": "",
+                  "filename": "0012_###-3.jpg",
+                  "imageKey": "lr-3c6e08dd0e09481a975ac97d68778f13"
+                },
+                {
+                  "sizes": {
+                    "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-7b1e8f1a958b4e6bbc490d3c6dc54668/cover",
+                    "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-7b1e8f1a958b4e6bbc490d3c6dc54668/thumb",
+                    "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-7b1e8f1a958b4e6bbc490d3c6dc54668/hero",
+                    "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-7b1e8f1a958b4e6bbc490d3c6dc54668/full"
+                  },
+                  "source": "lightroom",
+                  "assetId": "7b1e8f1a958b4e6bbc490d3c6dc54668",
+                  "caption": "",
+                  "filename": "0023_###.jpg",
+                  "imageKey": "lr-7b1e8f1a958b4e6bbc490d3c6dc54668"
+                },
+                {
+                  "sizes": {
+                    "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-95c421c841a64a0b9a01a09a674a1fdd/cover",
+                    "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-95c421c841a64a0b9a01a09a674a1fdd/thumb",
+                    "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-95c421c841a64a0b9a01a09a674a1fdd/hero",
+                    "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-95c421c841a64a0b9a01a09a674a1fdd/full"
+                  },
+                  "source": "lightroom",
+                  "assetId": "95c421c841a64a0b9a01a09a674a1fdd",
+                  "caption": "",
+                  "filename": "0021_###-3.jpg",
+                  "imageKey": "lr-95c421c841a64a0b9a01a09a674a1fdd"
+                },
+                {
+                  "sizes": {
+                    "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-2c9db78083cd4b34992a6c2e17c17864/cover",
+                    "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-2c9db78083cd4b34992a6c2e17c17864/thumb",
+                    "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-2c9db78083cd4b34992a6c2e17c17864/hero",
+                    "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-2c9db78083cd4b34992a6c2e17c17864/full"
+                  },
+                  "source": "lightroom",
+                  "assetId": "2c9db78083cd4b34992a6c2e17c17864",
+                  "caption": "",
+                  "filename": "0017_###-3.jpg",
+                  "imageKey": "lr-2c9db78083cd4b34992a6c2e17c17864"
+                }
+              ],
+              "location": "Fushimi Inari-taisha, Kyoto. The mountain trail ascending behind the main shrine, where several thousand vermilion torii pass through cedar and cypress toward the summit of Inari-yama. Photographs made in the lower corridors before the site opens to general visitors.",
               "subtitle": "The corridor of torii, and the pause inside it.",
               "coverAssetId": ""
             },
@@ -2126,7 +2319,21 @@
             }
           ],
           "subtitle": "",
-          "coverAssetId": ""
+          "coverAssetId": {
+            "sizes": {
+              "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-2c9db78083cd4b34992a6c2e17c17864/cover",
+              "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-2c9db78083cd4b34992a6c2e17c17864/thumb",
+              "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-2c9db78083cd4b34992a6c2e17c17864/hero",
+              "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/lr-2c9db78083cd4b34992a6c2e17c17864/full"
+            },
+            "source": "lightroom",
+            "assetId": "2c9db78083cd4b34992a6c2e17c17864",
+            "caption": "",
+            "filename": "0017_###-3.jpg",
+            "imageKey": "lr-2c9db78083cd4b34992a6c2e17c17864"
+          },
+          "camera": "Fuji Klasse W , Fuji GFX100 RF",
+          "location": "Japan"
         },
         {
           "id": "gal-1783957969230",
@@ -2207,7 +2414,7 @@
           "coverAssetId": ""
         }
       ],
-      "description": "The far places. The ones that ask something of you before they offer anything back. Iceland's volcanic interior, where the ground still remembers its own making. The long Appalachian light that arrives sideways and stays just long enough to change what you thought you understood. The Oregon coast where the continent simply runs out, and the Pacific receives that fact without comment.\n\nEach journey here was a deliberate act, not of escape, but of arrival. Going somewhere in order to become still. To wait for the light to do what you had quietly suspected it might, if you were patient enough and present enough to deserve it. The suspicion, it turns out, is the practice. You carry it across time zones and weather systems and return home unsure whether you succeeded, until the contact sheet tells you otherwise.\n\nThis is where film earns its place. The Hexar loaded, the frame finite, the decision irreversible. No reviewing, no adjusting, no undoing. Just the moment accepted or missed, and the discipline of not always knowing which.\n\nThese images gather the Iceland 2026 expedition alongside other journeys that refused to be understood from a distance: Alaska's scale that humbles without requiring spectacle, the particular and unhurried quiet of rural Québec, the compressed and layered world of Japan encountered slowly, on foot, in weather that kept changing its mind. Five geographies, one disposition. Elsewhere, in the end, is not a place you reach but a way of paying attention, practiced repeatedly, imperfectly, and without guarantee of arrival.",
+      "description": "The far places. The ones that ask something of you before they offer anything back. Iceland's volcanic interior, where the ground still remembers its own making. The long Appalachian light that arrives sideways and stays just long enough to change what you thought you understood. The Oregon coast where the continent simply runs out, and the Pacific receives that fact without comment.\n\nEach journey here was a deliberate act. Not of escape, but of arrival. Going somewhere in order to become still. To wait for the light to do what you had quietly suspected it might, if you were patient enough and present enough to deserve it. The suspicion, it turns out, is the practice. You carry it across time zones and weather systems and return home unsure whether you succeeded, until the contact sheet tells you otherwise.\n\nThis is where film earns its place. The Hexar loaded, the frame finite, the decision irreversible. No reviewing, no adjusting, no undoing. Just the moment accepted or missed, and the discipline of not always knowing which.\n\nThese images gather the Iceland 2026 expedition alongside other journeys that refused to be understood from a distance: Alaska's scale that humbles without requiring spectacle, the particular and unhurried quiet of rural Québec, the compressed and layered world of Japan encountered slowly, on foot, in weather that kept changing its mind. Five geographies, one disposition. Elsewhere, in the end, is not a place you reach but a way of paying attention, practiced repeatedly, imperfectly, and without guarantee of arrival.",
       "coverAssetId": {
         "sizes": {
           "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/ca24d3ec-2d83-4bde-cc49-d5c9105ad200/cover",
@@ -2241,7 +2448,18 @@
       "subtitle": "Choosing the next version of yourself.",
       "galleries": [],
       "description": "The autobiographical thread runs through everything here. Starting over, later than most, and moving forward anyway. Hiking, running, photography: all of it taken up deliberately, as a way of deciding who to become next. Not as escape, but as authorship.\n\nThe arch isn't the subject. It never was. What interests me is the perspective that only comes from passing through something, the way the frame changes what you see on the other side. This is the chapter about walking through it. About choosing motion over stillness, becoming over having been. The images in this series are less about arrival than about the quality of attention that sustained movement makes possible.\n\nLater than most. And moving forward anyway.",
-      "coverAssetId": ""
+      "coverAssetId": {
+        "sizes": {
+          "large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/2857af4d-a12a-47d1-8f03-51ade283cb00/full",
+          "medium": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/2857af4d-a12a-47d1-8f03-51ade283cb00/thumb",
+          "xlarge": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/2857af4d-a12a-47d1-8f03-51ade283cb00/full",
+          "x2large": "https://imagedelivery.net/W2O7t84FW9eAHociDpBWSg/2857af4d-a12a-47d1-8f03-51ade283cb00/full"
+        },
+        "caption": "",
+        "filename": "TheWIld3.jpg",
+        "imageKey": "2857af4d-a12a-47d1-8f03-51ade283cb00"
+      }
     }
-  ]
+  ],
+  "stories": []
 }
